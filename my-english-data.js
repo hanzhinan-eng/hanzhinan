@@ -1330,5 +1330,2003 @@ window.LESSONS = [
       { q: "(Day 38 · 때) '도착하면 전화 주세요'를 영어로?", a: "Call me when you arrive." },
       { q: "(Day 39 · 경험) '제주도에 가 본 적 있어요?'를 영어로?", a: "Have you ever been to Jeju?" }
     ]
+  },
+  {
+    day: 41,
+    title: "언제? 시간 앞에 붙이는 말 (at / on / in)",
+    situation: "가게 여는 시간, 만날 요일을 정확하게 말해요.",
+    words: [
+      { en: "o'clock", pron: "어클락", ko: "~시 (정각)", zh: "点（钟）" },
+      { en: "Monday", pron: "먼데이", ko: "월요일", zh: "星期一" },
+      { en: "December", pron: "디셈버", ko: "12월", zh: "十二月" },
+      { en: "afternoon", pron: "애프터눈", ko: "오후", zh: "下午" },
+      { en: "open", pron: "오픈", ko: "(문을) 열다", zh: "开门" }
+    ],
+    sentences: [
+      { en: "The class starts at nine o'clock.", pron: "더 클래스 스타츠 앳 나인 어클락.", ko: "수업은 9시에 시작해요." },
+      { en: "I'm free on Monday afternoon.", pron: "아임 프리 온 먼데이 애프터눈.", ko: "월요일 오후에 시간 돼요." },
+      { en: "It's very cold in December.", pron: "잇츠 베리 콜드 인 디셈버.", ko: "12월에는 아주 추워요." }
+    ],
+    challenge: { en: "The shop opens at ten in the morning.", pron: "더 샵 오픈즈 앳 텐 인 더 모닝.", ko: "그 가게는 오전 10시에 열어요." },
+    grammar: "시간 앞에 붙이는 말은 <b>시간의 크기</b>로 골라요. 점처럼 딱 한 순간(시각) → <b>at</b> nine o'clock. 하루(요일·날짜) → <b>on</b> Monday. 긴 기간(달·계절·해, 오전·오후) → <b>in</b> December, <b>in</b> the morning. 예외 하나: 밤은 <b>at</b> night. 중국어는 '星期一我有空'처럼 아무것도 안 붙이지만, 영어는 꼭 붙여요. 단, <b>today / tomorrow / yesterday / this / next / last</b> 앞에는 안 붙여요 → See you <b>next week</b>. ⭕ / on next week ❌",
+    dialogue: [
+      { who: "A", en: "When does the shop ___?", answer: "open" },
+      { who: "B", en: "It opens ___ ten o'clock.", answer: "at" },
+      { who: "A", en: "Are you free ___ Monday?", answer: "on" },
+      { who: "B", en: "Yes, I'm free in the ___.", answer: "afternoon" },
+      { who: "A", en: "Good. Is it cold here ___ December?", answer: "in" },
+      { who: "B", en: "Yes, very cold. You should wear a warm jacket.", answer: "" }
+    ],
+    quizLabel: "Day 40 복습 퀴즈",
+    quiz: [
+      { q: "'우리 동네는 조용하고 편리해요'를 영어로?", a: "My neighborhood is quiet and convenient." },
+      { q: "'작지만 저는 아주 좋아해요'를 영어로?", a: "It's small, but I love it." },
+      { q: "There is ( ) a big park. — also는 is 앞일까요, 뒤일까요?", a: "뒤 (There is also a big park.)" }
+    ]
+  },
+  {
+    day: 42,
+    title: "어디? 장소 앞에 붙이는 말 (in / on / at / next to)",
+    situation: "화장실, 카페, 은행이 어디 있는지 외국인에게 알려줘요.",
+    words: [
+      { en: "next to", pron: "넥스 투", ko: "~ 옆에", zh: "在…旁边" },
+      { en: "behind", pron: "비하인드", ko: "~ 뒤에", zh: "在…后面" },
+      { en: "between", pron: "비트윈", ko: "~ 사이에", zh: "在…之间" },
+      { en: "floor", pron: "플로어", ko: "층", zh: "楼，层" },
+      { en: "exit", pron: "엑싯", ko: "출구", zh: "出口" }
+    ],
+    sentences: [
+      { en: "The restroom is on the second floor.", pron: "더 레스트룸 이즈 온 더 세컨드 플로어.", ko: "화장실은 2층에 있어요." },
+      { en: "The cafe is next to the station.", pron: "더 카페 이즈 넥스 투 더 스테이션.", ko: "카페는 역 옆에 있어요." },
+      { en: "It's between the bank and the park.", pron: "잇츠 비트윈 더 뱅크 앤 더 파크.", ko: "은행과 공원 사이에 있어요." }
+    ],
+    challenge: { en: "Take exit three. It's behind the station.", pron: "테이크 엑싯 쓰리. 잇츠 비하인드 더 스테이션.", ko: "3번 출구로 나가세요. 역 뒤에 있어요." },
+    grammar: "장소도 <b>크기와 모양</b>으로 골라요. 점처럼 콕 집은 곳 → <b>at</b> the station, <b>at</b> school. 닿아 있는 면·층 → <b>on</b> the table, <b>on</b> the second floor. 안쪽 → <b>in</b> the park, <b>in</b> Seoul. 그리고 위치 말: <b>next to</b>(옆), <b>behind</b>(뒤), <b>in front of</b>(앞), <b>between</b> A <b>and</b> B(사이). 중국어는 '在车站<b>旁边</b>'처럼 장소를 먼저 말하지만, 영어는 <b>위치 말이 먼저</b> 나와요 → <b>next to</b> the station.",
+    dialogue: [
+      { who: "A", en: "Excuse me. Where is the restroom?", answer: "" },
+      { who: "B", en: "It's ___ the second floor.", answer: "on" },
+      { who: "A", en: "Thank you. Is there a cafe ___ this building?", answer: "in" },
+      { who: "B", en: "No. But there is one ___ to the station.", answer: "next" },
+      { who: "A", en: "Which ___ should I take?", answer: "exit" },
+      { who: "B", en: "Take exit three. It's ___ the bank and the park.", answer: "between" }
+    ],
+    quizLabel: "Day 41 복습 퀴즈",
+    quiz: [
+      { q: "'수업은 9시에 시작해요'를 영어로?", a: "The class starts at nine o'clock." },
+      { q: "'12월에는 아주 추워요'를 영어로?", a: "It's very cold in December." },
+      { q: "요일(Monday) 앞에는 at / on / in 중 무엇을 붙일까요?", a: "on (on Monday)" }
+    ]
+  },
+  {
+    day: 43,
+    title: "~하려고, ~하러 (to + 동사)",
+    situation: "\"왜 한국에 왔어요?\" \"왜 영어를 배워요?\"에 짧게 대답해요.",
+    words: [
+      { en: "come", pron: "컴", ko: "오다 (과거: came 케임)", zh: "来" },
+      { en: "practice", pron: "프랙티스", ko: "연습하다", zh: "练习" },
+      { en: "use", pron: "유즈", ko: "쓰다, 사용하다", zh: "用" },
+      { en: "save", pron: "세이브", ko: "모으다, 아끼다", zh: "存，省" },
+      { en: "money", pron: "머니", ko: "돈", zh: "钱" }
+    ],
+    sentences: [
+      { en: "I came to Korea to study.", pron: "아이 케임 투 코리아 투 스터디.", ko: "공부하러 한국에 왔어요." },
+      { en: "I use this app to practice English.", pron: "아이 유즈 디스 앱 투 프랙티스 잉글리시.", ko: "영어 연습하려고 이 앱을 써요." },
+      { en: "We are saving money to travel.", pron: "위 아 세이빙 머니 투 트래블.", ko: "여행하려고 돈을 모으고 있어요." }
+    ],
+    challenge: { en: "I wake up early to make breakfast.", pron: "아이 웨이크 업 얼리 투 메이크 브렉퍼스트.", ko: "아침밥을 하려고 일찍 일어나요." },
+    grammar: "왜 하는지(목적)는 문장 뒤에 <b>to + 원래 모양</b>을 붙이기만 하면 돼요 = '~하려고, ~하러'. want <b>to</b>의 to와 같은 모양이에요. because로 길게 말하던 것을 짧게 줄일 수 있어요 → I study English <b>because I want to</b> travel. = I study English <b>to</b> travel. 중국어는 '我来韩国学习'처럼 동사 두 개를 그냥 이어 말하지만, 영어는 두 번째 동사 앞에 <b>to가 꼭</b> 있어야 해요 → I came to Korea study ❌ / I came to Korea <b>to</b> study ⭕",
+    dialogue: [
+      { who: "A", en: "Why did you come to Korea?", answer: "" },
+      { who: "B", en: "I came here ___ study.", answer: "to" },
+      { who: "A", en: "I see. How do you ___ English?", answer: "practice" },
+      { who: "B", en: "I ___ this app to practice every day.", answer: "use" },
+      { who: "A", en: "Good! Why are you ___ English?", answer: "learning" },
+      { who: "B", en: "To travel. We are saving ___ to travel.", answer: "money" }
+    ],
+    quizLabel: "Day 42 복습 퀴즈",
+    quiz: [
+      { q: "'화장실은 2층에 있어요'를 영어로?", a: "The restroom is on the second floor." },
+      { q: "'카페는 역 옆에 있어요'를 영어로?", a: "The cafe is next to the station." },
+      { q: "'A와 B 사이에'를 영어로?", a: "between A and B" }
+    ]
+  },
+  {
+    day: 44,
+    title: "좋아하는 일 말하기 (like / enjoy + ing)",
+    situation: "취미가 뭐냐는 질문에 대답하고, 상대에게도 물어봐요.",
+    words: [
+      { en: "enjoy", pron: "인조이", ko: "즐기다", zh: "喜欢，享受" },
+      { en: "hobby", pron: "하비", ko: "취미", zh: "爱好" },
+      { en: "hiking", pron: "하이킹", ko: "등산", zh: "爬山" },
+      { en: "photo", pron: "포토", ko: "사진", zh: "照片" },
+      { en: "free time", pron: "프리 타임", ko: "여가 시간", zh: "空闲时间" }
+    ],
+    sentences: [
+      { en: "I enjoy cooking for my family.", pron: "아이 인조이 쿠킹 포 마이 패밀리.", ko: "저는 가족을 위해 요리하는 걸 즐겨요." },
+      { en: "My daughter likes reading books.", pron: "마이 도터 라익스 리딩 북스.", ko: "딸은 책 읽는 걸 좋아해요." },
+      { en: "My hobby is taking photos.", pron: "마이 하비 이즈 테이킹 포토즈.", ko: "제 취미는 사진 찍기예요." }
+    ],
+    challenge: { en: "What do you do in your free time?", pron: "왓 두 유 두 인 유어 프리 타임?", ko: "여가 시간에 뭐 하세요?" },
+    grammar: "좋아하는 '일'을 말할 때는 동사에 <b>ing</b>를 붙여서 물건처럼 만들어요 → cook(요리하다) → cook<b>ing</b>(요리하는 것). <b>like</b>는 둘 다 돼요 (like cooking = like to cook). <b>enjoy</b>는 <b>ing만</b> 돼요 → enjoy cooking ⭕ / enjoy to cook ❌. '제 취미는 ~'도 My hobby is + <b>ing</b>. Day 14의 ing(하는 중)와 모양은 같지만, 앞에 am / are / is가 없으면 '~하는 것'이라는 뜻이에요. 중국어는 '我喜欢<b>做饭</b>'처럼 동사를 그대로 쓰지만, 영어는 모양을 바꿔야 해요.",
+    dialogue: [
+      { who: "A", en: "What do you do in your free ___?", answer: "time" },
+      { who: "B", en: "I ___ cooking for my family.", answer: "enjoy" },
+      { who: "A", en: "Nice. Do you have a ___?", answer: "hobby" },
+      { who: "B", en: "Yes. My hobby is taking ___.", answer: "photos" },
+      { who: "A", en: "Cool! Do you like hiking, too?", answer: "" },
+      { who: "B", en: "Yes, I like ___. But my kids don't.", answer: "hiking" }
+    ],
+    quizLabel: "Day 43 복습 퀴즈",
+    quiz: [
+      { q: "'공부하러 한국에 왔어요'를 영어로?", a: "I came to Korea to study." },
+      { q: "'여행하려고 돈을 모으고 있어요'를 영어로?", a: "We are saving money to travel." },
+      { q: "I came to Korea ( ) study. 빈칸에 들어갈 말은?", a: "to" }
+    ]
+  },
+  {
+    day: 45,
+    title: "쭉 ~해 왔어요 (have + 세 번째 모양 + for / since)",
+    situation: "\"여기 얼마나 사셨어요?\"라는 질문에 대답해요.",
+    words: [
+      { en: "for", pron: "포", ko: "~ 동안", zh: "（持续）…了" },
+      { en: "since", pron: "신스", ko: "~부터 (지금까지)", zh: "从…以来" },
+      { en: "long", pron: "롱", ko: "긴, 오래", zh: "长，久" },
+      { en: "married", pron: "매리드", ko: "결혼한", zh: "已婚" },
+      { en: "month", pron: "먼스", ko: "달, 개월", zh: "月" }
+    ],
+    sentences: [
+      { en: "I have lived here for ten years.", pron: "아이 해브 리브드 히어 포 텐 이어즈.", ko: "여기서 10년째 살고 있어요." },
+      { en: "How long have you lived here?", pron: "하우 롱 해브 유 리브드 히어?", ko: "여기 얼마나 사셨어요?" },
+      { en: "I have studied English since October.", pron: "아이 해브 스터디드 잉글리시 신스 악토버.", ko: "10월부터 영어를 공부하고 있어요." }
+    ],
+    challenge: { en: "We have been married for a long time.", pron: "위 해브 빈 매리드 포 어 롱 타임.", ko: "우리는 결혼한 지 오래됐어요." },
+    grammar: "예전에 시작해서 <b>지금도 계속</b>되는 일은 <b>have + 세 번째 모양</b>. Day 39(경험)와 같은 모양이에요. 뒤에 <b>for</b> + 기간(for ten years, for two months) 또는 <b>since</b> + 시작한 때(since October, since 2020)를 붙여요. 두 문장을 비교해 보세요 → I <b>lived</b> in China. (예전에 살았어요 — 지금은 아님) / I <b>have lived</b> in Korea for ten years. (지금도 살고 있어요) 중국어 '我在韩国住了十年<b>了</b>'의 마지막 '了'와 같은 느낌이에요. 숫자는 내 상황에 맞게 바꿔서 말해 보세요.",
+    dialogue: [
+      { who: "A", en: "How ___ have you lived here?", answer: "long" },
+      { who: "B", en: "I have lived here ___ ten years.", answer: "for" },
+      { who: "A", en: "Wow. Your Korean is very good.", answer: "" },
+      { who: "B", en: "Thank you. I have studied English ___ October, too.", answer: "since" },
+      { who: "A", en: "Great! Is your husband Korean?", answer: "" },
+      { who: "B", en: "Yes. We have been ___ for a long time.", answer: "married" }
+    ],
+    quizLabel: "Day 44 복습 퀴즈",
+    quiz: [
+      { q: "'저는 가족을 위해 요리하는 걸 즐겨요'를 영어로?", a: "I enjoy cooking for my family." },
+      { q: "'제 취미는 사진 찍기예요'를 영어로?", a: "My hobby is taking photos." },
+      { q: "enjoy 뒤에는 to cook일까요, cooking일까요?", a: "cooking (enjoy는 ing만)" }
+    ]
+  },
+  {
+    day: 46,
+    title: "벌써 했어요 / 아직 안 했어요 (already / yet)",
+    situation: "밥을 먹었는지, 숙제를 다 했는지 묻고 대답해요.",
+    words: [
+      { en: "yet", pron: "옛", ko: "아직 (부정·질문에서)", zh: "还（没）" },
+      { en: "done", pron: "던", ko: "do의 세 번째 모양", zh: "做完了" },
+      { en: "eaten", pron: "이튼", ko: "eat의 세 번째 모양", zh: "吃了" },
+      { en: "lost", pron: "로스트", ko: "잃어버렸다 (lose의 세 번째 모양)", zh: "丢了" },
+      { en: "wallet", pron: "월릿", ko: "지갑", zh: "钱包" }
+    ],
+    sentences: [
+      { en: "I have already eaten lunch.", pron: "아이 해브 올레디 이튼 런치.", ko: "이미 점심 먹었어요." },
+      { en: "She hasn't done her homework yet.", pron: "쉬 해즌트 던 허 홈워크 옛.", ko: "아이가 아직 숙제를 안 했어요." },
+      { en: "Have you finished yet?", pron: "해브 유 피니시트 옛?", ko: "다 끝났어요?" }
+    ],
+    challenge: { en: "Oh no, I have lost my wallet.", pron: "오 노, 아이 해브 로스트 마이 월릿.", ko: "어떡해, 지갑을 잃어버렸어요." },
+    grammar: "방금 끝났거나 아직 안 끝난 일도 <b>have + 세 번째 모양</b>이에요. <b>already</b>(이미)는 have 바로 뒤 → I have <b>already</b> eaten. <b>yet</b>(아직)은 부정문·질문의 <b>맨 끝</b> → She hasn't done it <b>yet</b>. 중국어 '<b>已经</b>…了 / <b>还没</b>…'와 같아요. 세 번째 모양 세 개만 외워요: do - did - <b>done</b> / eat - ate - <b>eaten</b> / lose - lost - <b>lost</b>. 일상에서는 I already ate.처럼 그냥 과거로 말해도 다 통하니까 틀릴까 봐 겁내지 않아도 돼요.",
+    dialogue: [
+      { who: "A", en: "Have you eaten lunch ___?", answer: "yet" },
+      { who: "B", en: "Yes, I have ___ eaten.", answer: "already" },
+      { who: "A", en: "Has your daughter ___ her homework?", answer: "done" },
+      { who: "B", en: "No, she ___ done it yet.", answer: "hasn't" },
+      { who: "A", en: "Oh. Are you okay? You look worried.", answer: "" },
+      { who: "B", en: "I have ___ my wallet.", answer: "lost" }
+    ],
+    quizLabel: "Day 45 복습 퀴즈",
+    quiz: [
+      { q: "'여기서 10년째 살고 있어요'를 영어로?", a: "I have lived here for ten years." },
+      { q: "'여기 얼마나 사셨어요?'를 영어로?", a: "How long have you lived here?" },
+      { q: "'10월부터'는 for October일까요, since October일까요?", a: "since October (시작한 때는 since)" }
+    ]
+  },
+  {
+    day: 47,
+    title: "~되었어요, ~로 만들어요 (be + 세 번째 모양)",
+    situation: "궁이 언제 지어졌는지, 떡이 무엇으로 만들어지는지 설명해요. (관광 안내)",
+    words: [
+      { en: "built", pron: "빌트", ko: "지어진 (build의 세 번째 모양)", zh: "建造的" },
+      { en: "made", pron: "메이드", ko: "만들어진 (make의 세 번째 모양)", zh: "做的，制作的" },
+      { en: "palace", pron: "팰리스", ko: "궁, 궁궐", zh: "宫殿" },
+      { en: "rice", pron: "라이스", ko: "쌀, 밥", zh: "米，米饭" },
+      { en: "ago", pron: "어고", ko: "~ 전에", zh: "…以前" }
+    ],
+    sentences: [
+      { en: "This palace was built in 1395.", pron: "디스 팰리스 워즈 빌트 인 써틴 나인티파이브.", ko: "이 궁은 1395년에 지어졌어요." },
+      { en: "Rice cake is made from rice.", pron: "라이스 케이크 이즈 메이드 프롬 라이스.", ko: "떡은 쌀로 만들어요." },
+      { en: "It was built about 600 years ago.", pron: "잇 워즈 빌트 어바웃 식스 헌드레드 이어즈 어고.", ko: "약 600년 전에 지어졌어요." }
+    ],
+    challenge: { en: "Hangul was made by King Sejong.", pron: "한글 워즈 메이드 바이 킹 세종.", ko: "한글은 세종대왕이 만들었어요." },
+    grammar: "'누가 했는지'보다 <b>'무엇이 어떻게 되었는지'</b>가 중요할 때는 <b>be + 세 번째 모양</b>. <b>상태</b> 틀이라서 지금 일은 <b>is</b> made, 지난 일은 <b>was</b> built. 누가 했는지 붙이려면 <b>by</b>. 두 문장을 비교해 보세요 → King Sejong <b>made</b> Hangul. (행동) / Hangul <b>was made by</b> King Sejong. (한글이 주인공) 중국어 '这座宫殿<b>是</b>1395年建<b>的</b>'의 '是…的'와 같은 느낌이에요. 연도는 둘씩 끊어 읽어요 → 1395 = thirteen / ninety-five. (1395년은 경복궁이 지어진 해예요.)",
+    dialogue: [
+      { who: "A", en: "Wow. When was this palace ___?", answer: "built" },
+      { who: "B", en: "It ___ built in 1395.", answer: "was" },
+      { who: "A", en: "So it was built about 600 years ___.", answer: "ago" },
+      { who: "B", en: "Yes. Do you want to try some rice cake?", answer: "" },
+      { who: "A", en: "Sure. What is it ___ from?", answer: "made" },
+      { who: "B", en: "It's made from ___.", answer: "rice" }
+    ],
+    quizLabel: "Day 46 복습 퀴즈",
+    quiz: [
+      { q: "'이미 점심 먹었어요'를 영어로?", a: "I have already eaten lunch." },
+      { q: "'다 끝났어요?'를 영어로?", a: "Have you finished yet?" },
+      { q: "yet은 문장의 어디에 놓을까요?", a: "맨 끝 (She hasn't done it yet.)" }
+    ]
+  },
+  {
+    day: 48,
+    title: "~해 보여요, ~인 것 같아요 (look / sound / I think)",
+    situation: "음식 사진을 보거나 계획을 듣고 내 느낌과 생각을 말해요.",
+    words: [
+      { en: "think", pron: "띵크", ko: "생각하다", zh: "觉得，想" },
+      { en: "look", pron: "룩", ko: "~해 보이다", zh: "看起来" },
+      { en: "sound", pron: "사운드", ko: "~하게 들리다", zh: "听起来" },
+      { en: "delicious", pron: "딜리셔스", ko: "맛있는", zh: "好吃" },
+      { en: "fun", pron: "펀", ko: "재미있는", zh: "有意思" }
+    ],
+    sentences: [
+      { en: "This soup looks really delicious.", pron: "디스 수프 룩스 리얼리 딜리셔스.", ko: "이 국 정말 맛있어 보여요." },
+      { en: "That sounds really fun.", pron: "댓 사운즈 리얼리 펀.", ko: "그거 정말 재미있겠네요." },
+      { en: "I think it's too spicy.", pron: "아이 띵크 잇츠 투 스파이시.", ko: "너무 매운 것 같아요." }
+    ],
+    challenge: { en: "I don't think it's far from here.", pron: "아이 돈트 띵크 잇츠 파 프롬 히어.", ko: "여기서 멀지 않은 것 같아요." },
+    grammar: "눈으로 본 느낌은 <b>look</b> + 상태 말 (看起来), 귀로 들은 느낌은 <b>sound</b> + 상태 말 (听起来). look과 sound는 <b>행동</b> 동사처럼 움직여요 (It look<b>s</b> / <b>Does</b> it look ~?). 그런데 뒤에는 delicious, fun 같은 <b>상태 말</b>이 바로 와요. 내 생각은 <b>I think</b> + 문장 (我觉得). 아니라고 할 때는 앞쪽을 부정해요 → I <b>don't think</b> it's far. (중국어 '我觉得不远'과 not의 자리가 달라요.)",
+    dialogue: [
+      { who: "A", en: "Let's go hiking this weekend.", answer: "" },
+      { who: "B", en: "That ___ fun!", answer: "sounds" },
+      { who: "A", en: "Let's eat here after hiking. This soup looks ___.", answer: "delicious" },
+      { who: "B", en: "It ___ very spicy, too.", answer: "looks" },
+      { who: "A", en: "Is it far from the station?", answer: "" },
+      { who: "B", en: "I don't ___ it's far.", answer: "think" }
+    ],
+    quizLabel: "Day 47 복습 퀴즈",
+    quiz: [
+      { q: "'이 궁은 1395년에 지어졌어요'를 영어로?", a: "This palace was built in 1395." },
+      { q: "'떡은 쌀로 만들어요'를 영어로?", a: "Rice cake is made from rice." },
+      { q: "'600년 전에'를 영어로?", a: "600 years ago (ago는 뒤에 붙여요)" }
+    ]
+  },
+  {
+    day: 49,
+    title: "유명한 곳 소개하기 (famous for / one of the most)",
+    situation: "외국인 손님에게 도시와 시장, 마을을 소개해요. (관광 안내)",
+    words: [
+      { en: "famous", pron: "페이머스", ko: "유명한", zh: "有名" },
+      { en: "traditional", pron: "트러디셔널", ko: "전통적인", zh: "传统的" },
+      { en: "village", pron: "빌리지", ko: "마을", zh: "村子" },
+      { en: "market", pron: "마킷", ko: "시장", zh: "市场" },
+      { en: "popular", pron: "파퓰러", ko: "인기 있는", zh: "受欢迎" }
+    ],
+    sentences: [
+      { en: "Jeonju is famous for bibimbap.", pron: "전주 이즈 페이머스 포 비빔밥.", ko: "전주는 비빔밥으로 유명해요." },
+      { en: "This is a traditional Korean village.", pron: "디스 이즈 어 트러디셔널 코리언 빌리지.", ko: "여기는 한국 전통 마을이에요." },
+      { en: "This market is very popular.", pron: "디스 마킷 이즈 베리 파퓰러.", ko: "이 시장은 아주 인기가 많아요." }
+    ],
+    challenge: { en: "It's one of the most famous markets in Seoul.", pron: "잇츠 원 오브 더 모스트 페이머스 마킷츠 인 서울.", ko: "서울에서 가장 유명한 시장 중 하나예요." },
+    grammar: "소개할 때 쓰는 세 가지 틀이에요. ① <b>be famous for</b> + 유명한 것 (以…闻名) → Jeonju is famous <b>for</b> bibimbap. ② <b>be popular with</b> + 사람 → It's popular <b>with</b> young people. ③ <b>one of the</b> + 가장 + <b>여럿 모양(s)</b> (最…之一) → one of the most famous market<b>s</b> ⭕ / market ❌. '여럿 중의 하나'라서 뒤에 꼭 s가 붙어요. 모두 <b>상태</b> 틀(is / are)이라서 Day 35의 '가장'과 이어서 쓰면 돼요.",
+    dialogue: [
+      { who: "A", en: "What is this city famous ___?", answer: "for" },
+      { who: "B", en: "It's famous for its ___ food.", answer: "traditional" },
+      { who: "A", en: "Where should I go first?", answer: "" },
+      { who: "B", en: "Go to the ___. It's very popular.", answer: "market" },
+      { who: "A", en: "Is there a traditional ___, too?", answer: "village" },
+      { who: "B", en: "Yes. It's one of the most ___ places here.", answer: "famous" }
+    ],
+    quizLabel: "Day 48 복습 퀴즈",
+    quiz: [
+      { q: "'그거 정말 재미있겠네요'를 영어로?", a: "That sounds really fun." },
+      { q: "'너무 매운 것 같아요'를 영어로?", a: "I think it's too spicy." },
+      { q: "중국어 '看起来'는 look일까요, sound일까요?", a: "look (听起来가 sound)" }
+    ]
+  },
+  {
+    day: 50,
+    title: "좋아하는 장소 소개하기 (말하기 시험 맛보기) + Day 41~49 총정리",
+    situation: "\"서울에서 가장 좋아하는 곳을 소개해 주세요\"에 다섯 문장으로 대답해요.",
+    words: [
+      { en: "place", pron: "플레이스", ko: "장소, 곳", zh: "地方" },
+      { en: "recommend", pron: "레커멘드", ko: "추천하다", zh: "推荐" },
+      { en: "especially", pron: "이스페셜리", ko: "특히", zh: "特别，尤其" },
+      { en: "view", pron: "뷰", ko: "경치, 전망", zh: "风景，景色" },
+      { en: "night", pron: "나잇", ko: "밤", zh: "夜晚" }
+    ],
+    sentences: [
+      { en: "It's my favorite place in Seoul.", pron: "잇츠 마이 페이버릿 플레이스 인 서울.", ko: "서울에서 제가 가장 좋아하는 곳이에요." },
+      { en: "The view is especially beautiful.", pron: "더 뷰 이즈 이스페셜리 뷰티풀.", ko: "경치가 특히 아름다워요." },
+      { en: "I recommend visiting at night.", pron: "아이 레커멘드 비지팅 앳 나잇.", ko: "밤에 가 보시는 걸 추천해요." }
+    ],
+    challenge: { en: "I have been there many times with my family.", pron: "아이 해브 빈 데어 메니 타임즈 위드 마이 패밀리.", ko: "가족과 여러 번 가 봤어요." },
+    grammar: "장소 소개는 <b>다섯 문장 틀</b>에 넣으면 길게 말할 수 있어요 → ① 어디인지 (It's my favorite place <b>in</b> Seoul.) ② 위치 (It's <b>next to</b> ~ / <b>near</b> ~) ③ 유명한 점 (It's <b>famous for</b> ~ / It <b>was built</b> in ~) ④ 내 경험 (I <b>have been</b> there ~) ⑤ 추천 (I <b>recommend</b> ~ing / You <b>should</b> ~). recommend 뒤의 동사는 enjoy처럼 <b>ing</b> 모양이에요.<br><b>한눈에 정리 (Day 41~49)</b> — 시간: at 시각 / on 요일 / in 달 · 장소: at 점 / on 면·층 / in 안, next to / behind / between · 목적: to + 동사 · 좋아하는 일: like / enjoy + ing · 계속: have lived for / since · 벌써·아직: already / yet · 되었어요: was built / is made · 느낌·생각: look / sound / I think · 소개: famous for / one of the most ~s",
+    dialogue: [
+      { who: "A", en: "What is your favorite ___ in Seoul?", answer: "place" },
+      { who: "B", en: "Namsan. It's ___ for its night view.", answer: "famous" },
+      { who: "A", en: "Have you been there?", answer: "" },
+      { who: "B", en: "Yes, many times. The view is ___ beautiful at night.", answer: "especially" },
+      { who: "A", en: "When should I go?", answer: "" },
+      { who: "B", en: "I ___ visiting in the fall.", answer: "recommend" }
+    ],
+    quizLabel: "Day 41~49 총복습 퀴즈",
+    quiz: [
+      { q: "(Day 41 · 시간) '수업은 9시에 시작해요'를 영어로?", a: "The class starts at nine o'clock." },
+      { q: "(Day 42 · 장소) '화장실은 2층에 있어요'를 영어로?", a: "The restroom is on the second floor." },
+      { q: "(Day 43 · 목적) '공부하러 한국에 왔어요'를 영어로?", a: "I came to Korea to study." },
+      { q: "(Day 45 · 계속) '여기 얼마나 사셨어요?'를 영어로?", a: "How long have you lived here?" },
+      { q: "(Day 47 · 되었어요) '이 궁은 1395년에 지어졌어요'를 영어로?", a: "This palace was built in 1395." },
+      { q: "(Day 49 · 소개) '전주는 비빔밥으로 유명해요'를 영어로?", a: "Jeonju is famous for bibimbap." }
+    ]
+  },
+  {
+    day: 51,
+    title: "조금 있어요 / 하나도 없어요 (some / any)",
+    situation: "냉장고에 뭐가 있는지 보고, 장 볼 것을 말해요.",
+    words: [
+      { en: "some", pron: "썸", ko: "약간의, 몇몇", zh: "一些" },
+      { en: "any", pron: "애니", ko: "(부정·질문에서) 조금도, 어떤", zh: "任何，一点儿（也）" },
+      { en: "fruit", pron: "프루트", ko: "과일", zh: "水果" },
+      { en: "egg", pron: "에그", ko: "달걀", zh: "鸡蛋" },
+      { en: "fridge", pron: "프리지", ko: "냉장고", zh: "冰箱" }
+    ],
+    sentences: [
+      { en: "I need some eggs and milk.", pron: "아이 니드 썸 에그즈 앤 밀크.", ko: "달걀이랑 우유가 좀 필요해요." },
+      { en: "We don't have any fruit.", pron: "위 돈트 해브 애니 프루트.", ko: "과일이 하나도 없어요." },
+      { en: "Do you have any questions?", pron: "두 유 해브 애니 퀘스천즈?", ko: "질문 있으세요?" }
+    ],
+    challenge: { en: "There is some water in the fridge.", pron: "데어 리즈 썸 워터 인 더 프리지.", ko: "냉장고에 물이 좀 있어요." },
+    grammar: "정확한 수를 말하지 않고 '좀' 있다고 할 때는 <b>some</b>. 그런데 <b>아니에요</b>와 <b>질문</b>에서는 <b>any</b>로 바뀌어요 → I have <b>some</b> eggs. / I don't have <b>any</b> eggs. / Do you have <b>any</b> eggs? 중국어 '一些'는 문장 종류와 상관없이 쓰지만, 영어는 문장 종류를 보고 골라요. 단, 권하거나 부탁할 때는 질문이어도 some을 써요 → Can you buy <b>some</b> milk?",
+    dialogue: [
+      { who: "A", en: "Do we have ___ eggs?", answer: "any" },
+      { who: "B", en: "No, we don't have any. But we have ___ milk.", answer: "some" },
+      { who: "A", en: "Is there any ___?", answer: "fruit" },
+      { who: "B", en: "Yes, there is some in the ___.", answer: "fridge" },
+      { who: "A", en: "Good. I will buy some eggs later.", answer: "" },
+      { who: "B", en: "Thanks. Can you buy some ___, too?", answer: "rice" }
+    ],
+    quizLabel: "Day 50 복습 퀴즈",
+    quiz: [
+      { q: "'서울에서 제가 가장 좋아하는 곳이에요'를 영어로?", a: "It's my favorite place in Seoul." },
+      { q: "'밤에 가 보시는 걸 추천해요'를 영어로?", a: "I recommend visiting at night." },
+      { q: "recommend 뒤의 동사는 어떤 모양일까요?", a: "ing 모양 (recommend visiting)" }
+    ]
+  },
+  {
+    day: 52,
+    title: "많아요 / 조금 있어요 (a lot of / a few / a little)",
+    situation: "시간이 얼마나 있는지, 숙제가 얼마나 많은지 말해요.",
+    words: [
+      { en: "a lot of", pron: "얼랏 오브", ko: "많은", zh: "很多" },
+      { en: "a few", pron: "어 퓨", ko: "몇 개의 (셀 수 있는 것)", zh: "几个" },
+      { en: "time", pron: "타임", ko: "시간", zh: "时间" },
+      { en: "homework", pron: "홈워크", ko: "숙제", zh: "作业" },
+      { en: "snack", pron: "스낵", ko: "간식", zh: "零食" }
+    ],
+    sentences: [
+      { en: "She has a lot of homework.", pron: "쉬 해즈 얼랏 오브 홈워크.", ko: "아이는 숙제가 많아요." },
+      { en: "I have a few questions.", pron: "아이 해브 어 퓨 퀘스천즈.", ko: "질문이 몇 개 있어요." },
+      { en: "We have a little time.", pron: "위 해브 어 리틀 타임.", ko: "시간이 조금 있어요." }
+    ],
+    challenge: { en: "I don't have much time today.", pron: "아이 돈트 해브 머치 타임 투데이.", ko: "오늘은 시간이 별로 없어요." },
+    grammar: "'많은'은 <b>a lot of</b> 하나면 돼요. 셀 수 있든 없든 다 써요 → a lot of friends / a lot of homework. '조금'은 나눠요 → 셀 수 있는 것은 <b>a few</b> + s (a few question<b>s</b>), 셀 수 없는 것은 <b>a little</b> (a little time). Day 32의 How many / How much와 같은 기준이에요. 아니에요·질문에서는 <b>many / much</b>를 많이 써요 → I don't have <b>much</b> time. homework는 셀 수 없어서 s를 안 붙여요 (homeworks ❌).",
+    dialogue: [
+      { who: "A", en: "Do you have ___ today?", answer: "time" },
+      { who: "B", en: "Sorry, I only have a ___ time.", answer: "little" },
+      { who: "A", en: "Is your daughter busy, too?", answer: "" },
+      { who: "B", en: "Yes. She has a ___ of homework.", answer: "lot" },
+      { who: "A", en: "Oh. I have a ___ questions about the class.", answer: "few" },
+      { who: "B", en: "Okay. Let's talk and have a ___.", answer: "snack" }
+    ],
+    quizLabel: "Day 51 복습 퀴즈",
+    quiz: [
+      { q: "'과일이 하나도 없어요'를 영어로?", a: "We don't have any fruit." },
+      { q: "'질문 있으세요?'를 영어로?", a: "Do you have any questions?" },
+      { q: "아니에요·질문 문장에서는 some일까요, any일까요?", a: "any" }
+    ]
+  },
+  {
+    day: 53,
+    title: "예전에는 ~했어요 (used to)",
+    situation: "예전의 나와 지금의 나를 비교해서 말해요.",
+    words: [
+      { en: "used to", pron: "유스 투", ko: "예전에 ~했었다 (지금은 아님)", zh: "以前（常常）" },
+      { en: "young", pron: "영", ko: "어린, 젊은", zh: "年轻" },
+      { en: "short", pron: "쇼트", ko: "짧은", zh: "短" },
+      { en: "hair", pron: "헤어", ko: "머리카락", zh: "头发" },
+      { en: "company", pron: "컴퍼니", ko: "회사", zh: "公司" }
+    ],
+    sentences: [
+      { en: "I used to live in China.", pron: "아이 유스 투 리브 인 차이나.", ko: "예전에는 중국에 살았어요." },
+      { en: "I used to work for a company.", pron: "아이 유스 투 워크 포 어 컴퍼니.", ko: "예전에는 회사에 다녔어요." },
+      { en: "She used to have short hair.", pron: "쉬 유스 투 해브 쇼트 헤어.", ko: "아이는 예전에 머리가 짧았어요." }
+    ],
+    challenge: { en: "I didn't use to like spicy food.", pron: "아이 디든트 유스 투 라이크 스파이시 푸드.", ko: "예전에는 매운 음식을 안 좋아했어요." },
+    grammar: "<b>used to + 원래 모양</b> = 예전에는 그랬는데 <b>지금은 아니에요</b>. 중국어 '<b>以前</b>…'과 같아요. 그냥 과거(I lived in China)는 지금도 그런지 알 수 없지만, used to에는 '지금은 달라요'가 들어 있어요. 발음은 '유즈드 투'가 아니라 <b>유스 투</b>. 아니에요는 <b>didn't use to</b> (did가 과거 표시를 가져가서 d가 빠져요). She여도 모양이 안 바뀌어서 편해요.",
+    dialogue: [
+      { who: "A", en: "Did you always live in Korea?", answer: "" },
+      { who: "B", en: "No. I ___ to live in China.", answer: "used" },
+      { who: "A", en: "Did you work there?", answer: "" },
+      { who: "B", en: "Yes. I used to work for a ___.", answer: "company" },
+      { who: "A", en: "Is this you in the photo? You look so ___!", answer: "young" },
+      { who: "B", en: "Yes! I used to ___ short hair.", answer: "have" }
+    ],
+    quizLabel: "Day 52 복습 퀴즈",
+    quiz: [
+      { q: "'아이는 숙제가 많아요'를 영어로?", a: "She has a lot of homework." },
+      { q: "'질문이 몇 개 있어요'를 영어로?", a: "I have a few questions." },
+      { q: "time(시간) 앞에는 a few일까요, a little일까요?", a: "a little (셀 수 없어서)" }
+    ]
+  },
+  {
+    day: 54,
+    title: "공손하게 묻기 (Do you know where ~?)",
+    situation: "길에서 약국이 어디 있는지, 언제 닫는지 공손하게 물어요.",
+    words: [
+      { en: "tell", pron: "텔", ko: "말해 주다, 알려 주다", zh: "告诉" },
+      { en: "close", pron: "클로즈", ko: "(문을) 닫다", zh: "关门" },
+      { en: "bank", pron: "뱅크", ko: "은행", zh: "银行" },
+      { en: "pharmacy", pron: "파머시", ko: "약국", zh: "药店" },
+      { en: "excuse me", pron: "익스큐즈 미", ko: "실례합니다", zh: "不好意思，请问" }
+    ],
+    sentences: [
+      { en: "Do you know where the pharmacy is?", pron: "두 유 노 웨어 더 파머시 이즈?", ko: "약국이 어디 있는지 아세요?" },
+      { en: "Can you tell me where it is?", pron: "캔 유 텔 미 웨어 잇 이즈?", ko: "어디 있는지 알려 주실 수 있나요?" },
+      { en: "I don't know when it closes.", pron: "아이 돈트 노 웬 잇 클로지즈.", ko: "언제 닫는지 모르겠어요." }
+    ],
+    challenge: { en: "Do you know what time the bank closes?", pron: "두 유 노 왓 타임 더 뱅크 클로지즈?", ko: "은행이 몇 시에 닫는지 아세요?" },
+    grammar: "질문을 다른 문장 <b>안에 넣으면</b> 순서가 보통 문장으로 돌아가요. Where <b>is</b> the pharmacy? → Do you know where the pharmacy <b>is</b>? (is가 뒤로) / When <b>does</b> it close? → I don't know when it close<b>s</b>. (does가 사라지고 s가 돌아와요) 질문 표시는 앞의 Do you know가 이미 했기 때문이에요. 중국어 '你知道药店在哪儿吗?'는 순서가 안 바뀌어서 중국어 순서대로 말하면 맞아요. 바로 묻는 것보다 훨씬 공손하게 들려요.",
+    dialogue: [
+      { who: "A", en: "___ me. Do you know where the pharmacy is?", answer: "Excuse" },
+      { who: "B", en: "Yes. It's next to the ___.", answer: "bank" },
+      { who: "A", en: "Thank you. Do you know when it ___?", answer: "closes" },
+      { who: "B", en: "Sorry, I don't know.", answer: "" },
+      { who: "A", en: "That's okay. Can you ___ me where the bank is?", answer: "tell" },
+      { who: "B", en: "Sure. It's near exit two.", answer: "" }
+    ],
+    quizLabel: "Day 53 복습 퀴즈",
+    quiz: [
+      { q: "'예전에는 중국에 살았어요'를 영어로?", a: "I used to live in China." },
+      { q: "'아이는 예전에 머리가 짧았어요'를 영어로?", a: "She used to have short hair." },
+      { q: "used to에는 어떤 뜻이 숨어 있을까요?", a: "지금은 아니에요" }
+    ]
+  },
+  {
+    day: 55,
+    title: "~하는 사람, ~한 물건 (who / that)",
+    situation: "\"저 사람 누구예요?\"에 '어제 전화한 사람'처럼 설명을 붙여 대답해요.",
+    words: [
+      { en: "who", pron: "후", ko: "누구, ~하는 (사람)", zh: "谁，…的（人）" },
+      { en: "person", pron: "퍼슨", ko: "사람", zh: "人" },
+      { en: "woman", pron: "우먼", ko: "여자", zh: "女人" },
+      { en: "glasses", pron: "글래시즈", ko: "안경", zh: "眼镜" },
+      { en: "bag", pron: "백", ko: "가방", zh: "包" }
+    ],
+    sentences: [
+      { en: "He is the person who called me.", pron: "히 이즈 더 퍼슨 후 콜드 미.", ko: "그분이 저한테 전화한 사람이에요." },
+      { en: "This is the bag that I bought.", pron: "디스 이즈 더 백 댓 아이 보트.", ko: "이게 제가 산 가방이에요." },
+      { en: "I know a woman who speaks English.", pron: "아이 노 어 우먼 후 스픽스 잉글리시.", ko: "영어 하는 여자분을 알아요." }
+    ],
+    challenge: { en: "The woman who wears glasses is my neighbor.", pron: "더 우먼 후 웨어즈 글래시즈 이즈 마이 네이버.", ko: "안경 쓴 여자분이 제 이웃이에요." },
+    grammar: "중국어와 한국어는 꾸미는 말이 <b>앞</b>에 와요 → '给我打电话<b>的</b>人'. 영어는 반대로 <b>뒤</b>에 붙여요 → the person <b>who</b> called me. 사람 뒤에는 <b>who</b>, 물건 뒤에는 <b>that</b>을 놓고 설명을 이어요. who와 that이 중국어 '的' 역할을 한다고 생각하면 쉬워요. 순서: 먼저 '사람 / 물건'을 말하고 → who / that → 설명. buy(사다)의 과거는 <b>bought</b>(보트)예요.",
+    dialogue: [
+      { who: "A", en: "Who is that ___?", answer: "woman" },
+      { who: "B", en: "She is the person ___ called me yesterday.", answer: "who" },
+      { who: "A", en: "The woman who wears ___?", answer: "glasses" },
+      { who: "B", en: "Yes. She is a teacher who ___ my daughter.", answer: "helps" },
+      { who: "A", en: "I see. Is this her bag?", answer: "" },
+      { who: "B", en: "No. This is the bag ___ I bought.", answer: "that" }
+    ],
+    quizLabel: "Day 54 복습 퀴즈",
+    quiz: [
+      { q: "'약국이 어디 있는지 아세요?'를 영어로?", a: "Do you know where the pharmacy is?" },
+      { q: "'언제 닫는지 모르겠어요'를 영어로?", a: "I don't know when it closes." },
+      { q: "Do you know where the bank ( )? 빈칸에 들어갈 말은?", a: "is (is가 맨 뒤로 가요)" }
+    ]
+  },
+  {
+    day: 56,
+    title: "~한 곳, ~한 날 (where / when)",
+    situation: "고향과 추억의 장소를 설명해요.",
+    words: [
+      { en: "restaurant", pron: "레스토랑", ko: "식당", zh: "餐厅" },
+      { en: "hometown", pron: "홈타운", ko: "고향", zh: "家乡" },
+      { en: "born", pron: "본", ko: "태어난", zh: "出生" },
+      { en: "city", pron: "시티", ko: "도시", zh: "城市" },
+      { en: "remember", pron: "리멤버", ko: "기억하다", zh: "记得" }
+    ],
+    sentences: [
+      { en: "This is the restaurant where we met.", pron: "디스 이즈 더 레스토랑 웨어 위 멧.", ko: "여기가 우리가 만난 식당이에요." },
+      { en: "My hometown is a small city.", pron: "마이 홈타운 이즈 어 스몰 시티.", ko: "제 고향은 작은 도시예요." },
+      { en: "I was born in a small city.", pron: "아이 워즈 본 인 어 스몰 시티.", ko: "저는 작은 도시에서 태어났어요." }
+    ],
+    challenge: { en: "I remember the day when we first met.", pron: "아이 리멤버 더 데이 웬 위 퍼스트 멧.", ko: "우리가 처음 만난 날을 기억해요." },
+    grammar: "어제와 같은 방법이에요. 장소 뒤에는 <b>where</b> + 문장, 때 뒤에는 <b>when</b> + 문장 → the restaurant <b>where</b> we met (우리가 만난 식당) / the day <b>when</b> we met (우리가 만난 날). 중국어 '我们见面<b>的</b>餐厅'과 순서가 반대예요. '태어났다'는 <b>was born</b> (Day 47의 '~되었어요' 틀)이라서 I born ❌ / I <b>was</b> born ⭕. meet(만나다)의 과거는 <b>met</b>이에요.",
+    dialogue: [
+      { who: "A", en: "Where is your ___?", answer: "hometown" },
+      { who: "B", en: "It's a small ___ in China.", answer: "city" },
+      { who: "A", en: "Were you ___ there?", answer: "born" },
+      { who: "B", en: "Yes. And this is the restaurant ___ I met my husband.", answer: "where" },
+      { who: "A", en: "Wow. Do you ___ that day?", answer: "remember" },
+      { who: "B", en: "Of course!", answer: "" }
+    ],
+    quizLabel: "Day 55 복습 퀴즈",
+    quiz: [
+      { q: "'그분이 저한테 전화한 사람이에요'를 영어로?", a: "He is the person who called me." },
+      { q: "'이게 제가 산 가방이에요'를 영어로?", a: "This is the bag that I bought." },
+      { q: "사람을 꾸밀 때는 who일까요, that일까요?", a: "who (물건은 that)" }
+    ]
+  },
+  {
+    day: 57,
+    title: "너무 ~해요 / 충분해요 (too / enough)",
+    situation: "음식이 너무 짜다, 가방이 너무 무겁다고 말해요.",
+    words: [
+      { en: "enough", pron: "이너프", ko: "충분한, 충분히", zh: "够" },
+      { en: "heavy", pron: "헤비", ko: "무거운", zh: "重" },
+      { en: "sweet", pron: "스윗", ko: "단", zh: "甜" },
+      { en: "salty", pron: "솔티", ko: "짠", zh: "咸" },
+      { en: "carry", pron: "캐리", ko: "들다, 나르다", zh: "拿，搬" }
+    ],
+    sentences: [
+      { en: "This soup is too salty.", pron: "디스 수프 이즈 투 솔티.", ko: "이 국은 너무 짜요." },
+      { en: "This bag is too heavy to carry.", pron: "디스 백 이즈 투 헤비 투 캐리.", ko: "이 가방은 너무 무거워서 못 들어요." },
+      { en: "We have enough time.", pron: "위 해브 이너프 타임.", ko: "시간은 충분해요." }
+    ],
+    challenge: { en: "It's not sweet enough for the kids.", pron: "잇츠 낫 스윗 이너프 포 더 키즈.", ko: "아이들한테는 덜 달아요." },
+    grammar: "<b>too</b> + 상태 말 = '너무' (지나쳐서 <b>안 좋다</b>는 뜻). very(아주)와 달라요 → It's very sweet. (아주 달아요 — 좋을 수도 있음) / It's <b>too</b> sweet. (너무 달아서 싫어요) 중국어 '<b>太</b>咸了'와 같아요. <b>too ~ to</b> + 동사 = 너무 ~해서 못 해요. <b>enough</b>는 자리를 조심해요 → 물건 <b>앞</b>: enough time / 상태 말 <b>뒤</b>: sweet enough ⭕ / enough sweet ❌",
+    dialogue: [
+      { who: "A", en: "How is the soup?", answer: "" },
+      { who: "B", en: "It's ___ salty for me.", answer: "too" },
+      { who: "A", en: "Sorry. Is the cake ___ enough?", answer: "sweet" },
+      { who: "B", en: "It's good. But it's not sweet ___ for the kids.", answer: "enough" },
+      { who: "A", en: "Okay. Can you ___ this bag?", answer: "carry" },
+      { who: "B", en: "No, it's too ___ to carry.", answer: "heavy" }
+    ],
+    quizLabel: "Day 56 복습 퀴즈",
+    quiz: [
+      { q: "'여기가 우리가 만난 식당이에요'를 영어로?", a: "This is the restaurant where we met." },
+      { q: "'저는 작은 도시에서 태어났어요'를 영어로?", a: "I was born in a small city." },
+      { q: "'태어났다'는 I born일까요, I was born일까요?", a: "I was born" }
+    ]
+  },
+  {
+    day: 58,
+    title: "해라 / 하지 마 (Do ~ / Don't ~ / Be ~)",
+    situation: "집에서 아이에게 손 씻기, 조심하기를 말해요.",
+    words: [
+      { en: "forget", pron: "포겟", ko: "잊다", zh: "忘记" },
+      { en: "careful", pron: "케어풀", ko: "조심하는", zh: "小心" },
+      { en: "touch", pron: "터치", ko: "만지다", zh: "碰，摸" },
+      { en: "turn off", pron: "턴 오프", ko: "끄다", zh: "关掉" },
+      { en: "wash", pron: "워시", ko: "씻다", zh: "洗" }
+    ],
+    sentences: [
+      { en: "Don't forget to wash your hands.", pron: "돈트 포겟 투 워시 유어 핸즈.", ko: "손 씻는 거 잊지 마." },
+      { en: "Be careful, it's hot.", pron: "비 케어풀, 잇츠 핫.", ko: "조심해, 뜨거워." },
+      { en: "Please turn off the TV.", pron: "플리즈 턴 오프 더 티비.", ko: "TV 좀 꺼 줘." }
+    ],
+    challenge: { en: "Don't touch it, and be careful.", pron: "돈트 터치 잇, 앤 비 케어풀.", ko: "만지지 말고 조심해." },
+    grammar: "시킬 때는 '누가'를 빼고 <b>동사 원래 모양</b>으로 바로 시작해요 → <b>Wash</b> your hands. 하지 말라고 할 때는 앞에 <b>Don't</b> → <b>Don't</b> touch it. 여기서도 상태 / 행동 틀이 그대로예요. 행동을 시키면 동사로(Wash ~), <b>상태</b>를 시키면 <b>Be</b> + 상태 말로 → <b>Be</b> careful. / <b>Be</b> quiet. (Careful! 만 말해도 통해요.) <b>Don't forget to</b> + 동사 = ~하는 거 잊지 마. please를 붙이면 부드러워져요.",
+    dialogue: [
+      { who: "A", en: "Mom, I'm hungry.", answer: "" },
+      { who: "B", en: "Okay. ___ your hands first.", answer: "Wash" },
+      { who: "A", en: "Can I help you cook?", answer: "" },
+      { who: "B", en: "Sure. But be ___. It's hot.", answer: "careful" },
+      { who: "A", en: "Okay. I won't ___ it.", answer: "touch" },
+      { who: "B", en: "Good. And don't ___ to turn off the TV.", answer: "forget" }
+    ],
+    quizLabel: "Day 57 복습 퀴즈",
+    quiz: [
+      { q: "'이 국은 너무 짜요'를 영어로?", a: "This soup is too salty." },
+      { q: "'시간은 충분해요'를 영어로?", a: "We have enough time." },
+      { q: "'충분히 달다'는 enough sweet일까요, sweet enough일까요?", a: "sweet enough" }
+    ]
+  },
+  {
+    day: 59,
+    title: "~하게 해 주다 (let / make / help)",
+    situation: "\"내가 도와줄게\" \"찾는 것 좀 도와줘\"를 말해요.",
+    words: [
+      { en: "let", pron: "렛", ko: "~하게 해 주다", zh: "让" },
+      { en: "show", pron: "쇼", ko: "보여 주다", zh: "给…看" },
+      { en: "laugh", pron: "래프", ko: "웃다", zh: "笑" },
+      { en: "find", pron: "파인드", ko: "찾다", zh: "找到" },
+      { en: "funny", pron: "퍼니", ko: "웃긴", zh: "好笑" }
+    ],
+    sentences: [
+      { en: "Let me help you.", pron: "렛 미 헬프 유.", ko: "제가 도와줄게요." },
+      { en: "She makes me laugh every day.", pron: "쉬 메익스 미 래프 에브리 데이.", ko: "아이가 매일 저를 웃게 해요." },
+      { en: "Can you help me find it?", pron: "캔 유 헬프 미 파인드 잇?", ko: "그거 찾는 것 좀 도와줄래요?" }
+    ],
+    challenge: { en: "Let me show you how to do it.", pron: "렛 미 쇼 유 하우 투 두 잇.", ko: "어떻게 하는지 보여 줄게요." },
+    grammar: "세 동사 모두 <b>동사 + 사람 + 원래 모양</b> 순서예요. <b>let</b> = 하게 해 주다 (Let me ~ = 제가 ~할게요) / <b>make</b> = ~하게 만들다 / <b>help</b> = ~하는 것을 돕다. 중국어는 '<b>让</b>我帮你'도 '她<b>让</b>我笑'도 모두 让이지만, 영어는 허락이면 let, 그렇게 만드는 것이면 make로 나눠요. 사람 뒤에 <b>to를 넣지 않아요</b> → Let me <b>to</b> help ❌ / Let me help ⭕",
+    dialogue: [
+      { who: "A", en: "I can't find my phone.", answer: "" },
+      { who: "B", en: "___ me help you.", answer: "Let" },
+      { who: "A", en: "Thanks. Can you help me ___ it?", answer: "find" },
+      { who: "B", en: "Sure. Here it is! It was in the fridge.", answer: "" },
+      { who: "A", en: "Oh no! You always ___ me laugh.", answer: "make" },
+      { who: "B", en: "Let me ___ you something funny, too.", answer: "show" }
+    ],
+    quizLabel: "Day 58 복습 퀴즈",
+    quiz: [
+      { q: "'손 씻는 거 잊지 마'를 영어로?", a: "Don't forget to wash your hands." },
+      { q: "'조심해, 뜨거워'를 영어로?", a: "Be careful, it's hot." },
+      { q: "'조심해'는 Do careful일까요, Be careful일까요?", a: "Be careful (상태를 시킬 때는 Be)" }
+    ]
+  },
+  {
+    day: 60,
+    title: "예전과 지금 비교해 말하기 + Day 51~59 총정리",
+    situation: "\"생활이 어떻게 달라졌어요?\"에 서너 문장으로 대답해요. (말하기 시험 맛보기)",
+    words: [
+      { en: "change", pron: "체인지", ko: "바뀌다, 바꾸다", zh: "变，改变" },
+      { en: "life", pron: "라이프", ko: "삶, 생활", zh: "生活" },
+      { en: "different", pron: "디퍼런트", ko: "다른", zh: "不同" },
+      { en: "these days", pron: "디즈 데이즈", ko: "요즘", zh: "最近" },
+      { en: "healthy", pron: "헬시", ko: "건강한, 몸에 좋은", zh: "健康" }
+    ],
+    sentences: [
+      { en: "My life is different now.", pron: "마이 라이프 이즈 디퍼런트 나우.", ko: "제 생활은 이제 달라요." },
+      { en: "I used to be too busy.", pron: "아이 유스 투 비 투 비지.", ko: "예전에는 너무 바빴어요." },
+      { en: "These days, I have enough time.", pron: "디즈 데이즈, 아이 해브 이너프 타임.", ko: "요즘은 시간이 충분해요." }
+    ],
+    challenge: { en: "I cook healthy food that my kids like.", pron: "아이 쿡 헬시 푸드 댓 마이 키즈 라이크.", ko: "아이들이 좋아하는 건강한 음식을 만들어요." },
+    grammar: "'달라진 점'을 묻는 질문은 <b>세 칸 틀</b>로 대답해요 → ① 예전: I <b>used to</b> ~ ② 지금: <b>These days</b>, I ~ ③ 느낌이나 이유: I'm happy <b>because</b> ~. 이것으로 새 문법은 거의 끝났어요. 내일부터는 배운 문법으로 상황별 문장을 늘려요.<br><b>한눈에 정리 (Day 51~59)</b> — 좀 / 하나도: some / any · 많이 / 조금: a lot of / a few / a little · 예전에는: used to · 공손하게 묻기: Do you know where ~ is? · 꾸미기: 사람 who / 물건 that / 장소 where / 때 when · 너무 / 충분히: too / enough · 시키기: Wash ~ / Don't ~ / Be ~ · 하게 하기: let / make / help + 사람 + 원래 모양",
+    dialogue: [
+      { who: "A", en: "Has your ___ changed a lot?", answer: "life" },
+      { who: "B", en: "Yes. It's very ___ now.", answer: "different" },
+      { who: "A", en: "How?", answer: "" },
+      { who: "B", en: "I ___ to be too busy.", answer: "used" },
+      { who: "A", en: "And now?", answer: "" },
+      { who: "B", en: "___ days, I have enough time to cook.", answer: "These" }
+    ],
+    quizLabel: "Day 51~59 총복습 퀴즈",
+    quiz: [
+      { q: "(Day 51 · 하나도) '과일이 하나도 없어요'를 영어로?", a: "We don't have any fruit." },
+      { q: "(Day 52 · 많이) '아이는 숙제가 많아요'를 영어로?", a: "She has a lot of homework." },
+      { q: "(Day 53 · 예전에는) '예전에는 중국에 살았어요'를 영어로?", a: "I used to live in China." },
+      { q: "(Day 54 · 공손하게) '약국이 어디 있는지 아세요?'를 영어로?", a: "Do you know where the pharmacy is?" },
+      { q: "(Day 57 · 너무) '이 국은 너무 짜요'를 영어로?", a: "This soup is too salty." },
+      { q: "(Day 59 · 하게 하기) '제가 도와줄게요'를 영어로?", a: "Let me help you." }
+    ]
+  },
+  {
+    day: 61,
+    title: "학교 상담 ① 아이 학교생활 묻기",
+    situation: "선생님과 상담하면서 아이가 학교에서 어떻게 지내는지 물어봐요.",
+    words: [
+      { en: "get along", pron: "겟 얼롱", ko: "잘 지내다, 사이좋게 지내다", zh: "相处" },
+      { en: "classmate", pron: "클래스메이트", ko: "반 친구", zh: "同学" },
+      { en: "shy", pron: "샤이", ko: "수줍은", zh: "害羞" },
+      { en: "subject", pron: "서브젝트", ko: "과목", zh: "科目" },
+      { en: "math", pron: "매스", ko: "수학", zh: "数学" }
+    ],
+    sentences: [
+      { en: "How is she doing at school?", pron: "하우 이즈 쉬 두잉 앳 스쿨?", ko: "아이가 학교에서 어떻게 지내나요?" },
+      { en: "Does she get along with her classmates?", pron: "더즈 쉬 겟 얼롱 위드 허 클래스메이츠?", ko: "반 친구들과 잘 지내나요?" },
+      { en: "What subject does she like most?", pron: "왓 서브젝트 더즈 쉬 라이크 모스트?", ko: "어떤 과목을 가장 좋아하나요?" }
+    ],
+    challenge: { en: "She is a little shy at first.", pron: "쉬 이즈 어 리틀 샤이 앳 퍼스트.", ko: "아이가 처음에는 조금 수줍어해요." },
+    grammar: "오늘부터는 새 문법 대신 <b>상황별 통문장</b>이에요. 상담에서는 질문 세 개만 준비하면 돼요 → ① 전체: <b>How is she doing</b> at school? ② 친구: Does she <b>get along with</b> ~? ③ 공부: <b>What subject</b> ~? 모두 배운 틀이에요 (①은 Day 14의 '하는 중', ②③은 Day 17·29의 행동 질문). 선생님 대답에 자주 나오는 말: She is doing well.(잘하고 있어요) / She needs more practice.(연습이 더 필요해요)",
+    dialogue: [
+      { who: "A", en: "How is she ___ at school?", answer: "doing" },
+      { who: "B", en: "She is doing well. She likes ___.", answer: "math" },
+      { who: "A", en: "Does she get ___ with her classmates?", answer: "along" },
+      { who: "B", en: "Yes. She is a little ___, but she has good friends.", answer: "shy" },
+      { who: "A", en: "Good. What ___ is hard for her?", answer: "subject" },
+      { who: "B", en: "English is a little hard for her.", answer: "" }
+    ],
+    quizLabel: "Day 60 복습 퀴즈",
+    quiz: [
+      { q: "'제 생활은 이제 달라요'를 영어로?", a: "My life is different now." },
+      { q: "'요즘은 시간이 충분해요'를 영어로?", a: "These days, I have enough time." },
+      { q: "'예전에는 너무 바빴어요'를 영어로?", a: "I used to be too busy." }
+    ]
+  },
+  {
+    day: 62,
+    title: "학교 상담 ② 걱정 말하고 조언 구하기",
+    situation: "아이 영어가 걱정된다고 말하고, 집에서 어떻게 도울지 물어봐요.",
+    words: [
+      { en: "improve", pron: "임프루브", ko: "나아지다, 향상시키다", zh: "提高" },
+      { en: "advice", pron: "어드바이스", ko: "조언", zh: "建议" },
+      { en: "level", pron: "레벨", ko: "수준", zh: "水平" },
+      { en: "grade", pron: "그레이드", ko: "성적, 학년", zh: "成绩，年级" },
+      { en: "let me know", pron: "렛 미 노", ko: "알려 주세요", zh: "告诉我" }
+    ],
+    sentences: [
+      { en: "I'm worried about her English.", pron: "아임 워리드 어바웃 허 잉글리시.", ko: "아이 영어가 걱정돼요." },
+      { en: "How can I help her at home?", pron: "하우 캔 아이 헬프 허 앳 홈?", ko: "집에서 어떻게 도와줄 수 있을까요?" },
+      { en: "Please let me know anytime.", pron: "플리즈 렛 미 노 애니타임.", ko: "언제든지 알려 주세요." }
+    ],
+    challenge: { en: "Do you have any advice for me?", pron: "두 유 해브 애니 어드바이스 포 미?", ko: "저에게 해 주실 조언이 있을까요?" },
+    grammar: "걱정을 말할 때는 <b>I'm worried about</b> + 걱정거리. 도움을 구할 때는 <b>How can I</b> + 동사? 마지막 인사로 <b>Please let me know.</b>(알려 주세요)를 붙이면 예의 바르게 들려요. let me know는 Day 59의 let + 사람 + 원래 모양이에요. <b>advice</b>는 셀 수 없는 말이라서 an advice ❌ / advices ❌, <b>some advice / any advice</b> ⭕. 고맙다는 말은 Thank you for + 물건 → Thank you for the advice.",
+    dialogue: [
+      { who: "A", en: "I'm ___ about her English.", answer: "worried" },
+      { who: "B", en: "Don't worry. Her ___ is okay.", answer: "level" },
+      { who: "A", en: "How can I ___ her at home?", answer: "help" },
+      { who: "B", en: "Reading English books every day will help.", answer: "" },
+      { who: "A", en: "Thank you for the ___.", answer: "advice" },
+      { who: "B", en: "You're welcome. Her grades will ___ soon.", answer: "improve" }
+    ],
+    quizLabel: "Day 61 복습 퀴즈",
+    quiz: [
+      { q: "'아이가 학교에서 어떻게 지내나요?'를 영어로?", a: "How is she doing at school?" },
+      { q: "'반 친구들과 잘 지내나요?'를 영어로?", a: "Does she get along with her classmates?" },
+      { q: "'~와 잘 지내다'는 get along 뒤에 무엇을 붙일까요?", a: "with (get along with)" }
+    ]
+  },
+  {
+    day: 63,
+    title: "병원에서 증상 말하기",
+    situation: "병원에서 어디가 아픈지, 언제부터 아팠는지 말해요.",
+    words: [
+      { en: "hurt", pron: "허트", ko: "아프다", zh: "疼" },
+      { en: "stomach", pron: "스터먹", ko: "배", zh: "肚子" },
+      { en: "headache", pron: "헤데이크", ko: "두통", zh: "头疼" },
+      { en: "cough", pron: "코프", ko: "기침", zh: "咳嗽" },
+      { en: "appointment", pron: "어포인트먼트", ko: "(병원) 예약", zh: "预约" }
+    ],
+    sentences: [
+      { en: "My stomach hurts a lot.", pron: "마이 스터먹 허츠 얼랏.", ko: "배가 많이 아파요." },
+      { en: "I have a headache and a cough.", pron: "아이 해브 어 헤데이크 앤 어 코프.", ko: "두통이 있고 기침을 해요." },
+      { en: "I'd like to make an appointment.", pron: "아이드 라이크 투 메이크 언 어포인트먼트.", ko: "진료 예약을 하고 싶어요." }
+    ],
+    challenge: { en: "She has had a fever since last night.", pron: "쉬 해즈 해드 어 피버 신스 래스트 나잇.", ko: "아이가 어젯밤부터 열이 있어요." },
+    grammar: "아픈 곳을 말하는 틀은 두 가지예요. ① <b>아픈 곳 + hurts</b> → My stomach hurt<b>s</b>. (행동 틀이라 s가 붙어요) ② <b>I have a</b> + 증상 이름 → I have a headache / a cough / a fever. 중국어 '我头疼'처럼 말하려면 ①번, '我有…'처럼 말하려면 ②번이에요. 언제부터인지는 Day 45의 <b>have had ~ since</b> / <b>for</b>. <b>I'd like to</b> = I want to의 공손한 말이에요. stomach의 ch는 'ㅋ' 소리예요.",
+    dialogue: [
+      { who: "A", en: "What's the problem today?", answer: "" },
+      { who: "B", en: "My ___ hurts a lot.", answer: "stomach" },
+      { who: "A", en: "Do you have a fever?", answer: "" },
+      { who: "B", en: "No. But I have a ___ and a cough.", answer: "headache" },
+      { who: "A", en: "How long have you had the ___?", answer: "cough" },
+      { who: "B", en: "___ yesterday.", answer: "Since" }
+    ],
+    quizLabel: "Day 62 복습 퀴즈",
+    quiz: [
+      { q: "'아이 영어가 걱정돼요'를 영어로?", a: "I'm worried about her English." },
+      { q: "'집에서 어떻게 도와줄 수 있을까요?'를 영어로?", a: "How can I help her at home?" },
+      { q: "advice에 s를 붙일 수 있을까요?", a: "아니요 (셀 수 없는 말이에요)" }
+    ]
+  },
+  {
+    day: 64,
+    title: "약국에서 약 사기",
+    situation: "약국에서 감기약을 사고, 어떻게 먹는지 물어봐요.",
+    words: [
+      { en: "pill", pron: "필", ko: "알약", zh: "药片" },
+      { en: "meal", pron: "밀", ko: "식사", zh: "饭，一顿饭" },
+      { en: "after", pron: "애프터", ko: "~ 후에", zh: "…以后" },
+      { en: "sore throat", pron: "쏘어 쓰로트", ko: "목 아픔", zh: "嗓子疼" },
+      { en: "runny nose", pron: "러니 노즈", ko: "콧물", zh: "流鼻涕" }
+    ],
+    sentences: [
+      { en: "I have a sore throat.", pron: "아이 해브 어 쏘어 쓰로트.", ko: "목이 아파요." },
+      { en: "Do you have something for a cold?", pron: "두 유 해브 썸띵 포 어 콜드?", ko: "감기에 먹는 약 있나요?" },
+      { en: "Take one pill after each meal.", pron: "테이크 원 필 애프터 이치 밀.", ko: "식사 후에 한 알씩 드세요." }
+    ],
+    challenge: { en: "How many times a day should I take it?", pron: "하우 메니 타임즈 어 데이 슈드 아이 테이크 잇?", ko: "하루에 몇 번 먹어야 하나요?" },
+    grammar: "약을 '먹다'는 eat가 아니라 <b>take</b>예요 → <b>take</b> medicine ⭕ / eat medicine ❌ (중국어 '吃药'와 달라요). 약을 찾을 때는 <b>something for</b> + 증상 → something for a cold / a headache. 횟수는 <b>once / twice / three times</b> + <b>a day</b>(하루에). 시간은 <b>after</b> each meal(식후) / <b>before</b> each meal(식전). cold는 '추운'도 되고 '감기'도 돼요 → I have <b>a</b> cold. (감기 걸렸어요)",
+    dialogue: [
+      { who: "A", en: "Hello. I have a sore ___.", answer: "throat" },
+      { who: "B", en: "Do you have a ___ nose, too?", answer: "runny" },
+      { who: "A", en: "Yes. Do you have something for a cold?", answer: "" },
+      { who: "B", en: "Yes. Take one ___ after each meal.", answer: "pill" },
+      { who: "A", en: "How many times a day?", answer: "" },
+      { who: "B", en: "Three times, ___ each meal.", answer: "after" }
+    ],
+    quizLabel: "Day 63 복습 퀴즈",
+    quiz: [
+      { q: "'배가 많이 아파요'를 영어로?", a: "My stomach hurts a lot." },
+      { q: "'진료 예약을 하고 싶어요'를 영어로?", a: "I'd like to make an appointment." },
+      { q: "'두통이 있어요'를 I have로 말하면?", a: "I have a headache." }
+    ]
+  },
+  {
+    day: 65,
+    title: "옷 가게에서",
+    situation: "옷을 입어 보고, 다른 치수와 다른 색이 있는지 물어봐요.",
+    words: [
+      { en: "size", pron: "사이즈", ko: "치수", zh: "尺码" },
+      { en: "try on", pron: "트라이 온", ko: "입어 보다", zh: "试穿" },
+      { en: "color", pron: "컬러", ko: "색", zh: "颜色" },
+      { en: "fit", pron: "핏", ko: "(몸에) 맞다", zh: "合身" },
+      { en: "fitting room", pron: "피팅 룸", ko: "탈의실", zh: "试衣间" }
+    ],
+    sentences: [
+      { en: "Can I try this on?", pron: "캔 아이 트라이 디스 온?", ko: "이거 입어 봐도 돼요?" },
+      { en: "Do you have a bigger size?", pron: "두 유 해브 어 비거 사이즈?", ko: "더 큰 치수 있나요?" },
+      { en: "It doesn't fit me.", pron: "잇 더즌트 핏 미.", ko: "저한테 안 맞아요." }
+    ],
+    challenge: { en: "Do you have this in another color?", pron: "두 유 해브 디스 인 어나더 컬러?", ko: "이거 다른 색도 있나요?" },
+    grammar: "<b>try on</b>은 두 단어가 한 덩어리예요. this / it처럼 짧은 말은 <b>가운데</b>에 넣어요 → try <b>this</b> on ⭕ / try on this (어색해요). pick her up(Day 5)과 같은 규칙이에요. 치수는 Day 34의 비교를 그대로 써요 → a <b>bigger</b> size / a <b>smaller</b> size. '다른 색으로'는 <b>in</b> another color (색 앞에는 in). 살 때는 <b>I'll take it.</b>(이걸로 할게요), 안 살 때는 I'll think about it.(생각해 볼게요)",
+    dialogue: [
+      { who: "A", en: "Excuse me. Can I ___ this on?", answer: "try" },
+      { who: "B", en: "Sure. The fitting ___ is over there.", answer: "room" },
+      { who: "A", en: "It doesn't ___ me. Do you have a bigger one?", answer: "fit" },
+      { who: "B", en: "Yes. Here is a bigger ___.", answer: "size" },
+      { who: "A", en: "Thanks. Do you have this in another ___?", answer: "color" },
+      { who: "B", en: "Yes, we have black and white.", answer: "" }
+    ],
+    quizLabel: "Day 64 복습 퀴즈",
+    quiz: [
+      { q: "'목이 아파요'를 영어로?", a: "I have a sore throat." },
+      { q: "'식사 후에 한 알씩 드세요'를 영어로?", a: "Take one pill after each meal." },
+      { q: "'약을 먹다'는 eat medicine일까요, take medicine일까요?", a: "take medicine" }
+    ]
+  },
+  {
+    day: 66,
+    title: "교환과 환불",
+    situation: "산 물건에 문제가 있어서 환불이나 교환을 요청해요.",
+    words: [
+      { en: "exchange", pron: "익스체인지", ko: "교환하다", zh: "换" },
+      { en: "refund", pron: "리펀드", ko: "환불", zh: "退款" },
+      { en: "receipt", pron: "리시트", ko: "영수증", zh: "小票，收据" },
+      { en: "broken", pron: "브로큰", ko: "고장 난, 깨진", zh: "坏了" },
+      { en: "return", pron: "리턴", ko: "반품하다, 돌려주다", zh: "退货" }
+    ],
+    sentences: [
+      { en: "I'd like to return this.", pron: "아이드 라이크 투 리턴 디스.", ko: "이거 반품하고 싶어요." },
+      { en: "Can I get a refund?", pron: "캔 아이 겟 어 리펀드?", ko: "환불받을 수 있나요?" },
+      { en: "Here is my receipt.", pron: "히어 리즈 마이 리시트.", ko: "여기 영수증이요." }
+    ],
+    challenge: { en: "It was broken when I opened it.", pron: "잇 워즈 브로큰 웬 아이 오픈드 잇.", ko: "열어 보니 고장 나 있었어요." },
+    grammar: "반품할 때는 세 마디 순서로 말해요 → ① 원하는 것: <b>I'd like to return</b> this. ② 이유: It was <b>broken</b>. / It doesn't <b>fit</b>. ③ 요청: Can I <b>get a refund</b>? / Can I <b>exchange</b> it? '~로 바꾸다'는 exchange it <b>for</b> a new one. <b>receipt</b>의 p는 소리가 나지 않아요 (리시<b>트</b>). broken은 break(깨다)의 세 번째 모양이에요.",
+    dialogue: [
+      { who: "A", en: "Hello. I'd like to ___ this.", answer: "return" },
+      { who: "B", en: "What's the problem?", answer: "" },
+      { who: "A", en: "It was ___ when I opened it.", answer: "broken" },
+      { who: "B", en: "I'm sorry. Do you have the ___?", answer: "receipt" },
+      { who: "A", en: "Yes, here it is. Can I get a ___?", answer: "refund" },
+      { who: "B", en: "Sure. Or you can ___ it for a new one.", answer: "exchange" }
+    ],
+    quizLabel: "Day 65 복습 퀴즈",
+    quiz: [
+      { q: "'이거 입어 봐도 돼요?'를 영어로?", a: "Can I try this on?" },
+      { q: "'저한테 안 맞아요'를 영어로?", a: "It doesn't fit me." },
+      { q: "'더 큰 치수'를 영어로?", a: "a bigger size" }
+    ]
+  },
+  {
+    day: 67,
+    title: "전화로 예약하기",
+    situation: "식당에 전화해서 자리를 예약하고, 바꾸거나 취소해요.",
+    words: [
+      { en: "reservation", pron: "레저베이션", ko: "(식당·숙소) 예약", zh: "预订" },
+      { en: "book", pron: "북", ko: "예약하다", zh: "订" },
+      { en: "available", pron: "어베일러블", ko: "가능한, 비어 있는", zh: "有空位，可用" },
+      { en: "cancel", pron: "캔슬", ko: "취소하다", zh: "取消" },
+      { en: "hold on", pron: "홀드 온", ko: "잠깐만요 (전화에서)", zh: "稍等" }
+    ],
+    sentences: [
+      { en: "I'd like to make a reservation.", pron: "아이드 라이크 투 메이크 어 레저베이션.", ko: "예약하고 싶어요." },
+      { en: "Do you have a table for five?", pron: "두 유 해브 어 테이블 포 파이브?", ko: "다섯 명 자리 있나요?" },
+      { en: "Can I change my reservation?", pron: "캔 아이 체인지 마이 레저베이션?", ko: "예약을 바꿀 수 있나요?" }
+    ],
+    challenge: { en: "Sorry, I have to cancel my reservation.", pron: "쏘리, 아이 해브 투 캔슬 마이 레저베이션.", ko: "죄송하지만 예약을 취소해야 해요." },
+    grammar: "예약은 말이 두 가지예요. 식당·숙소는 <b>reservation</b>, 병원·미용실처럼 사람을 만나는 약속은 <b>appointment</b>(Day 63). 둘 다 <b>make</b>와 같이 써요 → make a reservation. <b>book</b>은 '책'도 되지만 동사로는 '예약하다'예요 → book a table. 전화에서는 인원(for five), 날짜와 시간(on Saturday at six, Day 41)을 말하면 끝나요. <b>Hold on, please.</b>는 '잠깐만 기다려 주세요'예요.",
+    dialogue: [
+      { who: "A", en: "Hello. I'd like to make a ___.", answer: "reservation" },
+      { who: "B", en: "Sure. For how many people?", answer: "" },
+      { who: "A", en: "Five. Is a table ___ at six?", answer: "available" },
+      { who: "B", en: "___ on, please. Yes, it is.", answer: "Hold" },
+      { who: "A", en: "Great. Can I ___ it for Saturday?", answer: "book" },
+      { who: "B", en: "Sure. Please call us if you need to ___.", answer: "cancel" }
+    ],
+    quizLabel: "Day 66 복습 퀴즈",
+    quiz: [
+      { q: "'이거 반품하고 싶어요'를 영어로?", a: "I'd like to return this." },
+      { q: "'환불받을 수 있나요?'를 영어로?", a: "Can I get a refund?" },
+      { q: "receipt에서 소리가 나지 않는 글자는?", a: "p" }
+    ]
+  },
+  {
+    day: 68,
+    title: "집에 초대하기",
+    situation: "이웃이나 아이 친구 엄마를 저녁 식사에 초대해요.",
+    words: [
+      { en: "invite", pron: "인바이트", ko: "초대하다", zh: "邀请" },
+      { en: "come over", pron: "컴 오버", ko: "(집에) 놀러 오다", zh: "来家里" },
+      { en: "Saturday", pron: "새터데이", ko: "토요일", zh: "星期六" },
+      { en: "welcome", pron: "웰컴", ko: "환영받는", zh: "欢迎" },
+      { en: "join", pron: "조인", ko: "함께하다", zh: "加入，一起" }
+    ],
+    sentences: [
+      { en: "Can you come over this Saturday?", pron: "캔 유 컴 오버 디스 새터데이?", ko: "이번 토요일에 우리 집에 올 수 있어요?" },
+      { en: "I'd like to invite you to dinner.", pron: "아이드 라이크 투 인바이트 유 투 디너.", ko: "저녁 식사에 초대하고 싶어요." },
+      { en: "You don't have to bring anything.", pron: "유 돈트 해브 투 브링 애니띵.", ko: "아무것도 안 가져오셔도 돼요." }
+    ],
+    challenge: { en: "We'd love to. What time should we come?", pron: "위드 러브 투. 왓 타임 슈드 위 컴?", ko: "좋아요. 몇 시에 가면 될까요?" },
+    grammar: "초대는 세 단계예요 → ① 시간 되는지: <b>Are you free</b> this Saturday? ② 초대: <b>I'd like to invite you to</b> dinner. / Can you <b>come over</b>? ③ 부담 덜어 주기: <b>You don't have to</b> bring anything. (Day 26의 '안 해도 돼요') 초대를 받았을 때 좋으면 <b>I'd love to.</b> (기꺼이요) this Saturday 앞에는 on을 안 붙여요 (Day 41 규칙).",
+    dialogue: [
+      { who: "A", en: "Can you come ___ this Saturday?", answer: "over" },
+      { who: "B", en: "Yes, I think so. Why?", answer: "" },
+      { who: "A", en: "I'd like to ___ you to dinner.", answer: "invite" },
+      { who: "B", en: "Thank you! Can my kids ___ us?", answer: "join" },
+      { who: "A", en: "Of course. Everyone is ___.", answer: "welcome" },
+      { who: "B", en: "Great. What should I bring?", answer: "" }
+    ],
+    quizLabel: "Day 67 복습 퀴즈",
+    quiz: [
+      { q: "'예약하고 싶어요'를 영어로?", a: "I'd like to make a reservation." },
+      { q: "'다섯 명 자리 있나요?'를 영어로?", a: "Do you have a table for five?" },
+      { q: "병원 예약은 reservation일까요, appointment일까요?", a: "appointment" }
+    ]
+  },
+  {
+    day: 69,
+    title: "부드럽게 거절하기",
+    situation: "초대를 받았는데 갈 수 없을 때 기분 상하지 않게 거절해요.",
+    words: [
+      { en: "afraid", pron: "어프레이드", ko: "(I'm afraid) 유감이지만", zh: "恐怕" },
+      { en: "maybe", pron: "메이비", ko: "아마, 어쩌면", zh: "也许" },
+      { en: "next time", pron: "넥스트 타임", ko: "다음에", zh: "下次" },
+      { en: "another", pron: "어나더", ko: "다른, 또 하나의", zh: "另一个" },
+      { en: "kind", pron: "카인드", ko: "친절한", zh: "亲切，好心" }
+    ],
+    sentences: [
+      { en: "I'm afraid I can't make it.", pron: "아임 어프레이드 아이 캔트 메이크 잇.", ko: "죄송하지만 못 갈 것 같아요." },
+      { en: "Maybe we can meet next time.", pron: "메이비 위 캔 밋 넥스트 타임.", ko: "다음에 만나면 좋겠어요." },
+      { en: "Thank you for inviting me.", pron: "땡큐 포 인바이팅 미.", ko: "초대해 줘서 고마워요." }
+    ],
+    challenge: { en: "How about another day? I'm free on Monday.", pron: "하우 어바웃 어나더 데이? 아임 프리 온 먼데이.", ko: "다른 날은 어때요? 월요일에 시간 돼요." },
+    grammar: "영어로 거절할 때 No만 말하면 차갑게 들려요. <b>세 마디</b>를 붙여요 → ① 고마움: <b>Thank you for inviting</b> me. ② 거절: <b>I'm afraid</b> I can't <b>make it</b>. ③ 다음 약속: <b>Maybe next time.</b> / <b>How about another day?</b> I'm afraid는 '무섭다'가 아니라 '유감이지만'이라는 쿠션 말이에요 (중국어 '<b>恐怕</b>'). <b>make it</b>은 '(약속에) 가다, 시간 맞추다'라는 뜻이에요. Thank you for 뒤의 동사는 <b>ing</b> 모양이에요.",
+    dialogue: [
+      { who: "A", en: "Can you come to my party on Friday?", answer: "" },
+      { who: "B", en: "I'm ___ I can't make it. I have plans.", answer: "afraid" },
+      { who: "A", en: "Oh, that's too bad.", answer: "" },
+      { who: "B", en: "Thank you for ___ me. It's very kind of you.", answer: "inviting" },
+      { who: "A", en: "How about ___ day?", answer: "another" },
+      { who: "B", en: "___ next week. I will text you.", answer: "Maybe" }
+    ],
+    quizLabel: "Day 68 복습 퀴즈",
+    quiz: [
+      { q: "'저녁 식사에 초대하고 싶어요'를 영어로?", a: "I'd like to invite you to dinner." },
+      { q: "'아무것도 안 가져오셔도 돼요'를 영어로?", a: "You don't have to bring anything." },
+      { q: "초대받고 '기꺼이요' 하고 대답할 때는?", a: "I'd love to." }
+    ]
+  },
+  {
+    day: 70,
+    title: "가벼운 대화 (날씨·주말) + Day 61~69 총정리",
+    situation: "아는 사람을 만났을 때 날씨와 주말 이야기로 짧게 대화해요.",
+    words: [
+      { en: "weather", pron: "웨더", ko: "날씨", zh: "天气" },
+      { en: "sunny", pron: "써니", ko: "맑은", zh: "晴朗" },
+      { en: "windy", pron: "윈디", ko: "바람 부는", zh: "有风" },
+      { en: "umbrella", pron: "엄브렐러", ko: "우산", zh: "雨伞" },
+      { en: "by the way", pron: "바이 더 웨이", ko: "그런데, 그건 그렇고", zh: "对了" }
+    ],
+    sentences: [
+      { en: "The weather is so nice today.", pron: "더 웨더 이즈 쏘 나이스 투데이.", ko: "오늘 날씨가 정말 좋네요." },
+      { en: "It's sunny but a little windy.", pron: "잇츠 써니 벗 어 리틀 윈디.", ko: "맑은데 바람이 조금 불어요." },
+      { en: "By the way, how was your weekend?", pron: "바이 더 웨이, 하우 워즈 유어 위켄드?", ko: "그런데 주말은 어떠셨어요?" }
+    ],
+    challenge: { en: "You should take an umbrella just in case.", pron: "유 슈드 테이크 언 엄브렐러 저스트 인 케이스.", ko: "혹시 모르니까 우산 챙기세요." },
+    grammar: "가벼운 대화는 <b>세 박자</b>예요 → ① 날씨 한마디: The weather is so nice. ② 질문 하나: <b>By the way</b>, how was your weekend? ③ 맞장구: <b>Really?</b> / <b>That's great.</b> / <b>Me too.</b> / <b>That sounds fun.</b> 날씨는 항상 <b>It's</b>로 시작해요 → It's sunny / windy / cold / raining.<br><b>한눈에 정리 (Day 61~69)</b> — 상담: How is she doing? / I'm worried about ~ · 병원: My ~ hurts / I have a ~ · 약국: something for a cold / take medicine · 옷 가게: Can I try this on? / a bigger size · 반품: I'd like to return this / get a refund · 예약: make a reservation · 초대: I'd like to invite you / come over · 거절: I'm afraid I can't make it",
+    dialogue: [
+      { who: "A", en: "The ___ is so nice today.", answer: "weather" },
+      { who: "B", en: "Yes! It's ___ but a little windy.", answer: "sunny" },
+      { who: "A", en: "By the ___, how was your weekend?", answer: "way" },
+      { who: "B", en: "It was great. We went hiking.", answer: "" },
+      { who: "A", en: "Really? That sounds fun.", answer: "" },
+      { who: "B", en: "But it will rain tomorrow. Take an ___.", answer: "umbrella" }
+    ],
+    quizLabel: "Day 61~69 총복습 퀴즈",
+    quiz: [
+      { q: "(Day 61 · 상담) '아이가 학교에서 어떻게 지내나요?'를 영어로?", a: "How is she doing at school?" },
+      { q: "(Day 63 · 병원) '배가 많이 아파요'를 영어로?", a: "My stomach hurts a lot." },
+      { q: "(Day 65 · 옷 가게) '이거 입어 봐도 돼요?'를 영어로?", a: "Can I try this on?" },
+      { q: "(Day 66 · 반품) '환불받을 수 있나요?'를 영어로?", a: "Can I get a refund?" },
+      { q: "(Day 67 · 예약) '예약하고 싶어요'를 영어로?", a: "I'd like to make a reservation." },
+      { q: "(Day 69 · 거절) '죄송하지만 못 갈 것 같아요'를 영어로?", a: "I'm afraid I can't make it." }
+    ]
+  },
+  {
+    day: 71,
+    title: "아이와 영어로 ① 아침 준비",
+    situation: "아침에 아이를 깨우고 학교 갈 준비를 시켜요.",
+    words: [
+      { en: "get up", pron: "겟 업", ko: "(자리에서) 일어나다", zh: "起床" },
+      { en: "brush", pron: "브러시", ko: "닦다, 빗다", zh: "刷" },
+      { en: "teeth", pron: "티스", ko: "이 (tooth의 여럿 모양)", zh: "牙" },
+      { en: "get dressed", pron: "겟 드레스트", ko: "옷을 입다", zh: "穿衣服" },
+      { en: "backpack", pron: "백팩", ko: "책가방", zh: "书包" }
+    ],
+    sentences: [
+      { en: "Time to get up, sweetie.", pron: "타임 투 겟 업, 스위티.", ko: "일어날 시간이야, 우리 딸." },
+      { en: "Brush your teeth and get dressed.", pron: "브러시 유어 티스 앤 겟 드레스트.", ko: "이 닦고 옷 입어." },
+      { en: "Did you pack your backpack?", pron: "디 쥬 팩 유어 백팩?", ko: "책가방 챙겼어?" }
+    ],
+    challenge: { en: "Hurry up, or you will be late.", pron: "허리 업, 오어 유 윌 비 레이트.", ko: "서둘러, 안 그러면 늦어." },
+    grammar: "오늘부터 열흘은 <b>집에서 아이에게 쓰는 문장</b>이에요. 매일 한 문장만 실제로 써 보세요. 아침 문장은 거의 Day 58의 '시키기' 틀이에요 → <b>Brush</b> your teeth. / <b>Get</b> dressed. <b>Time to</b> + 동사 = ~할 시간이야 (It's time to의 줄임). <b>~, or</b> … = 안 그러면 … (Hurry up, <b>or</b> you will be late.) <b>sweetie</b>는 아이를 다정하게 부르는 말이에요 (honey도 같아요). teeth는 tooth(이 하나)의 여럿 모양이에요.",
+    dialogue: [
+      { who: "A", en: "Good morning. Time to get ___.", answer: "up" },
+      { who: "B", en: "Five more minutes, Mom.", answer: "" },
+      { who: "A", en: "No. ___ your teeth and get dressed.", answer: "Brush" },
+      { who: "B", en: "Okay. Where is my ___?", answer: "backpack" },
+      { who: "A", en: "It's next to the door. ___ up, or you will be late.", answer: "Hurry" },
+      { who: "B", en: "I'm ready! Let's go.", answer: "" }
+    ],
+    quizLabel: "Day 70 복습 퀴즈",
+    quiz: [
+      { q: "'오늘 날씨가 정말 좋네요'를 영어로?", a: "The weather is so nice today." },
+      { q: "'그런데 주말은 어떠셨어요?'를 영어로?", a: "By the way, how was your weekend?" },
+      { q: "날씨를 말할 때 문장은 무엇으로 시작할까요?", a: "It's (It's sunny.)" }
+    ]
+  },
+  {
+    day: 72,
+    title: "아이와 영어로 ② \"학교 어땠어?\"",
+    situation: "학교에서 돌아온 아이에게 오늘 하루를 물어봐요.",
+    words: [
+      { en: "happen", pron: "해픈", ko: "(일이) 일어나다", zh: "发生" },
+      { en: "special", pron: "스페셜", ko: "특별한", zh: "特别" },
+      { en: "lunch", pron: "런치", ko: "점심", zh: "午饭" },
+      { en: "play", pron: "플레이", ko: "놀다", zh: "玩" },
+      { en: "interesting", pron: "인터레스팅", ko: "흥미로운, 재미있는", zh: "有趣" }
+    ],
+    sentences: [
+      { en: "How was school today?", pron: "하우 워즈 스쿨 투데이?", ko: "오늘 학교 어땠어?" },
+      { en: "What did you learn today?", pron: "왓 디 쥬 런 투데이?", ko: "오늘 뭐 배웠어?" },
+      { en: "Did anything special happen?", pron: "디드 애니띵 스페셜 해픈?", ko: "특별한 일 있었어?" }
+    ],
+    challenge: { en: "Who did you play with at lunch?", pron: "후 디 쥬 플레이 위드 앳 런치?", ko: "점심때 누구랑 놀았어?" },
+    grammar: "\"How was school?\"만 물으면 아이는 \"Good.\" 한마디로 끝내요. <b>구체적으로</b> 물으면 대화가 길어져요 → <b>What</b> did you learn? / <b>Who</b> did you play with? / Did <b>anything special</b> happen? 모두 지난 일이라서 <b>was / did</b>를 써요 (Day 18·19·29). 꾸미는 말이 뒤에 오는 것도 눈여겨보세요 → anything <b>special</b> (special anything ❌). 아이 대답에는 맞장구를 쳐 주세요 → Really? / That's interesting!",
+    dialogue: [
+      { who: "A", en: "How ___ school today?", answer: "was" },
+      { who: "B", en: "It was good.", answer: "" },
+      { who: "A", en: "What did you ___ today?", answer: "learn" },
+      { who: "B", en: "We learned about animals. It was ___.", answer: "interesting" },
+      { who: "A", en: "Nice. Who did you ___ with?", answer: "play" },
+      { who: "B", en: "I played with my friends after ___.", answer: "lunch" }
+    ],
+    quizLabel: "Day 71 복습 퀴즈",
+    quiz: [
+      { q: "'이 닦고 옷 입어'를 영어로?", a: "Brush your teeth and get dressed." },
+      { q: "'책가방 챙겼어?'를 영어로?", a: "Did you pack your backpack?" },
+      { q: "'일어날 시간이야'를 Time to로 말하면?", a: "Time to get up." }
+    ]
+  },
+  {
+    day: 73,
+    title: "아이와 영어로 ③ 숙제 봐 주기",
+    situation: "아이 숙제를 같이 보면서 도와줘요.",
+    words: [
+      { en: "problem", pron: "프라블럼", ko: "문제", zh: "题，问题" },
+      { en: "difficult", pron: "디피컬트", ko: "어려운", zh: "难" },
+      { en: "correct", pron: "커렉트", ko: "맞는, 올바른", zh: "正确" },
+      { en: "mistake", pron: "미스테이크", ko: "실수", zh: "错误" },
+      { en: "almost", pron: "올모스트", ko: "거의", zh: "差不多，差一点" }
+    ],
+    sentences: [
+      { en: "Do you have any homework today?", pron: "두 유 해브 애니 홈워크 투데이?", ko: "오늘 숙제 있어?" },
+      { en: "Let's do it together.", pron: "렛츠 두 잇 투게더.", ko: "같이 해 보자." },
+      { en: "It's okay to make mistakes.", pron: "잇츠 오케이 투 메이크 미스테익스.", ko: "틀려도 괜찮아." }
+    ],
+    challenge: { en: "This problem is difficult, so let me help.", pron: "디스 프라블럼 이즈 디피컬트, 쏘 렛 미 헬프.", ko: "이 문제는 어려우니까 내가 도와줄게." },
+    grammar: "아이가 틀렸을 때 Wrong!(틀렸어) 대신 <b>Almost!</b>(거의 맞았어) / <b>Try again.</b>(다시 해 봐)라고 말해 주세요. 영어권 부모와 선생님이 많이 쓰는 말이에요. <b>It's okay to</b> + 동사 = ~해도 괜찮아. '실수하다'는 do가 아니라 <b>make</b> a mistake예요 (중국어 '<b>犯</b>错'처럼 짝이 정해져 있어요). 엄마도 모르는 문제는 <b>Let's find out together.</b>(같이 알아보자)라고 하면 돼요.",
+    dialogue: [
+      { who: "A", en: "Do you have any ___ today?", answer: "homework" },
+      { who: "B", en: "Yes. But this problem is too ___.", answer: "difficult" },
+      { who: "A", en: "Let me see. Let's do it together.", answer: "" },
+      { who: "B", en: "Is this ___?", answer: "correct" },
+      { who: "A", en: "___! Try again.", answer: "Almost" },
+      { who: "B", en: "Oh, I see my ___.", answer: "mistake" }
+    ],
+    quizLabel: "Day 72 복습 퀴즈",
+    quiz: [
+      { q: "'오늘 학교 어땠어?'를 영어로?", a: "How was school today?" },
+      { q: "'오늘 뭐 배웠어?'를 영어로?", a: "What did you learn today?" },
+      { q: "'특별한 일'은 special anything일까요, anything special일까요?", a: "anything special" }
+    ]
+  },
+  {
+    day: 74,
+    title: "아이와 영어로 ④ 칭찬하고 격려하기",
+    situation: "아이가 열심히 했을 때 칭찬하고, 힘들어할 때 응원해요.",
+    words: [
+      { en: "proud", pron: "프라우드", ko: "자랑스러운", zh: "骄傲，自豪" },
+      { en: "job", pron: "잡", ko: "일 (Great job! 잘했어!)", zh: "工作（做得好）" },
+      { en: "hard", pron: "하드", ko: "열심히, 어려운", zh: "努力，难" },
+      { en: "give up", pron: "기브 업", ko: "포기하다", zh: "放弃" },
+      { en: "believe", pron: "빌리브", ko: "믿다", zh: "相信" }
+    ],
+    sentences: [
+      { en: "I'm so proud of you.", pron: "아임 쏘 프라우드 오브 유.", ko: "네가 정말 자랑스러워." },
+      { en: "You did a great job.", pron: "유 디드 어 그레이트 잡.", ko: "정말 잘했어." },
+      { en: "You worked really hard.", pron: "유 워크트 리얼리 하드.", ko: "정말 열심히 했구나." }
+    ],
+    challenge: { en: "Don't give up. I believe in you.", pron: "돈트 기브 업. 아이 빌리브 인 유.", ko: "포기하지 마. 엄마는 널 믿어." },
+    grammar: "칭찬은 결과보다 <b>노력</b>을 말해 주면 더 힘이 돼요 → You are smart.(똑똑하구나)보다 You <b>worked hard</b>.(열심히 했구나). <b>proud of</b> + 사람 = ~가 자랑스럽다. <b>believe in</b> + 사람 = 그 사람을 믿고 응원하다 (believe you는 '네 말을 믿는다'는 뜻이라 달라요). <b>hard</b>는 뜻이 두 가지예요 → It's hard.(어려워) / work hard(열심히 일하다). 짧은 칭찬: Good job! / Well done! / Nice try!(잘 시도했어)",
+    dialogue: [
+      { who: "A", en: "Mom, I finished my book report.", answer: "" },
+      { who: "B", en: "Wow! You did a great ___.", answer: "job" },
+      { who: "A", en: "But it was really difficult.", answer: "" },
+      { who: "B", en: "I know. You worked very ___.", answer: "hard" },
+      { who: "A", en: "I wanted to give ___.", answer: "up" },
+      { who: "B", en: "But you didn't. I'm so ___ of you.", answer: "proud" }
+    ],
+    quizLabel: "Day 73 복습 퀴즈",
+    quiz: [
+      { q: "'같이 해 보자'를 영어로?", a: "Let's do it together." },
+      { q: "'틀려도 괜찮아'를 영어로?", a: "It's okay to make mistakes." },
+      { q: "아이가 거의 맞혔을 때 해 주는 한마디는?", a: "Almost! Try again." }
+    ]
+  },
+  {
+    day: 75,
+    title: "아이와 영어로 ⑤ 같이 요리하기",
+    situation: "아이와 저녁을 만들면서 섞기, 넣기, 맛보기를 시켜요.",
+    words: [
+      { en: "cut", pron: "컷", ko: "자르다", zh: "切" },
+      { en: "mix", pron: "믹스", ko: "섞다", zh: "搅拌" },
+      { en: "add", pron: "애드", ko: "넣다, 더하다", zh: "加" },
+      { en: "salt", pron: "솔트", ko: "소금", zh: "盐" },
+      { en: "taste", pron: "테이스트", ko: "맛보다, 맛", zh: "尝，味道" }
+    ],
+    sentences: [
+      { en: "Can you help me cook?", pron: "캔 유 헬프 미 쿡?", ko: "요리하는 것 좀 도와줄래?" },
+      { en: "Mix the eggs and add salt.", pron: "믹스 디 에그즈 앤 애드 솔트.", ko: "달걀을 섞고 소금을 넣어." },
+      { en: "Let's taste it together.", pron: "렛츠 테이스트 잇 투게더.", ko: "같이 맛보자." }
+    ],
+    challenge: { en: "Be careful when you cut the vegetables.", pron: "비 케어풀 웬 유 컷 더 베지터블즈.", ko: "채소 자를 때 조심해." },
+    grammar: "요리 문장은 손으로 하는 행동이라 몸으로 외워져요. 순서 말을 붙이면 더 좋아요 → <b>First</b>, cut. <b>Then</b>, mix. <b>Finally</b>, taste. 요리 동사 네 개: <b>cut</b>(자르다) · <b>mix</b>(섞다) · <b>add</b>(넣다) · <b>taste</b>(맛보다). 맛을 물을 때는 <b>How does it taste?</b> → It tastes good / salty / sweet. (Day 48의 look처럼 taste 뒤에 상태 말이 바로 와요.) vegetable은 '베지터블'로 세 조각으로 읽어요.",
+    dialogue: [
+      { who: "A", en: "Can you ___ me cook dinner?", answer: "help" },
+      { who: "B", en: "Sure! What should I do?", answer: "" },
+      { who: "A", en: "___ the eggs, please.", answer: "Mix" },
+      { who: "B", en: "Okay. Should I ___ some salt?", answer: "add" },
+      { who: "A", en: "Yes, just a little. Now let's ___ it.", answer: "taste" },
+      { who: "B", en: "Yum! It's delicious.", answer: "" }
+    ],
+    quizLabel: "Day 74 복습 퀴즈",
+    quiz: [
+      { q: "'네가 정말 자랑스러워'를 영어로?", a: "I'm so proud of you." },
+      { q: "'정말 열심히 했구나'를 영어로?", a: "You worked really hard." },
+      { q: "'포기하지 마'를 영어로?", a: "Don't give up." }
+    ]
+  },
+  {
+    day: 76,
+    title: "아이와 영어로 ⑥ 책과 영상 이야기",
+    situation: "아이가 읽은 책이나 본 영상에 대해 물어봐요.",
+    words: [
+      { en: "story", pron: "스토리", ko: "이야기", zh: "故事" },
+      { en: "character", pron: "캐릭터", ko: "등장인물", zh: "人物，角色" },
+      { en: "part", pron: "파트", ko: "부분", zh: "部分" },
+      { en: "ending", pron: "엔딩", ko: "결말", zh: "结局" },
+      { en: "boring", pron: "보링", ko: "지루한", zh: "无聊" }
+    ],
+    sentences: [
+      { en: "What is the story about?", pron: "왓 이즈 더 스토리 어바웃?", ko: "무슨 이야기야?" },
+      { en: "Who is your favorite character?", pron: "후 이즈 유어 페이버릿 캐릭터?", ko: "가장 좋아하는 인물이 누구야?" },
+      { en: "What was the best part?", pron: "왓 워즈 더 베스트 파트?", ko: "어느 부분이 제일 좋았어?" }
+    ],
+    challenge: { en: "I liked the ending, but it was sad.", pron: "아이 라익트 디 엔딩, 벗 잇 워즈 새드.", ko: "결말은 좋았는데 슬펐어." },
+    grammar: "책 이야기는 질문 <b>세 개</b>면 돼요 → ① 내용: What is it <b>about</b>? ② 인물: Who is your <b>favorite character</b>? ③ 느낌: What was <b>the best part</b>? 아이가 영어로 대답하기 어려워하면 한국어로 대답해도 괜찮아요. 엄마가 영어로 묻는 것만으로도 충분해요. <b>boring</b>(지루한)과 <b>bored</b>(지루해하는)를 구분해요 → The book is boring. / I'm bored. character의 ch는 'ㅋ' 소리예요.",
+    dialogue: [
+      { who: "A", en: "What are you reading?", answer: "" },
+      { who: "B", en: "A ___ about a dog.", answer: "story" },
+      { who: "A", en: "Who is your favorite ___?", answer: "character" },
+      { who: "B", en: "The dog! He is funny.", answer: "" },
+      { who: "A", en: "What was the best ___?", answer: "part" },
+      { who: "B", en: "The ___. It was not boring at all.", answer: "ending" }
+    ],
+    quizLabel: "Day 75 복습 퀴즈",
+    quiz: [
+      { q: "'요리하는 것 좀 도와줄래?'를 영어로?", a: "Can you help me cook?" },
+      { q: "'같이 맛보자'를 영어로?", a: "Let's taste it together." },
+      { q: "'달걀을 섞고 소금을 넣어'를 영어로?", a: "Mix the eggs and add salt." }
+    ]
+  },
+  {
+    day: 77,
+    title: "아이와 영어로 ⑦ 주말 계획 세우기",
+    situation: "주말에 어디 갈지 아이에게 고르게 해요.",
+    words: [
+      { en: "zoo", pron: "주", ko: "동물원", zh: "动物园" },
+      { en: "museum", pron: "뮤지엄", ko: "박물관", zh: "博物馆" },
+      { en: "movie", pron: "무비", ko: "영화", zh: "电影" },
+      { en: "choose", pron: "추즈", ko: "고르다", zh: "选" },
+      { en: "excited", pron: "익사이티드", ko: "신난, 기대되는", zh: "兴奋，期待" }
+    ],
+    sentences: [
+      { en: "Where do you want to go?", pron: "웨어 두 유 원 투 고?", ko: "어디 가고 싶어?" },
+      { en: "We can go to the zoo.", pron: "위 캔 고 투 더 주.", ko: "동물원에 갈 수 있어." },
+      { en: "You can choose this time.", pron: "유 캔 추즈 디스 타임.", ko: "이번에는 네가 골라." }
+    ],
+    challenge: { en: "If it rains, let's watch a movie instead.", pron: "이프 잇 레인즈, 렛츠 와치 어 무비 인스테드.", ko: "비가 오면 대신 영화 보자." },
+    grammar: "계획 세우기는 배운 문법이 다 모여요 → 물어보기: Where do you <b>want to</b> go? (Day 27) / 제안: We <b>can</b> go to ~. / <b>How about</b> the zoo? (Day 37) / 조건: <b>If</b> it rains, ~ (Day 38). <b>excited</b>(신난)는 사람 기분에, <b>exciting</b>(신나는)은 물건이나 일에 써요 → I'm excit<b>ed</b>. / The zoo is excit<b>ing</b>. Day 76의 bored / boring과 같은 규칙이에요.",
+    dialogue: [
+      { who: "A", en: "Where do you ___ to go this weekend?", answer: "want" },
+      { who: "B", en: "Can we go to the ___?", answer: "zoo" },
+      { who: "A", en: "Sure. Or the museum. You can ___.", answer: "choose" },
+      { who: "B", en: "The zoo! I'm so ___.", answer: "excited" },
+      { who: "A", en: "If it rains, let's watch a ___ instead.", answer: "movie" },
+      { who: "B", en: "Okay, Mom.", answer: "" }
+    ],
+    quizLabel: "Day 76 복습 퀴즈",
+    quiz: [
+      { q: "'무슨 이야기야?'를 영어로?", a: "What is the story about?" },
+      { q: "'어느 부분이 제일 좋았어?'를 영어로?", a: "What was the best part?" },
+      { q: "'그 책은 지루해'는 The book is bored일까요, boring일까요?", a: "boring" }
+    ]
+  },
+  {
+    day: 78,
+    title: "아이와 영어로 ⑧ 집안 규칙 말하기",
+    situation: "숙제 먼저, 방 정리, TV 시간 같은 규칙을 말해요.",
+    words: [
+      { en: "rule", pron: "룰", ko: "규칙", zh: "规则" },
+      { en: "tidy up", pron: "타이디 업", ko: "정리하다", zh: "收拾" },
+      { en: "room", pron: "룸", ko: "방", zh: "房间" },
+      { en: "bedtime", pron: "베드타임", ko: "잘 시간", zh: "睡觉时间" },
+      { en: "first", pron: "퍼스트", ko: "먼저, 첫째", zh: "先，第一" }
+    ],
+    sentences: [
+      { en: "Please tidy up your room.", pron: "플리즈 타이디 업 유어 룸.", ko: "방 좀 정리해 줘." },
+      { en: "Homework first, then you can play.", pron: "홈워크 퍼스트, 덴 유 캔 플레이.", ko: "숙제 먼저 하고, 그다음에 놀아." },
+      { en: "It's almost bedtime, so stop now.", pron: "잇츠 올모스트 베드타임, 쏘 스탑 나우.", ko: "이제 곧 잘 시간이니까 그만해." }
+    ],
+    challenge: { en: "That's the rule. Thirty minutes of TV only.", pron: "댓츠 더 룰. 써티 미니츠 오브 티비 온리.", ko: "그게 규칙이야. TV는 30분만." },
+    grammar: "규칙은 짧고 분명하게 말해요. <b>~ first, then</b> … = ~ 먼저, 그다음에 … (Homework <b>first</b>, <b>then</b> you can play.) 허락은 <b>You can</b> ~, 금지는 <b>You can't</b> ~ / <b>No</b> + 물건 (No TV today.). 시간을 줄 때는 <b>Five more minutes.</b>(5분만 더) 화난 말투 대신 <b>That's the rule.</b>(그게 규칙이야)이라고 차분하게 말하면 돼요. tidy up도 pick up처럼 가운데에 넣을 수 있어요 → tidy <b>it</b> up.",
+    dialogue: [
+      { who: "A", en: "Mom, can I watch TV?", answer: "" },
+      { who: "B", en: "Homework ___, then you can watch.", answer: "first" },
+      { who: "A", en: "I ___ finished it.", answer: "already" },
+      { who: "B", en: "Good. Then ___ up your room, too.", answer: "tidy" },
+      { who: "A", en: "Okay. How long can I watch?", answer: "" },
+      { who: "B", en: "Thirty minutes. That's the ___.", answer: "rule" }
+    ],
+    quizLabel: "Day 77 복습 퀴즈",
+    quiz: [
+      { q: "'어디 가고 싶어?'를 영어로?", a: "Where do you want to go?" },
+      { q: "'이번에는 네가 골라'를 영어로?", a: "You can choose this time." },
+      { q: "'나 신나'는 I'm exciting일까요, I'm excited일까요?", a: "I'm excited" }
+    ]
+  },
+  {
+    day: 79,
+    title: "아이와 영어로 ⑨ 잠자리 대화",
+    situation: "자기 전에 하루를 묻고, 안아 주고, 잘 자라고 인사해요.",
+    words: [
+      { en: "dream", pron: "드림", ko: "꿈", zh: "梦" },
+      { en: "hug", pron: "허그", ko: "포옹, 안아 주다", zh: "拥抱" },
+      { en: "light", pron: "라이트", ko: "불, 전등", zh: "灯" },
+      { en: "blanket", pron: "블랭킷", ko: "이불, 담요", zh: "被子，毯子" },
+      { en: "goodnight", pron: "굿나잇", ko: "잘 자", zh: "晚安" }
+    ],
+    sentences: [
+      { en: "Did you have a good day?", pron: "디 쥬 해브 어 굿 데이?", ko: "오늘 좋은 하루였어?" },
+      { en: "Give me a hug.", pron: "기브 미 어 허그.", ko: "안아 줘." },
+      { en: "Goodnight, and sweet dreams.", pron: "굿나잇, 앤 스윗 드림즈.", ko: "잘 자, 좋은 꿈 꿔." }
+    ],
+    challenge: { en: "I love you. See you in the morning.", pron: "아이 러브 유. 씨 유 인 더 모닝.", ko: "사랑해. 아침에 보자." },
+    grammar: "잠자리 문장은 매일 똑같이 반복하기 때문에 영어 습관을 들이기 가장 좋아요. 오늘 밤부터 <b>Goodnight, sweet dreams.</b> 한 문장만 해 보세요. <b>Give me</b> + 물건 = ~을 줘 (Give me a hug. / Give me five. 하이파이브!) 불은 <b>turn off</b> the light(끄다, Day 58) / <b>turn on</b> the light(켜다). '꿈을 꾸다'는 <b>have</b> a dream이에요 (중국어 '<b>做</b>梦'처럼 make를 쓰지 않아요).",
+    dialogue: [
+      { who: "A", en: "Did you have a good ___?", answer: "day" },
+      { who: "B", en: "Yes. It was fun.", answer: "" },
+      { who: "A", en: "Good. Give me a ___.", answer: "hug" },
+      { who: "B", en: "Mom, can you turn off the ___?", answer: "light" },
+      { who: "A", en: "Sure. Here is your ___.", answer: "blanket" },
+      { who: "B", en: "Thanks. ___, Mom.", answer: "Goodnight" }
+    ],
+    quizLabel: "Day 78 복습 퀴즈",
+    quiz: [
+      { q: "'방 좀 정리해 줘'를 영어로?", a: "Please tidy up your room." },
+      { q: "'숙제 먼저 하고, 그다음에 놀아'를 영어로?", a: "Homework first, then you can play." },
+      { q: "'5분만 더'를 영어로?", a: "Five more minutes." }
+    ]
+  },
+  {
+    day: 80,
+    title: "아이와 5분 영어 시간 + Day 71~79 총정리",
+    situation: "하루 5분, 아이와 영어로만 말하는 시간을 만들어요.",
+    words: [
+      { en: "turn", pron: "턴", ko: "차례", zh: "轮到，次序" },
+      { en: "repeat", pron: "리피트", ko: "따라 말하다, 반복하다", zh: "重复，跟读" },
+      { en: "pronounce", pron: "프러나운스", ko: "발음하다", zh: "发音" },
+      { en: "teach", pron: "티치", ko: "가르치다", zh: "教" },
+      { en: "slow down", pron: "슬로 다운", ko: "천천히 하다", zh: "慢一点" }
+    ],
+    sentences: [
+      { en: "Let's speak English for five minutes.", pron: "렛츠 스픽 잉글리시 포 파이브 미니츠.", ko: "5분 동안 영어로 말하자." },
+      { en: "Can you teach me this word?", pron: "캔 유 티치 미 디스 워드?", ko: "이 단어 좀 가르쳐 줄래?" },
+      { en: "It's your turn now.", pron: "잇츠 유어 턴 나우.", ko: "이제 네 차례야." }
+    ],
+    challenge: { en: "How do you pronounce this word?", pron: "하우 두 유 프러나운스 디스 워드?", ko: "이 단어는 어떻게 발음해?" },
+    grammar: "아이와 영어 시간을 할 때는 엄마가 선생님이 되지 않아도 돼요. 오히려 <b>아이에게 물어보세요</b> → Can you <b>teach</b> me? / How do you <b>pronounce</b> this? 아이는 가르치면서 더 잘 배우고, 엄마가 틀려도 계속 말하는 모습을 보게 돼요. 못 알아들으면 <b>Slow down, please.</b> / Can you say that again? (Day 25)<br><b>한눈에 정리 (Day 71~79)</b> — 아침: Time to get up / Hurry up · 하교: How was school? / What did you learn? · 숙제: Let's do it together / Almost! · 칭찬: I'm proud of you / You worked hard · 요리: Mix, add, taste · 책: What is it about? · 주말: Where do you want to go? · 규칙: Homework first, then ~ · 잠자리: Goodnight, sweet dreams",
+    dialogue: [
+      { who: "A", en: "Let's speak English for five ___.", answer: "minutes" },
+      { who: "B", en: "Okay, Mom. You go first.", answer: "" },
+      { who: "A", en: "How do you ___ this word?", answer: "pronounce" },
+      { who: "B", en: "\"Vegetable.\" ___ after me.", answer: "Repeat" },
+      { who: "A", en: "Vegetable. Thank you for ___ me.", answer: "teaching" },
+      { who: "B", en: "Good job, Mom! Now it's my ___.", answer: "turn" }
+    ],
+    quizLabel: "Day 71~79 총복습 퀴즈",
+    quiz: [
+      { q: "(Day 71 · 아침) '이 닦고 옷 입어'를 영어로?", a: "Brush your teeth and get dressed." },
+      { q: "(Day 72 · 하교) '오늘 학교 어땠어?'를 영어로?", a: "How was school today?" },
+      { q: "(Day 73 · 숙제) '같이 해 보자'를 영어로?", a: "Let's do it together." },
+      { q: "(Day 74 · 칭찬) '네가 정말 자랑스러워'를 영어로?", a: "I'm so proud of you." },
+      { q: "(Day 78 · 규칙) '방 좀 정리해 줘'를 영어로?", a: "Please tidy up your room." },
+      { q: "(Day 79 · 잠자리) '안아 줘'를 영어로?", a: "Give me a hug." }
+    ]
+  },
+  {
+    day: 81,
+    title: "말하기 연습 ① 1분 자기소개",
+    situation: "질문: \"Please introduce yourself.\" (자기소개를 해 주세요.)",
+    words: [
+      { en: "introduce", pron: "인트로듀스", ko: "소개하다", zh: "介绍" },
+      { en: "myself", pron: "마이셀프", ko: "나 자신", zh: "我自己" },
+      { en: "originally", pron: "오리지널리", ko: "원래", zh: "原来，原本" },
+      { en: "raise", pron: "레이즈", ko: "(아이를) 키우다", zh: "养育" },
+      { en: "goal", pron: "골", ko: "목표", zh: "目标" }
+    ],
+    sentences: [
+      { en: "Let me introduce myself.", pron: "렛 미 인트로듀스 마이셀프.", ko: "제 소개를 할게요." },
+      { en: "I'm originally from China.", pron: "아임 오리지널리 프롬 차이나.", ko: "저는 원래 중국 출신이에요." },
+      { en: "My goal is to speak English.", pron: "마이 골 이즈 투 스픽 잉글리시.", ko: "제 목표는 영어로 말하는 거예요." }
+    ],
+    challenge: { en: "I'm raising my kids and studying English.", pron: "아임 레이징 마이 키즈 앤 스터딩 잉글리시.", ko: "아이들을 키우면서 영어를 공부하고 있어요." },
+    grammar: "오늘부터는 <b>질문에 길게 대답하는 연습</b>이에요. 방법: 위의 질문을 보고 → 틀에 내 이야기를 넣어 → 소리 내어 3번 말해요. 폰으로 <b>녹음해서 들어 보면</b> 가장 빨리 늘어요. 자기소개는 <b>네 칸 틀</b> → ① 시작: Let me introduce myself. ② 출신과 사는 곳: I'm originally from ~, but I live in ~. ③ 하는 일: I'm ~ing. ④ 목표: My goal is to ~. 이름, 숫자, 하는 일은 내 것으로 바꿔 말하세요.",
+    dialogue: [
+      { who: "A", en: "Please ___ yourself.", answer: "introduce" },
+      { who: "B", en: "Sure. Let me introduce ___.", answer: "myself" },
+      { who: "A", en: "Where are you from?", answer: "" },
+      { who: "B", en: "I'm ___ from China, but I live in Korea.", answer: "originally" },
+      { who: "A", en: "What do you do?", answer: "" },
+      { who: "B", en: "I'm ___ my kids. My goal is to speak English.", answer: "raising" }
+    ],
+    quizLabel: "Day 80 복습 퀴즈",
+    quiz: [
+      { q: "'5분 동안 영어로 말하자'를 영어로?", a: "Let's speak English for five minutes." },
+      { q: "'이제 네 차례야'를 영어로?", a: "It's your turn now." },
+      { q: "'이 단어는 어떻게 발음해?'를 영어로?", a: "How do you pronounce this word?" }
+    ]
+  },
+  {
+    day: 82,
+    title: "말하기 연습 ② 가족 소개",
+    situation: "질문: \"Tell me about your family.\" (가족에 대해 말해 주세요.)",
+    words: [
+      { en: "member", pron: "멤버", ko: "구성원", zh: "成员" },
+      { en: "oldest", pron: "올디스트", ko: "첫째의, 가장 나이 많은", zh: "最大的" },
+      { en: "youngest", pron: "영기스트", ko: "막내의, 가장 어린", zh: "最小的" },
+      { en: "cute", pron: "큐트", ko: "귀여운", zh: "可爱" },
+      { en: "talkative", pron: "토커티브", ko: "말이 많은", zh: "话多" }
+    ],
+    sentences: [
+      { en: "There are five members in my family.", pron: "데어 라 파이브 멤버즈 인 마이 패밀리.", ko: "우리 가족은 다섯 명이에요." },
+      { en: "My oldest daughter likes reading.", pron: "마이 올디스트 도터 라익스 리딩.", ko: "첫째 딸은 책 읽기를 좋아해요." },
+      { en: "My youngest is very cute.", pron: "마이 영기스트 이즈 베리 큐트.", ko: "막내는 아주 귀여워요." }
+    ],
+    challenge: { en: "We are very close, and we talk a lot.", pron: "위 아 베리 클로스, 앤 위 토크 얼랏.", ko: "우리는 아주 가깝고 이야기를 많이 해요." },
+    grammar: "가족 소개 <b>네 칸 틀</b> → ① 몇 명: <b>There are</b> ~ members in my family. (Day 31) ② 한 사람씩: My <b>oldest</b> ~ / My <b>youngest</b> ~ (Day 35의 '가장') ③ 좋아하는 것: She <b>likes</b> ~ing. (Day 44) ④ 분위기: We are very close. 여기서 <b>close</b>(클로<b>스</b>)는 '가까운'이에요. '닫다'(클로<b>즈</b>, Day 54)와 글자는 같고 끝소리가 달라요. 숫자와 내용은 우리 집에 맞게 바꿔 말하세요.",
+    dialogue: [
+      { who: "A", en: "Tell me ___ your family.", answer: "about" },
+      { who: "B", en: "There are five ___ in my family.", answer: "members" },
+      { who: "A", en: "Tell me about your kids.", answer: "" },
+      { who: "B", en: "My ___ daughter likes reading.", answer: "oldest" },
+      { who: "A", en: "And the youngest?", answer: "" },
+      { who: "B", en: "My ___ is very cute and talkative.", answer: "youngest" }
+    ],
+    quizLabel: "Day 81 복습 퀴즈",
+    quiz: [
+      { q: "'제 소개를 할게요'를 영어로?", a: "Let me introduce myself." },
+      { q: "'저는 원래 중국 출신이에요'를 영어로?", a: "I'm originally from China." },
+      { q: "'제 목표는 영어로 말하는 거예요'를 영어로?", a: "My goal is to speak English." }
+    ]
+  },
+  {
+    day: 83,
+    title: "말하기 연습 ③ 우리 집 소개",
+    situation: "질문: \"Tell me about your home.\" (사는 집에 대해 말해 주세요.)",
+    words: [
+      { en: "apartment", pron: "아파트먼트", ko: "아파트", zh: "公寓" },
+      { en: "living room", pron: "리빙 룸", ko: "거실", zh: "客厅" },
+      { en: "bedroom", pron: "베드룸", ko: "침실, 방", zh: "卧室" },
+      { en: "comfortable", pron: "컴프터블", ko: "편안한", zh: "舒服" },
+      { en: "spend", pron: "스펜드", ko: "(시간을) 보내다", zh: "度过，花（时间）" }
+    ],
+    sentences: [
+      { en: "I live in an apartment.", pron: "아이 리브 인 언 아파트먼트.", ko: "저는 아파트에 살아요." },
+      { en: "There are three bedrooms.", pron: "데어 라 쓰리 베드룸즈.", ko: "방이 세 개 있어요." },
+      { en: "I spend a lot of time there.", pron: "아이 스펜드 얼랏 오브 타임 데어.", ko: "거기서 시간을 많이 보내요." }
+    ],
+    challenge: { en: "My favorite place is the living room because it's comfortable.", pron: "마이 페이버릿 플레이스 이즈 더 리빙 룸 비코즈 잇츠 컴프터블.", ko: "가장 좋아하는 곳은 거실이에요. 편안하거든요." },
+    grammar: "집 소개 <b>네 칸 틀</b> → ① 어떤 집: I live in <b>an</b> apartment. ② 무엇이 있는지: <b>There are</b> three bedrooms <b>and</b> a living room. ③ 가장 좋아하는 곳: My <b>favorite</b> place is ~. ④ 이유: <b>because</b> it's ~. Day 40의 동네 소개와 이어서 말하면 1분이 돼요. apartment는 모음 소리(아)로 시작해서 a가 아니라 <b>an</b>이에요. <b>comfortable</b>은 '컴프터블'로 세 조각으로 읽어요 (com·for·ta·ble을 다 읽지 않아요).",
+    dialogue: [
+      { who: "A", en: "Where do you live?", answer: "" },
+      { who: "B", en: "I live in an ___.", answer: "apartment" },
+      { who: "A", en: "How many ___ are there?", answer: "rooms" },
+      { who: "B", en: "There are three ___ and a living room.", answer: "bedrooms" },
+      { who: "A", en: "What is your favorite room?", answer: "" },
+      { who: "B", en: "The living room. It's ___, so I spend a lot of time there.", answer: "comfortable" }
+    ],
+    quizLabel: "Day 82 복습 퀴즈",
+    quiz: [
+      { q: "'우리 가족은 다섯 명이에요'를 영어로?", a: "There are five members in my family." },
+      { q: "'막내는 아주 귀여워요'를 영어로?", a: "My youngest is very cute." },
+      { q: "'첫째 딸'을 영어로?", a: "my oldest daughter" }
+    ]
+  },
+  {
+    day: 84,
+    title: "말하기 연습 ④ 하루 일과",
+    situation: "질문: \"Tell me about your daily routine.\" (하루 일과를 말해 주세요.)",
+    words: [
+      { en: "routine", pron: "루틴", ko: "일과, 늘 하는 일", zh: "日常，惯例" },
+      { en: "breakfast", pron: "브렉퍼스트", ko: "아침밥", zh: "早饭" },
+      { en: "drop off", pron: "드롭 오프", ko: "데려다주다", zh: "送（到）" },
+      { en: "housework", pron: "하우스워크", ko: "집안일", zh: "家务" },
+      { en: "go to bed", pron: "고 투 베드", ko: "잠자리에 들다", zh: "上床睡觉" }
+    ],
+    sentences: [
+      { en: "I usually get up at six thirty.", pron: "아이 유주얼리 겟 업 앳 식스 써티.", ko: "보통 6시 반에 일어나요." },
+      { en: "I drop off my kids at school.", pron: "아이 드롭 오프 마이 키즈 앳 스쿨.", ko: "아이들을 학교에 데려다줘요." },
+      { en: "After that, I do the housework.", pron: "애프터 댓, 아이 두 더 하우스워크.", ko: "그다음에 집안일을 해요." }
+    ],
+    challenge: { en: "I go to bed around eleven after studying English.", pron: "아이 고 투 베드 어라운드 일레븐 애프터 스터딩 잉글리시.", ko: "영어 공부를 한 뒤 11시쯤 자요." },
+    grammar: "일과는 <b>순서 말</b>로 이으면 길게 말할 수 있어요 → <b>First</b>(먼저) → <b>Then</b>(그다음) → <b>After that</b>(그 뒤에) → <b>Finally</b>(마지막으로). 늘 하는 일이라서 모두 <b>현재</b> 행동 틀이에요 (I get up / I drop off, Day 15). 시각 앞에는 <b>at</b> (Day 41), '~쯤'은 <b>around</b>. <b>drop off</b>(데려다주다)는 pick up(데리러 가다, Day 5)의 반대말이에요. 시간은 내 생활에 맞게 바꿔 말하세요.",
+    dialogue: [
+      { who: "A", en: "Tell me about your daily ___.", answer: "routine" },
+      { who: "B", en: "I get up at six thirty and make ___.", answer: "breakfast" },
+      { who: "A", en: "What do you do after that?", answer: "" },
+      { who: "B", en: "I ___ off my kids at school.", answer: "drop" },
+      { who: "A", en: "And in the afternoon?", answer: "" },
+      { who: "B", en: "I do the ___. Then I study English.", answer: "housework" }
+    ],
+    quizLabel: "Day 83 복습 퀴즈",
+    quiz: [
+      { q: "'저는 아파트에 살아요'를 영어로?", a: "I live in an apartment." },
+      { q: "'방이 세 개 있어요'를 영어로?", a: "There are three bedrooms." },
+      { q: "apartment 앞에는 a일까요, an일까요?", a: "an (모음 소리로 시작해서)" }
+    ]
+  },
+  {
+    day: 85,
+    title: "말하기 연습 ⑤ 취미와 여가",
+    situation: "질문: \"What do you do in your free time?\" (여가 시간에 뭐 하세요?)",
+    words: [
+      { en: "be into", pron: "비 인투", ko: "~에 푹 빠져 있다", zh: "迷上" },
+      { en: "yoga", pron: "요가", ko: "요가", zh: "瑜伽" },
+      { en: "relax", pron: "릴랙스", ko: "편히 쉬다, 긴장을 풀다", zh: "放松" },
+      { en: "stress", pron: "스트레스", ko: "스트레스", zh: "压力" },
+      { en: "once a week", pron: "원스 어 위크", ko: "일주일에 한 번", zh: "一周一次" }
+    ],
+    sentences: [
+      { en: "These days, I'm into yoga.", pron: "디즈 데이즈, 아임 인투 요가.", ko: "요즘 요가에 빠져 있어요." },
+      { en: "I do it once a week.", pron: "아이 두 잇 원스 어 위크.", ko: "일주일에 한 번 해요." },
+      { en: "It helps me relax.", pron: "잇 헬프스 미 릴랙스.", ko: "긴장을 푸는 데 도움이 돼요." }
+    ],
+    challenge: { en: "I started it to feel less stress.", pron: "아이 스타티드 잇 투 필 레스 스트레스.", ko: "스트레스를 덜 받으려고 시작했어요." },
+    grammar: "취미 질문 <b>네 칸 틀</b> → ① 무엇: These days, <b>I'm into</b> ~. ② 얼마나 자주: <b>once / twice / three times a week</b>. ③ 왜 좋은지: It <b>helps me</b> ~. (Day 59) ④ 시작한 이유: I started it <b>to</b> ~. (Day 43) I'm into는 I like보다 '요즘 푹 빠졌다'는 느낌이 있어서 자연스럽게 들려요. yoga 자리에 내 취미를 넣으세요 → cooking, walking, reading. 자주 하는 횟수를 물을 때는 <b>How often</b> do you ~?",
+    dialogue: [
+      { who: "A", en: "What do you do in your free time?", answer: "" },
+      { who: "B", en: "These days, I'm ___ yoga.", answer: "into" },
+      { who: "A", en: "How often do you do it?", answer: "" },
+      { who: "B", en: "___ a week, at home.", answer: "Once" },
+      { who: "A", en: "Why do you like it?", answer: "" },
+      { who: "B", en: "It helps me ___. I feel less stress.", answer: "relax" }
+    ],
+    quizLabel: "Day 84 복습 퀴즈",
+    quiz: [
+      { q: "'보통 6시 반에 일어나요'를 영어로?", a: "I usually get up at six thirty." },
+      { q: "'아이들을 학교에 데려다줘요'를 영어로?", a: "I drop off my kids at school." },
+      { q: "순서 말 네 개를 차례로 말해 보세요.", a: "First → Then → After that → Finally" }
+    ]
+  },
+  {
+    day: 86,
+    title: "말하기 연습 ⑥ 기억에 남는 여행",
+    situation: "질문: \"Tell me about a memorable trip.\" (기억에 남는 여행을 말해 주세요.)",
+    words: [
+      { en: "trip", pron: "트립", ko: "여행", zh: "旅行" },
+      { en: "island", pron: "아일랜드", ko: "섬", zh: "岛" },
+      { en: "beach", pron: "비치", ko: "해변", zh: "海滩" },
+      { en: "memorable", pron: "메머러블", ko: "기억에 남는", zh: "难忘" },
+      { en: "last year", pron: "래스트 이어", ko: "작년", zh: "去年" }
+    ],
+    sentences: [
+      { en: "I went on a trip last year.", pron: "아이 웬트 온 어 트립 래스트 이어.", ko: "작년에 여행을 갔어요." },
+      { en: "We stayed there for three days.", pron: "위 스테이드 데어 포 쓰리 데이즈.", ko: "거기서 사흘 동안 지냈어요." },
+      { en: "The beach was really beautiful.", pron: "더 비치 워즈 리얼리 뷰티풀.", ko: "해변이 정말 아름다웠어요." }
+    ],
+    challenge: { en: "It was the most memorable trip of my life.", pron: "잇 워즈 더 모스트 메머러블 트립 오브 마이 라이프.", ko: "제 인생에서 가장 기억에 남는 여행이었어요." },
+    grammar: "지난 경험 <b>네 칸 틀</b> → ① 언제·어디: I <b>went</b> to ~ last year. ② 얼마나: We <b>stayed</b> for ~ days. ③ 무엇을: We <b>went</b> to ~ and <b>ate</b> ~. ④ 느낌: It <b>was</b> ~. 가장 조심할 점은 <b>끝까지 과거로</b> 말하는 거예요. 중국어는 '去年'만 있으면 동사가 안 바뀌지만, 영어는 문장마다 동사를 바꿔야 해요 → Last year I go ❌ / Last year I <b>went</b> ⭕. <b>island</b>의 s는 소리가 나지 않아요 (아일랜드).",
+    dialogue: [
+      { who: "A", en: "Tell me about a memorable ___.", answer: "trip" },
+      { who: "B", en: "I went to Jeju ___ year with my family.", answer: "last" },
+      { who: "A", en: "What did you do there?", answer: "" },
+      { who: "B", en: "We went to the ___ and ate fresh fish.", answer: "beach" },
+      { who: "A", en: "How was it?", answer: "" },
+      { who: "B", en: "It was the most ___ trip of my life.", answer: "memorable" }
+    ],
+    quizLabel: "Day 85 복습 퀴즈",
+    quiz: [
+      { q: "'요즘 요가에 빠져 있어요'를 영어로?", a: "These days, I'm into yoga." },
+      { q: "'일주일에 한 번 해요'를 영어로?", a: "I do it once a week." },
+      { q: "'얼마나 자주?'를 묻는 말은?", a: "How often ~?" }
+    ]
+  },
+  {
+    day: 87,
+    title: "말하기 연습 ⑦ 둘 중 어느 쪽이 좋은지",
+    situation: "질문: \"Do you prefer the city or the countryside?\" (도시와 시골 중 어디가 좋아요?)",
+    words: [
+      { en: "prefer", pron: "프리퍼", ko: "더 좋아하다", zh: "更喜欢" },
+      { en: "countryside", pron: "컨트리사이드", ko: "시골", zh: "乡下" },
+      { en: "crowded", pron: "크라우디드", ko: "붐비는", zh: "拥挤" },
+      { en: "fresh", pron: "프레시", ko: "신선한, 맑은", zh: "新鲜" },
+      { en: "air", pron: "에어", ko: "공기", zh: "空气" }
+    ],
+    sentences: [
+      { en: "I prefer the city to the countryside.", pron: "아이 프리퍼 더 시티 투 더 컨트리사이드.", ko: "저는 시골보다 도시가 더 좋아요." },
+      { en: "The city is more convenient.", pron: "더 시티 이즈 모어 컨비니언트.", ko: "도시가 더 편리해요." },
+      { en: "But the air is fresher there.", pron: "벗 디 에어 이즈 프레셔 데어.", ko: "하지만 공기는 거기가 더 맑아요." }
+    ],
+    challenge: { en: "The city is crowded, but I like living here.", pron: "더 시티 이즈 크라우디드, 벗 아이 라이크 리빙 히어.", ko: "도시는 붐비지만 저는 여기 사는 게 좋아요." },
+    grammar: "둘 중 고르는 질문 <b>세 칸 틀</b> → ① 선택: <b>I prefer A to B.</b> ② 이유: A is <b>more</b> ~ / ~<b>er</b>. (Day 34의 비교) ③ 반대쪽 장점도 한마디: <b>But</b> B is ~. 반대쪽도 한 문장 말하면 답이 길어지고 균형 있게 들려요. prefer 뒤의 '~보다'는 than이 아니라 <b>to</b>예요 → prefer A <b>to</b> B ⭕ / prefer A than B ❌. I like A better than B.도 같은 뜻이에요.",
+    dialogue: [
+      { who: "A", en: "Do you ___ the city or the countryside?", answer: "prefer" },
+      { who: "B", en: "I prefer the city. It's more convenient.", answer: "" },
+      { who: "A", en: "What about the countryside?", answer: "" },
+      { who: "B", en: "The ___ is fresher there.", answer: "air" },
+      { who: "A", en: "Is the city too ___?", answer: "crowded" },
+      { who: "B", en: "Yes, but I like ___ here.", answer: "living" }
+    ],
+    quizLabel: "Day 86 복습 퀴즈",
+    quiz: [
+      { q: "'작년에 여행을 갔어요'를 영어로?", a: "I went on a trip last year." },
+      { q: "'거기서 사흘 동안 지냈어요'를 영어로?", a: "We stayed there for three days." },
+      { q: "Last year I ( ) to Jeju. — go일까요, went일까요?", a: "went (지난 일은 끝까지 과거로)" }
+    ]
+  },
+  {
+    day: 88,
+    title: "말하기 연습 ⑧ 내 의견 말하기",
+    situation: "질문: \"Should kids use smartphones?\" (아이들이 스마트폰을 써도 될까요?)",
+    words: [
+      { en: "opinion", pron: "어피니언", ko: "의견", zh: "意见，看法" },
+      { en: "agree", pron: "어그리", ko: "동의하다", zh: "同意" },
+      { en: "smartphone", pron: "스마트폰", ko: "스마트폰", zh: "智能手机" },
+      { en: "useful", pron: "유스풀", ko: "유용한", zh: "有用" },
+      { en: "example", pron: "이그잼플", ko: "예, 보기", zh: "例子" }
+    ],
+    sentences: [
+      { en: "In my opinion, they are useful.", pron: "인 마이 어피니언, 데이 아 유스풀.", ko: "제 생각에는 유용해요." },
+      { en: "For example, kids can study English.", pron: "포 이그잼플, 키즈 캔 스터디 잉글리시.", ko: "예를 들어 아이들이 영어를 공부할 수 있어요." },
+      { en: "But I agree they need rules.", pron: "벗 아이 어그리 데이 니드 룰즈.", ko: "하지만 규칙이 필요하다는 데는 동의해요." }
+    ],
+    challenge: { en: "I think kids should use them for only one hour.", pron: "아이 띵크 키즈 슈드 유즈 뎀 포 온리 원 아워.", ko: "아이들은 한 시간만 써야 한다고 생각해요." },
+    grammar: "의견 질문은 <b>O-R-E 틀</b>로 대답해요 → <b>O</b>pinion(의견): <b>In my opinion</b>, ~ / <b>I think</b> ~. → <b>R</b>eason(이유): <b>because</b> ~. → <b>E</b>xample(예): <b>For example</b>, ~. 정답이 있는 질문이 아니라서 어느 쪽을 골라도 괜찮아요. 시험에서는 의견보다 <b>이유와 예를 말하는지</b>를 봐요. 상대 말에 찬성하면 <b>I agree with you.</b>, 반대하면 <b>I don't think so.</b> useful의 -ful은 Day 35의 beauti<b>ful</b>과 같은 꼬리예요.",
+    dialogue: [
+      { who: "A", en: "Should kids use smartphones? What's your ___?", answer: "opinion" },
+      { who: "B", en: "In my opinion, they are ___.", answer: "useful" },
+      { who: "A", en: "Why do you think so?", answer: "" },
+      { who: "B", en: "For ___, kids can study English with them.", answer: "example" },
+      { who: "A", en: "But kids use them too much.", answer: "" },
+      { who: "B", en: "I ___ with you. They need rules.", answer: "agree" }
+    ],
+    quizLabel: "Day 87 복습 퀴즈",
+    quiz: [
+      { q: "'저는 시골보다 도시가 더 좋아요'를 영어로?", a: "I prefer the city to the countryside." },
+      { q: "'도시가 더 편리해요'를 영어로?", a: "The city is more convenient." },
+      { q: "prefer A ( ) B — than일까요, to일까요?", a: "to" }
+    ]
+  },
+  {
+    day: 89,
+    title: "말하기 연습 ⑨ 역할극: 전화로 문의하기",
+    situation: "과제: 영어 수업을 하는 곳에 전화해서 서너 가지를 물어보세요.",
+    words: [
+      { en: "information", pron: "인포메이션", ko: "정보", zh: "信息" },
+      { en: "cost", pron: "코스트", ko: "비용이 들다", zh: "花费" },
+      { en: "schedule", pron: "스케줄", ko: "일정, 시간표", zh: "时间表" },
+      { en: "sign up", pron: "사인 업", ko: "등록하다, 신청하다", zh: "报名" },
+      { en: "beginner", pron: "비기너", ko: "초보자", zh: "初学者" }
+    ],
+    sentences: [
+      { en: "I'd like some information about your class.", pron: "아이드 라이크 썸 인포메이션 어바웃 유어 클래스.", ko: "수업에 대해 좀 알고 싶어요." },
+      { en: "How much does it cost?", pron: "하우 머치 더즈 잇 코스트?", ko: "비용이 얼마예요?" },
+      { en: "Is there a class for beginners?", pron: "이즈 데어 러 클래스 포 비기너즈?", ko: "초보자 수업이 있나요?" }
+    ],
+    challenge: { en: "How can I sign up for the class?", pron: "하우 캔 아이 사인 업 포 더 클래스?", ko: "수업은 어떻게 등록하나요?" },
+    grammar: "역할극 문제는 내가 <b>질문하는</b> 쪽이에요. 어떤 상황이든 <b>질문 세 개</b>를 준비해 두면 돼요 → ① 가격: <b>How much</b> does it cost? ② 시간: <b>When</b> is the class? / <b>What time</b> does it start? ③ 방법: <b>How can I</b> sign up? 시작은 <b>Hi. I'd like some information about</b> ~, 끝은 <b>Thank you for your help.</b> <b>information</b>은 셀 수 없어서 an information ❌ / informations ❌, some information ⭕ (advice와 같은 규칙).",
+    dialogue: [
+      { who: "A", en: "Hello. English Center.", answer: "" },
+      { who: "B", en: "Hi. I'd like some ___ about your class.", answer: "information" },
+      { who: "A", en: "Sure. What would you like to know?", answer: "" },
+      { who: "B", en: "Is there a class for ___?", answer: "beginners" },
+      { who: "A", en: "Yes, on Mondays. Here is the ___.", answer: "schedule" },
+      { who: "B", en: "How much does it ___? And how can I sign up?", answer: "cost" }
+    ],
+    quizLabel: "Day 88 복습 퀴즈",
+    quiz: [
+      { q: "'제 생각에는 유용해요'를 영어로?", a: "In my opinion, they are useful." },
+      { q: "'예를 들어'를 영어로?", a: "For example" },
+      { q: "의견 대답 틀 O-R-E는 각각 무엇일까요?", a: "Opinion(의견) → Reason(이유) → Example(예)" }
+    ]
+  },
+  {
+    day: 90,
+    title: "말이 막힐 때 쓰는 표현 + Day 81~89 총정리",
+    situation: "대답이 바로 안 떠오르거나 질문을 못 알아들었을 때 침묵하지 않고 말해요.",
+    words: [
+      { en: "nervous", pron: "너버스", ko: "긴장한", zh: "紧张" },
+      { en: "confident", pron: "칸피던트", ko: "자신 있는", zh: "有信心" },
+      { en: "mean", pron: "민", ko: "의미하다", zh: "意思是" },
+      { en: "actually", pron: "액추얼리", ko: "사실은", zh: "其实" },
+      { en: "well", pron: "웰", ko: "음… (말을 시작할 때)", zh: "嗯…" }
+    ],
+    sentences: [
+      { en: "Well, let me think.", pron: "웰, 렛 미 띵크.", ko: "음, 생각 좀 해 볼게요." },
+      { en: "Actually, I'm a little nervous.", pron: "액추얼리, 아임 어 리틀 너버스.", ko: "사실 조금 긴장돼요." },
+      { en: "Sorry, what does that mean?", pron: "쏘리, 왓 더즈 댓 민?", ko: "죄송한데 그게 무슨 뜻이에요?" }
+    ],
+    challenge: { en: "I'm not confident, but I will try.", pron: "아임 낫 칸피던트, 벗 아이 윌 트라이.", ko: "자신은 없지만 해 볼게요." },
+    grammar: "말하기에서 가장 나쁜 것은 틀리는 게 아니라 <b>침묵</b>이에요. 시간을 버는 말: <b>Well,</b> ~ / <b>Let me think.</b> / <b>That's a good question.</b> 못 알아들었을 때: <b>Sorry, what does ~ mean?</b> / Can you say that again? (Day 25)<br><b>한눈에 정리 (Day 81~89 대답 틀)</b> — 자기소개: 출신 → 하는 일 → 목표 · 가족: There are ~ → oldest / youngest · 집: There are ~ → favorite place → because · 일과: First → Then → After that → Finally · 취미: I'm into ~ → once a week → It helps me ~ · 여행: went → stayed → was (끝까지 과거) · 고르기: I prefer A to B → 이유 → But · 의견: Opinion → Reason → Example · 역할극: 가격 / 시간 / 방법 질문 세 개",
+    dialogue: [
+      { who: "A", en: "Are you ___ for the test?", answer: "ready" },
+      { who: "B", en: "___, I'm a little nervous.", answer: "Actually" },
+      { who: "A", en: "Don't worry. Tell me about your hobby.", answer: "" },
+      { who: "B", en: "___, let me think. These days, I'm into yoga.", answer: "Well" },
+      { who: "A", en: "Do you find it rewarding?", answer: "" },
+      { who: "B", en: "Sorry, what does \"rewarding\" ___?", answer: "mean" }
+    ],
+    quizLabel: "Day 81~89 총복습 퀴즈",
+    quiz: [
+      { q: "(Day 81 · 자기소개) '제 소개를 할게요'를 영어로?", a: "Let me introduce myself." },
+      { q: "(Day 84 · 일과) '아이들을 학교에 데려다줘요'를 영어로?", a: "I drop off my kids at school." },
+      { q: "(Day 85 · 취미) '요즘 요가에 빠져 있어요'를 영어로?", a: "These days, I'm into yoga." },
+      { q: "(Day 87 · 고르기) '저는 시골보다 도시가 더 좋아요'를 영어로?", a: "I prefer the city to the countryside." },
+      { q: "(Day 88 · 의견) '제 생각에는 유용해요'를 영어로?", a: "In my opinion, they are useful." },
+      { q: "(Day 89 · 역할극) '비용이 얼마예요?'를 영어로?", a: "How much does it cost?" }
+    ]
+  },
+  {
+    day: 91,
+    title: "말하기 연습 ⑩ 사진 묘사하기",
+    situation: "과제: \"Please describe this picture.\" (공원에 있는 가족 사진을 설명해 보세요.)",
+    words: [
+      { en: "picture", pron: "픽처", ko: "사진, 그림", zh: "图片，照片" },
+      { en: "middle", pron: "미들", ko: "가운데", zh: "中间" },
+      { en: "background", pron: "백그라운드", ko: "배경", zh: "背景" },
+      { en: "sit", pron: "싯", ko: "앉다", zh: "坐" },
+      { en: "hold", pron: "홀드", ko: "들고 있다, 잡다", zh: "拿着" }
+    ],
+    sentences: [
+      { en: "This is a picture of a family.", pron: "디스 이즈 어 픽처 오브 어 패밀리.", ko: "이것은 한 가족의 사진이에요." },
+      { en: "A woman is sitting in the middle.", pron: "어 우먼 이즈 시팅 인 더 미들.", ko: "여자 한 명이 가운데 앉아 있어요." },
+      { en: "There are trees in the background.", pron: "데어 라 트리즈 인 더 백그라운드.", ko: "배경에 나무들이 있어요." }
+    ],
+    challenge: { en: "The man on the left is holding a cup.", pron: "더 맨 온 더 레프트 이즈 홀딩 어 컵.", ko: "왼쪽 남자는 컵을 들고 있어요." },
+    grammar: "사진 묘사는 <b>큰 것에서 작은 것으로</b> 말해요 → ① 전체: <b>This is a picture of</b> ~. ② 사람과 행동: A woman <b>is sitting</b> ~. (Day 14의 '하는 중') ③ 주변: <b>There are</b> ~ in the background. (Day 31) 위치 말: <b>in the middle</b>(가운데) / <b>on the left</b>(왼쪽에) / <b>on the right</b>(오른쪽에) / <b>in the background</b>(배경에). 사진 속 행동은 항상 <b>is / are + ing</b>로 말해요. 연습: 폰에 있는 사진 한 장을 골라 세 문장으로 말해 보세요.",
+    dialogue: [
+      { who: "A", en: "Please describe this ___.", answer: "picture" },
+      { who: "B", en: "This is a picture of a family in a park.", answer: "" },
+      { who: "A", en: "What are they doing?", answer: "" },
+      { who: "B", en: "A woman is sitting in the ___.", answer: "middle" },
+      { who: "A", en: "What else can you see?", answer: "" },
+      { who: "B", en: "There are trees in the ___.", answer: "background" }
+    ],
+    quizLabel: "Day 90 복습 퀴즈",
+    quiz: [
+      { q: "'음, 생각 좀 해 볼게요'를 영어로?", a: "Well, let me think." },
+      { q: "'죄송한데 그게 무슨 뜻이에요?'를 영어로?", a: "Sorry, what does that mean?" },
+      { q: "말하기에서 틀리는 것보다 더 나쁜 것은?", a: "침묵 (시간 버는 말을 쓰세요)" }
+    ]
+  },
+  {
+    day: 92,
+    title: "말하기 연습 ⑪ 사진 보고 추측하기",
+    situation: "과제: 사진 속 사람들의 기분과 상황을 추측해서 말해 보세요.",
+    words: [
+      { en: "seem", pron: "심", ko: "~인 것 같다", zh: "好像" },
+      { en: "probably", pron: "프라버블리", ko: "아마", zh: "大概" },
+      { en: "smile", pron: "스마일", ko: "미소 짓다, 웃다", zh: "微笑" },
+      { en: "picnic", pron: "피크닉", ko: "소풍", zh: "野餐" },
+      { en: "guess", pron: "게스", ko: "추측하다", zh: "猜" }
+    ],
+    sentences: [
+      { en: "They seem to be having fun.", pron: "데이 심 투 비 해빙 펀.", ko: "즐거운 시간을 보내는 것 같아요." },
+      { en: "It's probably a weekend afternoon.", pron: "잇츠 프라버블리 어 위켄드 애프터눈.", ko: "아마 주말 오후일 거예요." },
+      { en: "Everyone in the picture is smiling.", pron: "에브리원 인 더 픽처 이즈 스마일링.", ko: "사진 속 모두가 웃고 있어요." }
+    ],
+    challenge: { en: "I guess they are having a picnic.", pron: "아이 게스 데이 아 해빙 어 피크닉.", ko: "소풍을 하고 있는 것 같아요." },
+    grammar: "보이는 것을 다 말했으면 <b>추측</b>을 한두 문장 덧붙여요. 답이 훨씬 풍성해져요 → <b>They seem</b> + 상태 말 (They seem happy.) / <b>I guess</b> + 문장 / <b>It's probably</b> ~. / They <b>look</b> ~. (Day 48) 확실하지 않아도 돼요. 추측하는 말을 붙였기 때문에 틀려도 괜찮아요. <b>everyone</b>은 여러 명이지만 하나로 봐서 <b>is</b>를 써요 → Everyone <b>is</b> smiling ⭕ / Everyone are ❌",
+    dialogue: [
+      { who: "A", en: "How do the people look?", answer: "" },
+      { who: "B", en: "Everyone is ___. They seem happy.", answer: "smiling" },
+      { who: "A", en: "What are they doing?", answer: "" },
+      { who: "B", en: "I ___ they are having a picnic.", answer: "guess" },
+      { who: "A", en: "When was this picture taken?", answer: "" },
+      { who: "B", en: "It's ___ a weekend afternoon.", answer: "probably" }
+    ],
+    quizLabel: "Day 91 복습 퀴즈",
+    quiz: [
+      { q: "'이것은 한 가족의 사진이에요'를 영어로?", a: "This is a picture of a family." },
+      { q: "'배경에 나무들이 있어요'를 영어로?", a: "There are trees in the background." },
+      { q: "사진 속 행동은 어떤 모양으로 말할까요?", a: "is / are + ing (A woman is sitting.)" }
+    ]
+  },
+  {
+    day: 93,
+    title: "말하기 연습 ⑫ 처음 듣는 질문에 대답하기",
+    situation: "질문: \"What do you think about electric cars?\" (준비 안 한 질문이 나왔어요.)",
+    words: [
+      { en: "let me see", pron: "렛 미 씨", ko: "어디 보자, 글쎄요", zh: "让我想想" },
+      { en: "to be honest", pron: "투 비 아니스트", ko: "솔직히 말하면", zh: "说实话" },
+      { en: "in my case", pron: "인 마이 케이스", ko: "제 경우에는", zh: "就我来说" },
+      { en: "hard to say", pron: "하드 투 쎄이", ko: "말하기 어렵다", zh: "很难说" },
+      { en: "anyway", pron: "애니웨이", ko: "어쨌든", zh: "反正，总之" }
+    ],
+    sentences: [
+      { en: "That's a good question.", pron: "댓츠 어 굿 퀘스천.", ko: "좋은 질문이네요." },
+      { en: "To be honest, I'm not sure.", pron: "투 비 아니스트, 아임 낫 슈어.", ko: "솔직히 잘 모르겠어요." },
+      { en: "In my case, I usually walk.", pron: "인 마이 케이스, 아이 유주얼리 워크.", ko: "제 경우에는 보통 걸어 다녀요." }
+    ],
+    challenge: { en: "I've never thought about it, but I'll try.", pron: "아이브 네버 쏘트 어바웃 잇, 벗 아일 트라이.", ko: "생각해 본 적은 없지만 말해 볼게요." },
+    grammar: "모르는 주제가 나와도 <b>세 걸음</b>으로 대답할 수 있어요 → ① 시간 벌기: <b>That's a good question.</b> / <b>Let me see.</b> ② 솔직하게: <b>To be honest</b>, I'm not sure. / It's <b>hard to say</b>. ③ <b>내 이야기로 끌고 오기</b>: <b>In my case</b>, I ~. 큰 주제(전기차, 환경)를 물어도 내 생활 이야기(저는 보통 걸어 다녀요)로 대답하면 돼요. 마무리는 <b>Anyway</b>, I think ~. honest의 h는 소리가 나지 않아요 (아니스트).",
+    dialogue: [
+      { who: "A", en: "What do you think about electric cars?", answer: "" },
+      { who: "B", en: "Hmm, that's a good ___.", answer: "question" },
+      { who: "A", en: "Take your time.", answer: "" },
+      { who: "B", en: "To be ___, I'm not sure.", answer: "honest" },
+      { who: "A", en: "That's okay. How about you?", answer: "" },
+      { who: "B", en: "In my ___, I usually walk or take the bus.", answer: "case" }
+    ],
+    quizLabel: "Day 92 복습 퀴즈",
+    quiz: [
+      { q: "'즐거운 시간을 보내는 것 같아요'를 영어로?", a: "They seem to be having fun." },
+      { q: "'아마 주말 오후일 거예요'를 영어로?", a: "It's probably a weekend afternoon." },
+      { q: "Everyone 뒤에는 is일까요, are일까요?", a: "is (Everyone is smiling.)" }
+    ]
+  },
+  {
+    day: 94,
+    title: "복습 ① 상태 / 행동과 세 가지 시간",
+    situation: "지금까지 배운 뼈대를 한 장으로 정리하고, 같은 문장을 어제·오늘·내일로 바꿔 말해요.",
+    words: [
+      { en: "sentence", pron: "센텐스", ko: "문장", zh: "句子" },
+      { en: "verb", pron: "버브", ko: "동사", zh: "动词" },
+      { en: "past", pron: "패스트", ko: "과거", zh: "过去" },
+      { en: "present", pron: "프레즌트", ko: "현재", zh: "现在" },
+      { en: "future", pron: "퓨처", ko: "미래", zh: "未来，将来" }
+    ],
+    sentences: [
+      { en: "I was busy yesterday.", pron: "아이 워즈 비지 예스터데이.", ko: "어제 바빴어요." },
+      { en: "I'm busy today.", pron: "아임 비지 투데이.", ko: "오늘 바빠요." },
+      { en: "I will be busy tomorrow.", pron: "아이 윌 비 비지 투모로.", ko: "내일 바쁠 거예요." }
+    ],
+    challenge: { en: "I worked yesterday, I work today, and I will work tomorrow.", pron: "아이 워크트 예스터데이, 아이 워크 투데이, 앤 아이 윌 워크 투모로.", ko: "어제 일했고, 오늘 일하고, 내일도 일할 거예요." },
+    grammar: "영어 문장은 항상 두 가지를 골라요: <b>상태인가 행동인가</b>, 그리고 <b>언제인가</b>.<br><b>상태</b> — 과거: was / were · 현재: am / are / is · 미래: will be · 아니에요: wasn't / am not / won't be · 질문: Were you? / Are you? / Will you be?<br><b>행동</b> — 과거: worked · 현재: work(s) · 미래: will work · 아니에요: didn't work / don't work / won't work · 질문: Did you work? / Do you work? / Will you work?<br>오늘 연습: 아무 문장이나 하나 골라서 어제 · 오늘 · 내일로 바꿔 말해 보세요. 이 표가 입에서 바로 나오면 100일의 뼈대는 완성이에요.",
+    dialogue: [
+      { who: "A", en: "Were you busy yesterday?", answer: "" },
+      { who: "B", en: "Yes, I ___ very busy.", answer: "was" },
+      { who: "A", en: "___ your daughter like English?", answer: "Does" },
+      { who: "B", en: "Yes, but she ___ like math.", answer: "doesn't" },
+      { who: "A", en: "What will you do tomorrow?", answer: "" },
+      { who: "B", en: "I ___ stay home and rest.", answer: "will" }
+    ],
+    quizLabel: "Day 93 복습 퀴즈",
+    quiz: [
+      { q: "'좋은 질문이네요'를 영어로?", a: "That's a good question." },
+      { q: "'솔직히 잘 모르겠어요'를 영어로?", a: "To be honest, I'm not sure." },
+      { q: "모르는 주제가 나오면 어디로 끌고 오면 될까요?", a: "내 이야기로 (In my case, ~)" }
+    ]
+  },
+  {
+    day: 95,
+    title: "복습 ② 중국어 화자가 자주 틀리는 네 가지",
+    situation: "말할 때 자주 빠뜨리는 네 가지를 찾아서 고쳐요.",
+    words: [
+      { en: "he", pron: "히", ko: "그 (남자)", zh: "他" },
+      { en: "she", pron: "쉬", ko: "그녀 (여자)", zh: "她" },
+      { en: "his", pron: "히즈", ko: "그의", zh: "他的" },
+      { en: "her", pron: "허", ko: "그녀의, 그녀를", zh: "她的，她" },
+      { en: "last week", pron: "래스트 위크", ko: "지난주", zh: "上周" }
+    ],
+    sentences: [
+      { en: "He is my husband.", pron: "히 이즈 마이 허즈번드.", ko: "그는 제 남편이에요." },
+      { en: "She loves her school.", pron: "쉬 러브즈 허 스쿨.", ko: "아이는 자기 학교를 아주 좋아해요." },
+      { en: "He went there last week.", pron: "히 웬트 데어 래스트 위크.", ko: "그는 지난주에 거기 갔어요." }
+    ],
+    challenge: { en: "My daughter has two friends, and she likes them.", pron: "마이 도터 해즈 투 프렌즈, 앤 쉬 라익스 뎀.", ko: "딸은 친구가 둘 있고, 그 친구들을 좋아해요." },
+    grammar: "중국어에는 없어서 말할 때 자주 빠지는 네 가지예요. ① <b>he / she</b>: 중국어는 둘 다 'tā'라서 섞여요. 남자는 he, 여자는 she → My husband … <b>he</b> / My daughter … <b>she</b>. ② <b>She의 s</b>: She like ❌ / She like<b>s</b> ⭕. ③ <b>과거 모양</b>: '上周'가 있어도 동사를 바꿔요 → He go last week ❌ / He <b>went</b> ⭕. ④ <b>여럿의 s</b>: two friend ❌ / two friend<b>s</b> ⭕. 한꺼번에 다 고치려 하지 말고, 녹음을 들으면서 <b>한 번에 하나씩</b>만 확인하세요. 틀려도 뜻은 통하니까 말을 멈추지 않는 것이 먼저예요.",
+    dialogue: [
+      { who: "A", en: "Who is that man?", answer: "" },
+      { who: "B", en: "___ is my husband.", answer: "He" },
+      { who: "A", en: "Where did he go ___ week?", answer: "last" },
+      { who: "B", en: "He ___ to Busan.", answer: "went" },
+      { who: "A", en: "Does your daughter like school?", answer: "" },
+      { who: "B", en: "Yes, ___ loves her school.", answer: "she" }
+    ],
+    quizLabel: "Day 94 복습 퀴즈",
+    quiz: [
+      { q: "'어제 바빴어요'를 영어로?", a: "I was busy yesterday." },
+      { q: "'내일 바쁠 거예요'를 영어로?", a: "I will be busy tomorrow." },
+      { q: "문장을 만들기 전에 고르는 두 가지는?", a: "상태인가 행동인가 / 언제인가" }
+    ]
+  },
+  {
+    day: 96,
+    title: "모의 테스트 ① 나와 가족",
+    situation: "질문 세 개에 각각 30초씩 대답하고 녹음해요. ① Please introduce yourself. ② Please describe your family. ③ What do you do in your free time?",
+    words: [
+      { en: "test", pron: "테스트", ko: "시험", zh: "考试，测试" },
+      { en: "begin", pron: "비긴", ko: "시작하다", zh: "开始" },
+      { en: "describe", pron: "디스크라이브", ko: "묘사하다, 설명하다", zh: "描述" },
+      { en: "finally", pron: "파이널리", ko: "마지막으로", zh: "最后" },
+      { en: "that's all", pron: "댓츠 올", ko: "이상입니다", zh: "就这些" }
+    ],
+    sentences: [
+      { en: "First, let me talk about my family.", pron: "퍼스트, 렛 미 토크 어바웃 마이 패밀리.", ko: "먼저 가족 이야기를 할게요." },
+      { en: "Finally, I enjoy cooking with my kids.", pron: "파이널리, 아이 인조이 쿠킹 위드 마이 키즈.", ko: "마지막으로, 저는 아이들과 요리하는 걸 즐겨요." },
+      { en: "That's all. Thank you.", pron: "댓츠 올. 땡큐.", ko: "이상입니다. 감사합니다." }
+    ],
+    challenge: { en: "Could you say the question one more time, please?", pron: "쿠 쥬 쎄이 더 퀘스천 원 모어 타임, 플리즈?", ko: "질문을 한 번만 더 말씀해 주시겠어요?" },
+    grammar: "<b>모의 테스트 하는 법</b> → ① 위의 질문 세 개를 🔊로 듣거나 소리 내어 읽어요. ② 질문마다 <b>30초</b>씩 대답하면서 폰으로 <b>녹음</b>해요. ③ 들으면서 세 가지만 확인해요: 침묵이 길지 않았는지 / 세 문장 이상 말했는지 / 끝을 맺었는지. 쓸 틀은 Day 81(자기소개), Day 82(가족), Day 85(취미)예요. 대답의 시작과 끝을 정해 두면 안정돼요 → 시작: <b>First</b>, let me talk about ~. / 끝: <b>That's all. Thank you.</b> 점수보다 <b>끝까지 말한 것</b>이 오늘의 성공이에요.",
+    dialogue: [
+      { who: "A", en: "Let's ___ the test. Please introduce yourself.", answer: "begin" },
+      { who: "B", en: "Let me introduce myself. I'm originally from China.", answer: "" },
+      { who: "A", en: "Please ___ your family.", answer: "describe" },
+      { who: "B", en: "First, there are five members in my family.", answer: "" },
+      { who: "A", en: "What do you do in your free time?", answer: "" },
+      { who: "B", en: "___, I enjoy cooking with my kids. That's all.", answer: "Finally" }
+    ],
+    quizLabel: "Day 95 복습 퀴즈",
+    quiz: [
+      { q: "'아이는 자기 학교를 아주 좋아해요'를 영어로?", a: "She loves her school." },
+      { q: "'그는 지난주에 거기 갔어요'를 영어로?", a: "He went there last week." },
+      { q: "'친구 둘'은 two friend일까요, two friends일까요?", a: "two friends" }
+    ]
+  },
+  {
+    day: 97,
+    title: "모의 테스트 ② 경험과 의견",
+    situation: "질문 세 개에 각각 40초씩 대답하고 녹음해요. ① Tell me about a challenge you had. ② Tell me about a memorable trip. ③ Do you prefer the city or the countryside?",
+    words: [
+      { en: "challenge", pron: "챌린지", ko: "어려움, 도전", zh: "挑战" },
+      { en: "experience", pron: "익스피리언스", ko: "경험", zh: "经验，经历" },
+      { en: "at first", pron: "앳 퍼스트", ko: "처음에는", zh: "起初" },
+      { en: "little by little", pron: "리틀 바이 리틀", ko: "조금씩", zh: "一点一点地" },
+      { en: "get better", pron: "겟 베터", ko: "나아지다", zh: "变好" }
+    ],
+    sentences: [
+      { en: "At first, it was very difficult.", pron: "앳 퍼스트, 잇 워즈 베리 디피컬트.", ko: "처음에는 아주 어려웠어요." },
+      { en: "But I practiced little by little.", pron: "벗 아이 프랙티스트 리틀 바이 리틀.", ko: "하지만 조금씩 연습했어요." },
+      { en: "Now my English is getting better.", pron: "나우 마이 잉글리시 이즈 게팅 베터.", ko: "지금은 영어가 나아지고 있어요." }
+    ],
+    challenge: { en: "It was a big challenge, but a good experience.", pron: "잇 워즈 어 빅 챌린지, 벗 어 굿 익스피리언스.", ko: "큰 도전이었지만 좋은 경험이었어요." },
+    grammar: "'어려웠던 경험'을 묻는 질문은 <b>세 칸 틀</b>로 대답해요 → ① 처음: <b>At first</b>, it was ~. (과거) ② 내가 한 일: <b>But</b> I ~ed. (과거) ③ 지금: <b>Now</b> ~ is getting better. (현재) 영어 공부한 이야기를 그대로 쓰면 돼요. ②번 질문은 Day 86 틀, ③번 질문은 Day 87 틀을 쓰세요. 오늘은 질문마다 <b>40초</b>로 늘려요. <b>get better</b>는 '나아지다'예요 → My English is getting better. / Get well soon!(빨리 나으세요)",
+    dialogue: [
+      { who: "A", en: "Tell me about a ___ you had.", answer: "challenge" },
+      { who: "B", en: "Learning English. At ___, it was very difficult.", answer: "first" },
+      { who: "A", en: "What did you do?", answer: "" },
+      { who: "B", en: "I practiced little by ___ every day.", answer: "little" },
+      { who: "A", en: "How is it now?", answer: "" },
+      { who: "B", en: "Now my English is getting ___.", answer: "better" }
+    ],
+    quizLabel: "Day 96 복습 퀴즈",
+    quiz: [
+      { q: "'먼저 가족 이야기를 할게요'를 영어로?", a: "First, let me talk about my family." },
+      { q: "'이상입니다. 감사합니다'를 영어로?", a: "That's all. Thank you." },
+      { q: "녹음을 들으면서 확인할 세 가지는?", a: "침묵이 길지 않았는지 / 세 문장 이상인지 / 끝을 맺었는지" }
+    ]
+  },
+  {
+    day: 98,
+    title: "2분 스피치 준비 ① 시작 부분",
+    situation: "Day 100에 할 '나의 영어 100일' 스피치의 첫 부분을 만들어요.",
+    words: [
+      { en: "speech", pron: "스피치", ko: "발표, 연설", zh: "演讲" },
+      { en: "topic", pron: "토픽", ko: "주제", zh: "主题" },
+      { en: "share", pron: "셰어", ko: "나누다, 들려주다", zh: "分享" },
+      { en: "journey", pron: "저니", ko: "여정, 긴 여행", zh: "旅程" },
+      { en: "decide", pron: "디사이드", ko: "결심하다, 정하다", zh: "决定" }
+    ],
+    sentences: [
+      { en: "Today, I want to share my story.", pron: "투데이, 아이 원 투 셰어 마이 스토리.", ko: "오늘 제 이야기를 들려드리고 싶어요." },
+      { en: "I decided to learn English this year.", pron: "아이 디사이디드 투 런 잉글리시 디스 이어.", ko: "올해 영어를 배우기로 결심했어요." },
+      { en: "It was a long journey.", pron: "잇 워즈 어 롱 저니.", ko: "긴 여정이었어요." }
+    ],
+    challenge: { en: "The topic of my speech is my 100 days of English.", pron: "더 토픽 오브 마이 스피치 이즈 마이 원 헌드레드 데이즈 오브 잉글리시.", ko: "제 발표 주제는 저의 영어 100일이에요." },
+    grammar: "2분 스피치는 <b>세 덩어리</b>예요 → <b>시작</b>(인사 + 주제) / <b>가운데</b>(왜 시작했나, 어려웠던 점, 달라진 점) / <b>끝</b>(고마운 사람 + 앞으로의 다짐). 오늘은 <b>시작</b> 세 문장을 만들어요 → ① Hello, everyone. ② <b>Today, I want to share</b> my story. ③ <b>I decided to</b> learn English <b>because</b> ~. ③번의 because 뒤에는 나의 진짜 이유를 넣으세요 (예: because I wanted to show my daughter). 종이에 써서 냉장고에 붙여 두고 하루 세 번 소리 내어 읽어요. decide <b>to</b> + 동사는 want to와 같은 모양이에요.",
+    dialogue: [
+      { who: "A", en: "What is the ___ of your speech?", answer: "topic" },
+      { who: "B", en: "My 100 days of English.", answer: "" },
+      { who: "A", en: "How will you start?", answer: "" },
+      { who: "B", en: "\"Today, I want to ___ my story.\"", answer: "share" },
+      { who: "A", en: "Good. Why did you start?", answer: "" },
+      { who: "B", en: "I ___ to learn English for my daughter.", answer: "decided" }
+    ],
+    quizLabel: "Day 97 복습 퀴즈",
+    quiz: [
+      { q: "'처음에는 아주 어려웠어요'를 영어로?", a: "At first, it was very difficult." },
+      { q: "'지금은 영어가 나아지고 있어요'를 영어로?", a: "Now my English is getting better." },
+      { q: "경험 대답 세 칸 틀은?", a: "At first → But → Now" }
+    ]
+  },
+  {
+    day: 99,
+    title: "2분 스피치 준비 ② 가운데와 끝",
+    situation: "스피치의 가운데(어려웠던 점, 달라진 점)와 마지막 인사를 만들어요.",
+    words: [
+      { en: "thanks to", pron: "땡스 투", ko: "~ 덕분에", zh: "多亏" },
+      { en: "keep", pron: "킵", ko: "계속하다", zh: "坚持，继续" },
+      { en: "grow", pron: "그로", ko: "자라다, 성장하다", zh: "成长" },
+      { en: "support", pron: "서포트", ko: "응원, 응원하다", zh: "支持" },
+      { en: "listen", pron: "리슨", ko: "듣다", zh: "听" }
+    ],
+    sentences: [
+      { en: "Thanks to you, I didn't give up.", pron: "땡스 투 유, 아이 디든트 기브 업.", ko: "여러분 덕분에 포기하지 않았어요." },
+      { en: "I will keep studying every day.", pron: "아이 윌 킵 스터딩 에브리 데이.", ko: "매일 계속 공부할 거예요." },
+      { en: "Thank you for listening.", pron: "땡큐 포 리스닝.", ko: "들어 주셔서 감사합니다." }
+    ],
+    challenge: { en: "I want to grow together with my daughter.", pron: "아이 원 투 그로 투게더 위드 마이 도터.", ko: "딸과 함께 성장하고 싶어요." },
+    grammar: "<b>가운데</b>는 Day 97의 틀을 그대로 써요 → <b>At first</b>, it was difficult. <b>But</b> I studied ten minutes every day. <b>Now</b> I can ~. (Now I can 뒤에 지금 할 수 있게 된 것을 넣으세요.) <b>끝</b>은 세 문장 → ① 고마움: <b>Thanks to</b> my family, I didn't give up. / Thank you for your <b>support</b>. ② 다짐: I will <b>keep</b> study<b>ing</b>. ③ 인사: <b>Thank you for listening.</b> keep 뒤의 동사는 <b>ing</b> 모양이에요 (enjoy와 같아요). listen의 t는 소리가 나지 않아요 (리슨).",
+    dialogue: [
+      { who: "A", en: "How will you finish your speech?", answer: "" },
+      { who: "B", en: "\"___ to my family, I didn't give up.\"", answer: "Thanks" },
+      { who: "A", en: "That's nice. And then?", answer: "" },
+      { who: "B", en: "\"I will ___ studying every day.\"", answer: "keep" },
+      { who: "A", en: "And the last line?", answer: "" },
+      { who: "B", en: "\"Thank you for ___.\"", answer: "listening" }
+    ],
+    quizLabel: "Day 98 복습 퀴즈",
+    quiz: [
+      { q: "'오늘 제 이야기를 들려드리고 싶어요'를 영어로?", a: "Today, I want to share my story." },
+      { q: "'올해 영어를 배우기로 결심했어요'를 영어로?", a: "I decided to learn English this year." },
+      { q: "2분 스피치의 세 덩어리는?", a: "시작 → 가운데 → 끝" }
+    ]
+  },
+  {
+    day: 100,
+    title: "졸업: 나의 영어 100일 스피치",
+    situation: "가족 앞에서, 특히 딸 앞에서 2분 스피치를 해요. 100일을 끝낸 날이에요.",
+    words: [
+      { en: "congratulations", pron: "컨그래출레이션즈", ko: "축하해요", zh: "恭喜" },
+      { en: "habit", pron: "해빗", ko: "습관", zh: "习惯" },
+      { en: "step", pron: "스텝", ko: "걸음, 단계", zh: "步" },
+      { en: "continue", pron: "컨티뉴", ko: "계속하다", zh: "继续" },
+      { en: "achieve", pron: "어치브", ko: "이루다", zh: "实现，达成" }
+    ],
+    sentences: [
+      { en: "I studied English for 100 days.", pron: "아이 스터디드 잉글리시 포 원 헌드레드 데이즈.", ko: "100일 동안 영어를 공부했어요." },
+      { en: "It became my daily habit.", pron: "잇 비케임 마이 데일리 해빗.", ko: "매일 하는 습관이 되었어요." },
+      { en: "This is just the first step.", pron: "디스 이즈 저스트 더 퍼스트 스텝.", ko: "이것은 첫걸음일 뿐이에요." }
+    ],
+    challenge: { en: "I did it, and I will continue.", pron: "아이 디드 잇, 앤 아이 윌 컨티뉴.", ko: "해냈어요. 그리고 계속할 거예요." },
+    grammar: "<b>스피치 전체 틀</b>이에요. 굵은 곳 뒤를 내 이야기로 바꾸세요.<br>Hello, everyone. Today, I want to share my story. <b>I decided to learn English because</b> ~. At first, it was very difficult. But I studied ten minutes every day. I studied English for 100 days, and it became my daily habit. <b>Now I can</b> ~. Thanks to my family, I didn't give up. This is just the first step. I will keep studying, and I want to grow together with my daughter. Thank you for listening.<br><b>한눈에 정리 (Day 91~99)</b> — 사진: This is a picture of ~ / is ~ing / in the background · 추측: They seem ~ / I guess ~ · 모르는 질문: That's a good question → In my case · 뼈대: 상태 / 행동 × 과거 / 현재 / 미래 · 조심: he / she, She의 s, 과거 모양, 여럿의 s · 경험: At first → But → Now<br>100일 동안 단어 500개와 문장 400개를 소리 내어 읽었어요. 여기까지 온 것은 매일 10분을 지킨 결과예요. <b>Congratulations!</b>",
+    dialogue: [
+      { who: "A", en: "___! You finished 100 days.", answer: "Congratulations" },
+      { who: "B", en: "Thank you. I can't believe it.", answer: "" },
+      { who: "A", en: "How do you feel?", answer: "" },
+      { who: "B", en: "I'm proud. It became my daily ___.", answer: "habit" },
+      { who: "A", en: "What's next?", answer: "" },
+      { who: "B", en: "This is just the first ___. I will continue.", answer: "step" }
+    ],
+    quizLabel: "Day 91~99 총복습 퀴즈",
+    quiz: [
+      { q: "(Day 91 · 사진) '배경에 나무들이 있어요'를 영어로?", a: "There are trees in the background." },
+      { q: "(Day 92 · 추측) '아마 주말 오후일 거예요'를 영어로?", a: "It's probably a weekend afternoon." },
+      { q: "(Day 93 · 모르는 질문) '솔직히 잘 모르겠어요'를 영어로?", a: "To be honest, I'm not sure." },
+      { q: "(Day 97 · 경험) '지금은 영어가 나아지고 있어요'를 영어로?", a: "Now my English is getting better." },
+      { q: "(Day 98 · 스피치) '오늘 제 이야기를 들려드리고 싶어요'를 영어로?", a: "Today, I want to share my story." },
+      { q: "(Day 99 · 스피치) '들어 주셔서 감사합니다'를 영어로?", a: "Thank you for listening." }
+    ]
   }
 ];
