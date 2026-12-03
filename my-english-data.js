@@ -1269,7 +1269,7 @@ window.LESSONS = [
     words: [
       { en: "ever", pron: "에버", ko: "(지금까지) 한 번이라도", zh: "曾经" },
       { en: "never", pron: "네버", ko: "한 번도 ~않다", zh: "从来没" },
-      { en: "been", pron: "빈", ko: "be의 세 번째 모양 (가 본 적 있다)", zh: "去过" },
+      { en: "been", pron: "빈", ko: "be의 과거분사 (가 본 적 있다)", zh: "去过" },
       { en: "before", pron: "비포", ko: "전에", zh: "以前" },
       { en: "twice", pron: "트와이스", ko: "두 번", zh: "两次" }
     ],
@@ -1279,7 +1279,7 @@ window.LESSONS = [
       { en: "I have never tried it before.", pron: "아이 해브 네버 트라이드 잇 비포.", ko: "전에 한 번도 안 먹어 봤어요." }
     ],
     challenge: { en: "Have you ever tried spicy Korean food?", pron: "해브 유 에버 트라이드 스파이시 코리언 푸드?", ko: "매운 한국 음식 먹어 본 적 있어요?" },
-    grammar: "지금까지의 <b>경험</b>은 <b>have + 세 번째 모양</b>. 중국어 '<b>过</b>'와 같아요 → 去<b>过</b> = have <b>been</b> to / 吃<b>过</b> = have <b>tried</b>. 질문은 <b>Have you ever</b> ~? 대답은 Yes, I have. / No, I haven't. 한 번도 없으면 <b>never</b>. She면 <b>has</b>. <b>조심!</b> '언제'였는지(yesterday, last year)를 말할 때는 Day 19의 과거로 말해요 → I <b>went</b> to Jeju last year ⭕ / I have been to Jeju last year ❌. 오늘은 맛보기라서 been과 tried 두 개만 입에 붙이면 충분해요.",
+    grammar: "지금까지의 <b>경험</b>은 <b>have + 과거분사</b>. 과거분사(p.p.)는 동사의 세 가지 모양(원형 - 과거 - 과거분사) 중 마지막 모양이에요 → be - was - <b>been</b> / try - tried - <b>tried</b>. 중국어 '<b>过</b>'와 같아요 → 去<b>过</b> = have <b>been</b> to / 吃<b>过</b> = have <b>tried</b>. 질문은 <b>Have you ever</b> ~? 대답은 Yes, I have. / No, I haven't. 한 번도 없으면 <b>never</b>. She면 <b>has</b>. <b>조심!</b> '언제'였는지(yesterday, last year)를 말할 때는 Day 19의 과거로 말해요 → I <b>went</b> to Jeju last year ⭕ / I have been to Jeju last year ❌. 오늘은 맛보기라서 been과 tried 두 개만 입에 붙이면 충분해요.",
     dialogue: [
       { who: "A", en: "Have you ___ been to Jeju?", answer: "ever" },
       { who: "B", en: "Yes, I ___. I have been there twice.", answer: "have" },
@@ -1465,7 +1465,7 @@ window.LESSONS = [
   },
   {
     day: 45,
-    title: "쭉 ~해 왔어요 (have + 세 번째 모양 + for / since)",
+    title: "쭉 ~해 왔어요 (have + 과거분사 + for / since)",
     situation: "\"여기 얼마나 사셨어요?\"라는 질문에 대답해요.",
     words: [
       { en: "for", pron: "포", ko: "~ 동안", zh: "（持续）…了" },
@@ -1480,7 +1480,7 @@ window.LESSONS = [
       { en: "I have studied English since October.", pron: "아이 해브 스터디드 잉글리시 신스 악토버.", ko: "10월부터 영어를 공부하고 있어요." }
     ],
     challenge: { en: "We have been married for a long time.", pron: "위 해브 빈 매리드 포 어 롱 타임.", ko: "우리는 결혼한 지 오래됐어요." },
-    grammar: "예전에 시작해서 <b>지금도 계속</b>되는 일은 <b>have + 세 번째 모양</b>. Day 39(경험)와 같은 모양이에요. 뒤에 <b>for</b> + 기간(for ten years, for two months) 또는 <b>since</b> + 시작한 때(since October, since 2020)를 붙여요. 두 문장을 비교해 보세요 → I <b>lived</b> in China. (예전에 살았어요 — 지금은 아님) / I <b>have lived</b> in Korea for ten years. (지금도 살고 있어요) 중국어 '我在韩国住了十年<b>了</b>'의 마지막 '了'와 같은 느낌이에요. 숫자는 내 상황에 맞게 바꿔서 말해 보세요.",
+    grammar: "예전에 시작해서 <b>지금도 계속</b>되는 일은 <b>have + 과거분사</b>. Day 39(경험)와 같은 모양이에요. 뒤에 <b>for</b> + 기간(for ten years, for two months) 또는 <b>since</b> + 시작한 때(since October, since 2020)를 붙여요. 두 문장을 비교해 보세요 → I <b>lived</b> in China. (예전에 살았어요 — 지금은 아님) / I <b>have lived</b> in Korea for ten years. (지금도 살고 있어요) 중국어 '我在韩国住了十年<b>了</b>'의 마지막 '了'와 같은 느낌이에요. 숫자는 내 상황에 맞게 바꿔서 말해 보세요.",
     dialogue: [
       { who: "A", en: "How ___ have you lived here?", answer: "long" },
       { who: "B", en: "I have lived here ___ ten years.", answer: "for" },
@@ -1502,9 +1502,9 @@ window.LESSONS = [
     situation: "밥을 먹었는지, 숙제를 다 했는지 묻고 대답해요.",
     words: [
       { en: "yet", pron: "옛", ko: "아직 (부정·질문에서)", zh: "还（没）" },
-      { en: "done", pron: "던", ko: "do의 세 번째 모양", zh: "做完了" },
-      { en: "eaten", pron: "이튼", ko: "eat의 세 번째 모양", zh: "吃了" },
-      { en: "lost", pron: "로스트", ko: "잃어버렸다 (lose의 세 번째 모양)", zh: "丢了" },
+      { en: "done", pron: "던", ko: "do의 과거분사", zh: "做完了" },
+      { en: "eaten", pron: "이튼", ko: "eat의 과거분사", zh: "吃了" },
+      { en: "lost", pron: "로스트", ko: "잃어버렸다 (lose의 과거분사)", zh: "丢了" },
       { en: "wallet", pron: "월릿", ko: "지갑", zh: "钱包" }
     ],
     sentences: [
@@ -1513,7 +1513,7 @@ window.LESSONS = [
       { en: "Have you finished yet?", pron: "해브 유 피니시트 옛?", ko: "다 끝났어요?" }
     ],
     challenge: { en: "Oh no, I have lost my wallet.", pron: "오 노, 아이 해브 로스트 마이 월릿.", ko: "어떡해, 지갑을 잃어버렸어요." },
-    grammar: "방금 끝났거나 아직 안 끝난 일도 <b>have + 세 번째 모양</b>이에요. <b>already</b>(이미)는 have 바로 뒤 → I have <b>already</b> eaten. <b>yet</b>(아직)은 부정문·질문의 <b>맨 끝</b> → She hasn't done it <b>yet</b>. 중국어 '<b>已经</b>…了 / <b>还没</b>…'와 같아요. 세 번째 모양 세 개만 외워요: do - did - <b>done</b> / eat - ate - <b>eaten</b> / lose - lost - <b>lost</b>. 일상에서는 I already ate.처럼 그냥 과거로 말해도 다 통하니까 틀릴까 봐 겁내지 않아도 돼요.",
+    grammar: "방금 끝났거나 아직 안 끝난 일도 <b>have + 과거분사</b>예요. <b>already</b>(이미)는 have 바로 뒤 → I have <b>already</b> eaten. <b>yet</b>(아직)은 부정문·질문의 <b>맨 끝</b> → She hasn't done it <b>yet</b>. 중국어 '<b>已经</b>…了 / <b>还没</b>…'와 같아요. 과거분사 세 개만 외워요 (원형 - 과거 - 과거분사): do - did - <b>done</b> / eat - ate - <b>eaten</b> / lose - lost - <b>lost</b>. 일상에서는 I already ate.처럼 그냥 과거로 말해도 다 통하니까 틀릴까 봐 겁내지 않아도 돼요.",
     dialogue: [
       { who: "A", en: "Have you eaten lunch ___?", answer: "yet" },
       { who: "B", en: "Yes, I have ___ eaten.", answer: "already" },
@@ -1531,11 +1531,11 @@ window.LESSONS = [
   },
   {
     day: 47,
-    title: "~되었어요, ~로 만들어요 (be + 세 번째 모양)",
+    title: "~되었어요, ~로 만들어요 (be + 과거분사)",
     situation: "궁이 언제 지어졌는지, 떡이 무엇으로 만들어지는지 설명해요. (관광 안내)",
     words: [
-      { en: "built", pron: "빌트", ko: "지어진 (build의 세 번째 모양)", zh: "建造的" },
-      { en: "made", pron: "메이드", ko: "만들어진 (make의 세 번째 모양)", zh: "做的，制作的" },
+      { en: "built", pron: "빌트", ko: "지어진 (build의 과거분사)", zh: "建造的" },
+      { en: "made", pron: "메이드", ko: "만들어진 (make의 과거분사)", zh: "做的，制作的" },
       { en: "palace", pron: "팰리스", ko: "궁, 궁궐", zh: "宫殿" },
       { en: "rice", pron: "라이스", ko: "쌀, 밥", zh: "米，米饭" },
       { en: "ago", pron: "어고", ko: "~ 전에", zh: "…以前" }
@@ -1546,7 +1546,7 @@ window.LESSONS = [
       { en: "It was built about 600 years ago.", pron: "잇 워즈 빌트 어바웃 식스 헌드레드 이어즈 어고.", ko: "약 600년 전에 지어졌어요." }
     ],
     challenge: { en: "Hangul was made by King Sejong.", pron: "한글 워즈 메이드 바이 킹 세종.", ko: "한글은 세종대왕이 만들었어요." },
-    grammar: "'누가 했는지'보다 <b>'무엇이 어떻게 되었는지'</b>가 중요할 때는 <b>be + 세 번째 모양</b>. <b>상태</b> 틀이라서 지금 일은 <b>is</b> made, 지난 일은 <b>was</b> built. 누가 했는지 붙이려면 <b>by</b>. 두 문장을 비교해 보세요 → King Sejong <b>made</b> Hangul. (행동) / Hangul <b>was made by</b> King Sejong. (한글이 주인공) 중국어 '这座宫殿<b>是</b>1395年建<b>的</b>'의 '是…的'와 같은 느낌이에요. 연도는 둘씩 끊어 읽어요 → 1395 = thirteen / ninety-five. (1395년은 경복궁이 지어진 해예요.)",
+    grammar: "'누가 했는지'보다 <b>'무엇이 어떻게 되었는지'</b>가 중요할 때는 <b>be + 과거분사</b>. <b>상태</b> 틀이라서 지금 일은 <b>is</b> made, 지난 일은 <b>was</b> built. 누가 했는지 붙이려면 <b>by</b>. 두 문장을 비교해 보세요 → King Sejong <b>made</b> Hangul. (행동) / Hangul <b>was made by</b> King Sejong. (한글이 주인공) 중국어 '这座宫殿<b>是</b>1395年建<b>的</b>'의 '是…的'와 같은 느낌이에요. 연도는 둘씩 끊어 읽어요 → 1395 = thirteen / ninety-five. (1395년은 경복궁이 지어진 해예요.)",
     dialogue: [
       { who: "A", en: "Wow. When was this palace ___?", answer: "built" },
       { who: "B", en: "It ___ built in 1395.", answer: "was" },
@@ -2179,7 +2179,7 @@ window.LESSONS = [
       { en: "Here is my receipt.", pron: "히어 리즈 마이 리시트.", ko: "여기 영수증이요." }
     ],
     challenge: { en: "It was broken when I opened it.", pron: "잇 워즈 브로큰 웬 아이 오픈드 잇.", ko: "열어 보니 고장 나 있었어요." },
-    grammar: "반품할 때는 세 마디 순서로 말해요 → ① 원하는 것: <b>I'd like to return</b> this. ② 이유: It was <b>broken</b>. / It doesn't <b>fit</b>. ③ 요청: Can I <b>get a refund</b>? / Can I <b>exchange</b> it? '~로 바꾸다'는 exchange it <b>for</b> a new one. <b>receipt</b>의 p는 소리가 나지 않아요 (리시<b>트</b>). broken은 break(깨다)의 세 번째 모양이에요.",
+    grammar: "반품할 때는 세 마디 순서로 말해요 → ① 원하는 것: <b>I'd like to return</b> this. ② 이유: It was <b>broken</b>. / It doesn't <b>fit</b>. ③ 요청: Can I <b>get a refund</b>? / Can I <b>exchange</b> it? '~로 바꾸다'는 exchange it <b>for</b> a new one. <b>receipt</b>의 p는 소리가 나지 않아요 (리시<b>트</b>). broken은 break(깨다)의 과거분사예요.",
     dialogue: [
       { who: "A", en: "Hello. I'd like to ___ this.", answer: "return" },
       { who: "B", en: "What's the problem?", answer: "" },
