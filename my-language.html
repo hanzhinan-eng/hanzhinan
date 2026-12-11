@@ -77,6 +77,42 @@ details .ans{font-weight:700;margin-top:4px}
 .settings{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--sub);margin-top:6px}
 .settings label{display:flex;align-items:center;gap:4px}
 .empty{color:var(--sub);text-align:center;padding:30px 10px}
+
+/* 문장 구조 표시 (상태/행동 + 主谓宾) */
+.svo{display:flex;flex-wrap:wrap;gap:4px 5px;align-items:flex-end;margin:6px 0 2px}
+.svo .kind{font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;margin-right:3px;align-self:center;border:1.5px solid}
+.svo .k-state{color:#2b6cb0;border-color:#2b6cb0;background:rgba(43,108,176,.10)}
+.svo .k-act{color:#c05621;border-color:#c05621;background:rgba(192,86,33,.10)}
+.svo .k-etc{color:var(--sub);border-color:var(--line);background:transparent}
+.svo .chip{display:inline-flex;flex-direction:column;align-items:center;font-size:14px;line-height:1.25;padding:1px 6px 2px;border-radius:6px;border-bottom:3px solid var(--line)}
+.svo .chip i{font-style:normal;font-size:11px;font-weight:700;opacity:.95}
+.svo .c-S{border-color:#2f855a;background:rgba(47,133,90,.12)} .svo .c-S i{color:#2f855a}
+.svo .c-V{border-color:#c05621;background:rgba(192,86,33,.13)} .svo .c-V i{color:#c05621}
+.svo .c-L{border-color:#2b6cb0;background:rgba(43,108,176,.13)} .svo .c-L i{color:#2b6cb0}
+.svo .c-O{border-color:#b7791f;background:rgba(183,121,31,.13)} .svo .c-O i{color:#b7791f}
+.svo .c-C{border-color:#805ad5;background:rgba(128,90,213,.12)} .svo .c-C i{color:#805ad5}
+.svo .c-A{border-color:#dd6b20;border-bottom-style:dashed} .svo .c-A i{color:#dd6b20}
+.svo .c-M,.svo .c-J,.svo .c-X{color:var(--sub)} .svo .c-M i,.svo .c-J i,.svo .c-X i{color:var(--sub)}
+.svo-off .svo{display:none}
+.legend{font-size:13px;margin:0 0 8px}
+.legend summary{cursor:pointer;color:var(--accent);font-size:14px}
+.legend .svo{margin:8px 0 4px}
+.legend p{margin:6px 0}
+.svo-toggle{font-size:13px;color:var(--sub);display:inline-flex;align-items:center;gap:4px;margin-left:8px;font-weight:400}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .svo .k-state,:root:not([data-theme="light"]) .svo .c-L i{color:#7fb4ea}
+  :root:not([data-theme="light"]) .svo .k-act,:root:not([data-theme="light"]) .svo .c-V i{color:#f0a070}
+  :root:not([data-theme="light"]) .svo .c-S i{color:#7ccf9f}
+  :root:not([data-theme="light"]) .svo .c-O i{color:#e3b55c}
+  :root:not([data-theme="light"]) .svo .c-C i{color:#b9a0f0}
+  :root:not([data-theme="light"]) .svo .c-A i{color:#f2a467}
+}
+:root[data-theme="dark"] .svo .k-state,:root[data-theme="dark"] .svo .c-L i{color:#7fb4ea}
+:root[data-theme="dark"] .svo .k-act,:root[data-theme="dark"] .svo .c-V i{color:#f0a070}
+:root[data-theme="dark"] .svo .c-S i{color:#7ccf9f}
+:root[data-theme="dark"] .svo .c-O i{color:#e3b55c}
+:root[data-theme="dark"] .svo .c-C i{color:#b9a0f0}
+:root[data-theme="dark"] .svo .c-A i{color:#f2a467}
 </style>
 </head>
 <body>
@@ -138,6 +174,35 @@ details .ans{font-weight:700;margin-top:4px}
 
   function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 
+
+  // ---- 문장 구조 표시 (상태/행동 + 主谓宾) ----
+  var TAG = {S:"주어", V:"동사", L:"be동사", C:"보어", O:"목적어", M:"수식어", A:"조동사", J:"접속사", X:"·"};
+  var SVO_KEY = "my-english-svo-v1";
+  var svoOn = true;
+  try { svoOn = localStorage.getItem(SVO_KEY) !== "off"; } catch(e){}
+  function svoRow(s){
+    if(!s.parts) return "";
+    var k = s.kind || "";
+    var cls = k.indexOf("상태") === 0 ? "k-state" : (k.indexOf("행동") === 0 || k.indexOf("have") === 0 ? "k-act" : "k-etc");
+    var out = '<div class="svo"><span class="kind '+cls+'">'+esc(k)+'</span>';
+    s.parts.split("|").forEach(function(p){
+      var t = p.charAt(0), txt = p.slice(2);
+      out += '<span class="chip c-'+t+'"><i>'+(TAG[t]||"")+'</i>'+esc(txt)+'</span>';
+    });
+    return out + '</div>';
+  }
+  function svoLegend(){
+    return '<details class="legend"><summary>색깔 표시 보는 법</summary>'
+      + '<p><b>상태</b> 문장 = 주어 + be동사 + 보어 &nbsp;(누가 + am/are/is + 어떤/누구/어디)</p>'
+      + '<div class="svo"><span class="kind k-state">상태</span><span class="chip c-S"><i>주어</i>I</span><span class="chip c-L"><i>be동사</i>am</span><span class="chip c-C"><i>보어</i>tired</span></div>'
+      + '<p><b>행동</b> 문장 = 주어 + 동사 (+ 목적어) &nbsp;(누가 + 하다 + 무엇을)</p>'
+      + '<div class="svo"><span class="kind k-act">행동</span><span class="chip c-S"><i>주어</i>I</span><span class="chip c-V"><i>동사</i>study</span><span class="chip c-O"><i>목적어</i>English</span></div>'
+      + '<p><b>주어</b> 누가 (主语) · <b>동사</b> 하다 (谓语) · <b>be동사</b> am/are/is (系动词) · <b>보어</b> 어떤/누구/어디 (表语) · <b>목적어</b> 무엇을 (宾语)<br>'
+      + '<b>조동사</b> 도우미 말 do, will, can, have to … (助动词) · <b>수식어</b> 언제/어디서/어떻게 (状语) · <b>접속사</b> 이어 주는 말 and, but, because … (连词) · 「·」 인사말 등</p>'
+      + '<p>문장에 <b>be동사</b>가 보이면 상태, <b>동사</b>가 보이면 행동이에요. 한 문장에 둘 다 있으면 문장 두 개가 이어진 거예요.</p>'
+      + '</details>';
+  }
+
   function speakBtn(text){
     return '<button class="speak" data-say="'+esc(text)+'">🔊 듣기</button>';
   }
@@ -184,13 +249,13 @@ details .ans{font-weight:700;margin-top:4px}
     });
     h += '</div>';
 
-    h += '<div class="card"><h2>② 핵심 문장 (각 3번 소리 내어!)</h2>';
+    h += '<div class="card'+(svoOn?"":" svo-off")+'" id="sentcard"><h2>② 핵심 문장 (각 3번 소리 내어!) <label class="svo-toggle"><input type="checkbox" id="svochk"'+(svoOn?" checked":"")+'> 문장 구조 보기</label></h2>' + svoLegend();
     l.sentences.forEach(function(s){
       h += '<div class="sent"><span class="en">'+esc(s.en)+'</span><span class="pron">'+esc(s.pron)+'</span><br>'
-         + '<span class="mean">'+esc(s.ko)+'</span><div class="row">'+speakBtn(s.en)+dots()+'</div></div>';
+         + '<span class="mean">'+esc(s.ko)+'</span>'+svoRow(s)+'<div class="row">'+speakBtn(s.en)+dots()+'</div></div>';
     });
     h += '<div class="sent challenge"><b>🔥 도전 문장</b><br><span class="en">'+esc(l.challenge.en)+'</span><span class="pron">'+esc(l.challenge.pron)+'</span><br>'
-       + '<span class="mean">'+esc(l.challenge.ko)+'</span><div class="row">'+speakBtn(l.challenge.en)+dots()+'</div></div>';
+       + '<span class="mean">'+esc(l.challenge.ko)+'</span>'+svoRow(l.challenge)+'<div class="row">'+speakBtn(l.challenge.en)+dots()+'</div></div>';
     h += '</div>';
 
     h += '<div class="card"><h2>③ 문법 한 줄</h2><div class="grammar">'+l.grammar+'</div></div>';
@@ -228,6 +293,7 @@ details .ans{font-weight:700;margin-top:4px}
 
   document.addEventListener("click", function(e){
     var t = e.target;
+    if(t.id === "svochk"){ svoOn = t.checked; try { localStorage.setItem(SVO_KEY, svoOn ? "on" : "off"); } catch(err){} var sc = document.getElementById("sentcard"); if(sc) sc.classList.toggle("svo-off", !svoOn); return; }
     if(t.dataset && t.dataset.say){ speak(t.dataset.say); return; }
     if(t.dataset && t.dataset.day){ go(parseInt(t.dataset.day,10)); return; }
     if(t.classList.contains("blank")){ t.classList.toggle("hide"); return; }
