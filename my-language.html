@@ -113,6 +113,18 @@ details .ans{font-weight:700;margin-top:4px}
 :root[data-theme="dark"] .svo .c-O i{color:#e3b55c}
 :root[data-theme="dark"] .svo .c-C i{color:#b9a0f0}
 :root[data-theme="dark"] .svo .c-A i{color:#f2a467}
+
+/* 상태/행동 고르는 법 (참고 카드) */
+.guide summary{cursor:pointer;color:var(--accent);font-weight:700;font-size:16px}
+.guide h3{font-size:15px;margin:16px 0 6px}
+.guide p{font-size:14px;margin:6px 0}
+.guide table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 4px}
+.guide th,.guide td{border-bottom:1px solid var(--line);padding:6px 6px;text-align:left;vertical-align:top}
+.guide th{font-size:12px;color:var(--sub);font-weight:600}
+.guide .st{color:#2b6cb0;font-weight:700} .guide .ac{color:#c05621;font-weight:700}
+.guide .tip{background:var(--accent-soft);border-radius:8px;padding:8px 10px;font-size:14px;margin-top:10px}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .guide .st{color:#7fb4ea} :root:not([data-theme="light"]) .guide .ac{color:#f0a070} }
+:root[data-theme="dark"] .guide .st{color:#7fb4ea} :root[data-theme="dark"] .guide .ac{color:#f0a070}
 </style>
 </head>
 <body>
@@ -203,6 +215,56 @@ details .ans{font-weight:700;margin-top:4px}
       + '</details>';
   }
 
+
+  // ---- 참고 카드: 한국어 → 영어, 상태/행동 고르는 법 ----
+  function guideCard(){
+    var S = '<span class="st">상태 (be)</span>', A = '<span class="ac">행동 (일반 동사)</span>';
+    return '<div class="card"><details class="guide"><summary>📌 한국어 → 영어, 상태 / 행동 고르는 법</summary>'
+      + '<p>한국어 뜻이 아니라 <b>영어 문장에 어떤 동사가 쓰이는지</b>로 나눠요. <span class="st">상태</span> = be동사(am / are / is) 문장, <span class="ac">행동</span> = 일반 동사 문장. 한국어 문장의 <b>마지막 말</b>을 보고 세 단계로 확인해요.</p>'
+
+      + '<h3>1단계 · 한국어 끝말을 네 가지로 나누기</h3>'
+      + '<table><tr><th>한국어 끝말</th><th>영어 틀</th><th>영어 문장</th></tr>'
+      + '<tr><td>명사 + <b>이에요 / 예요</b><br>선생님이에요</td><td>'+S+'</td><td>She <b>is</b> a teacher.</td></tr>'
+      + '<tr><td><b>어떠하다</b> (모습·기분)<br>피곤해요, 바빠요, 비싸요</td><td>'+S+'</td><td>I <b>am</b> tired.</td></tr>'
+      + '<tr><td>장소 + <b>에 있어요</b><br>집에 있어요</td><td>'+S+'</td><td>I <b>am</b> at home.</td></tr>'
+      + '<tr><td><b>무엇을 하다</b> (동작)<br>공부해요, 먹어요, 가요</td><td>'+A+'</td><td>I <b>study</b> English.</td></tr></table>'
+
+      + '<h3>2단계 · "있어요"는 세 가지로 갈라 보기</h3>'
+      + '<table><tr><th>한국어</th><th>뜻</th><th>영어</th></tr>'
+      + '<tr><td>저는 집<b>에 있어요</b></td><td>위치<br>'+S+'</td><td>I <b>am</b> at home.</td></tr>'
+      + '<tr><td>근처에 공원<b>이 있어요</b></td><td>존재<br>'+S+'</td><td><b>There is</b> a park near here.</td></tr>'
+      + '<tr><td>저는 자전거<b>가 있어요</b></td><td>소유<br>'+A+'</td><td>I <b>have</b> a bike.</td></tr></table>'
+      + '<p>"가지고 있다"로 바꿔 말할 수 있으면 <b>have</b>예요. "다른 색 있나요?" = "다른 색을 가지고 있나요?" → <b>Do you have</b> this in another color?</p>'
+
+      + '<h3>3단계 · 한국어와 영어가 어긋나는 말</h3>'
+      + '<p>한국어는 "어떠하다"인데 영어는 <span class="ac">일반 동사</span>인 말 — am을 붙이지 않아요.</p>'
+      + '<table><tr><th>한국어</th><th>영어</th><th>문장</th></tr>'
+      + '<tr><td>좋아요 (좋아하다)</td><td>like</td><td>I like coffee.</td></tr>'
+      + '<tr><td>필요해요</td><td>need</td><td>I need water.</td></tr>'
+      + '<tr><td>(배가) 아파요</td><td>hurt</td><td>My stomach hurts.</td></tr>'
+      + '<tr><td>알아요</td><td>know</td><td>I know her.</td></tr>'
+      + '<tr><td>~하고 싶어요</td><td>want to</td><td>I want to go.</td></tr>'
+      + '<tr><td>있어요 (가지고 있다)</td><td>have</td><td>I have a bike.</td></tr>'
+      + '<tr><td>살아요</td><td>live</td><td>I live in Seoul.</td></tr></table>'
+      + '<p>한국어는 "하다" 동사인데 영어는 <span class="st">be + 상태 말</span>인 말 — am / are / is가 필요해요.</p>'
+      + '<table><tr><th>한국어</th><th>영어</th><th>문장</th></tr>'
+      + '<tr><td>늦었어요</td><td>be late</td><td>I <b>am</b> late.</td></tr>'
+      + '<tr><td>결혼했어요</td><td>be married</td><td>I <b>am</b> married.</td></tr>'
+      + '<tr><td>화났어요</td><td>be angry</td><td>She <b>is</b> angry.</td></tr>'
+      + '<tr><td>긴장돼요</td><td>be nervous</td><td>I <b>am</b> nervous.</td></tr>'
+      + '<tr><td>태어났어요</td><td>be born</td><td>I <b>was</b> born in China.</td></tr></table>'
+
+      + '<h3>빠른 확인법</h3>'
+      + '<table><tr><th>확인할 것</th><th>결과</th></tr>'
+      + '<tr><td>단어 뜻이 <b>"~한"</b>으로 끝나요 (피곤한, 바쁜, 비싼)</td><td>형용사 → be동사가 <b>필요해요</b></td></tr>'
+      + '<tr><td>단어 뜻이 <b>"~하다"</b>로 끝나요 (공부하다, 먹다, 알다)</td><td>동사 → be동사를 <b>안 붙여요</b></td></tr>'
+      + '<tr><td>문장에 동사가 하나도 없어요</td><td>am / are / is를 넣어요<br>I tired ❌ → I <b>am</b> tired ⭕</td></tr>'
+      + '<tr><td>문장에 동사가 이미 있어요</td><td>am / are / is를 빼요<br>I <b>am</b> like ❌ → I like ⭕</td></tr>'
+      + '<tr><td>질문이 <b>Do / Does / Did</b>로 시작해요</td><td>'+A+'</td></tr>'
+      + '<tr><td>질문이 <b>Are / Is / Was</b>로 시작해요</td><td>'+S+'</td></tr></table>'
+      + '<div class="tip">중국어로 먼저 떠올릴 때: <b>是 / 在</b>가 들어가거나 <b>很累 · 很忙 · 很贵</b>처럼 형용사로 끝나면 be동사 틀이에요. 단, <b>很喜欢 · 很想</b>은 "很"이 붙어도 동사라서 일반 동사 틀이에요.<br>영어 문장에는 주어와 동사가 꼭 있어야 해요. 주어가 없으면 <b>It</b>을 세워요 → 추워요 = <b>It is</b> cold.</div>'
+      + '</details></div>';
+  }
   function speakBtn(text){
     return '<button class="speak" data-say="'+esc(text)+'">🔊 듣기</button>';
   }
@@ -240,6 +302,7 @@ details .ans{font-weight:700;margin-top:4px}
 
     var h = "";
     h += '<div class="card lesson-head"><div class="daytag">DAY '+l.day+'</div><h2>'+esc(l.title)+'</h2><p class="situ">'+esc(l.situation)+'</p></div>';
+    h += guideCard();
 
     h += '<div class="card"><h2>① 오늘의 단어 5개</h2>';
     l.words.forEach(function(w){
