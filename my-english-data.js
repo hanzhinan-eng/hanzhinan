@@ -13,11 +13,11 @@ window.LESSONS = [
       { en: "meet", pron: "밋", ko: "만나다", zh: "见面" }
     ],
     sentences: [
-      { en: "Good morning, how are you?", pron: "굿 모닝, 하우 아 유?", ko: "좋은 아침이에요, 잘 지내세요?" },
-      { en: "I'm fine, thank you.", pron: "아임 파인, 땡큐.", ko: "잘 지내요, 고마워요." },
-      { en: "My name is Luna.", pron: "마이 네임 이즈 루나.", ko: "제 이름은 루나예요." }
+      { en: "Good morning, how are you?", pron: "굿 모닝, 하우 아 유?", ko: "좋은 아침이에요, 잘 지내세요?", kind: "상태", parts: "X:Good morning|C:how|L:are|S:you" },
+      { en: "I'm fine, thank you.", pron: "아임 파인, 땡큐.", ko: "잘 지내요, 고마워요.", kind: "상태", parts: "S:I|L:'m|C:fine|X:thank you" },
+      { en: "My name is Luna.", pron: "마이 네임 이즈 루나.", ko: "제 이름은 루나예요.", kind: "상태", parts: "S:My name|L:is|C:Luna" }
     ],
-    challenge: { en: "Nice to meet you, too.", pron: "나이스 투 밋 츄, 투.", ko: "저도 만나서 반가워요." },
+    challenge: { en: "Nice to meet you, too.", pron: "나이스 투 밋 츄, 투.", ko: "저도 만나서 반가워요.", kind: "표현", parts: "X:Nice to meet you, too" },
     grammar: "<b>I'm = I am</b> (나는 ~이다). 말할 때는 거의 항상 줄여서 <b>I'm</b>(아임)이라고 해요. 중국어 '我是'와 비슷하지만, 영어는 '괜찮다(fine)' 같은 상태에도 am을 써요 → I'm fine.",
     dialogue: [
       { who: "A", en: "Good ___, how are you?", answer: "morning" },
@@ -46,11 +46,11 @@ window.LESSONS = [
       { en: "year", pron: "이어", ko: "해, 년", zh: "年" }
     ],
     sentences: [
-      { en: "Where are you from?", pron: "웨어 아 유 프롬?", ko: "어디서 오셨어요?" },
-      { en: "I am from China.", pron: "아이 엠 프롬 차이나.", ko: "저는 중국에서 왔어요." },
-      { en: "I live in Seoul now.", pron: "아이 리브 인 서울 나우.", ko: "지금은 서울에 살아요." }
+      { en: "Where are you from?", pron: "웨어 아 유 프롬?", ko: "어디서 오셨어요?", kind: "상태", parts: "C:Where|L:are|S:you|C:from" },
+      { en: "I am from China.", pron: "아이 엠 프롬 차이나.", ko: "저는 중국에서 왔어요.", kind: "상태", parts: "S:I|L:am|C:from China" },
+      { en: "I live in Seoul now.", pron: "아이 리브 인 서울 나우.", ko: "지금은 서울에 살아요.", kind: "행동", parts: "S:I|V:live|M:in Seoul|M:now" }
     ],
-    challenge: { en: "I've lived in Korea for twenty years.", pron: "아이브 리브드 인 코리아 포 트웬티 이어즈.", ko: "한국에 산 지 20년 됐어요." },
+    challenge: { en: "I've lived in Korea for twenty years.", pron: "아이브 리브드 인 코리아 포 트웬티 이어즈.", ko: "한국에 산 지 20년 됐어요.", kind: "have + 과거분사", parts: "S:I|V:'ve lived|M:in Korea|M:for twenty years" },
     grammar: "<b>from</b> = 출신(어디에서 왔는지), <b>in</b> = 안에(어디에 있는지). 'from China'는 중국 출신, 'in Seoul'은 서울 안에 산다는 뜻이에요. 도전 문장의 <b>I've lived ... for 20 years</b>는 '과거부터 지금까지 쭉'이라는 뜻(통째로 외우기!).",
     dialogue: [
       { who: "A", en: "Where are you ___?", answer: "from" },
@@ -79,11 +79,11 @@ window.LESSONS = [
       { en: "old", pron: "올드", ko: "나이가 ~인", zh: "（……）岁" }
     ],
     sentences: [
-      { en: "I have three daughters.", pron: "아이 해브 쓰리 도터즈.", ko: "저는 딸이 셋 있어요." },
-      { en: "My husband is Korean.", pron: "마이 허즈번드 이즈 코리안.", ko: "남편은 한국 사람이에요." },
-      { en: "She is seven years old.", pron: "쉬 이즈 세븐 이어즈 올드.", ko: "그 아이는 일곱 살이에요." }
+      { en: "I have three daughters.", pron: "아이 해브 쓰리 도터즈.", ko: "저는 딸이 셋 있어요.", kind: "행동", parts: "S:I|V:have|O:three daughters" },
+      { en: "My husband is Korean.", pron: "마이 허즈번드 이즈 코리안.", ko: "남편은 한국 사람이에요.", kind: "상태", parts: "S:My husband|L:is|C:Korean" },
+      { en: "She is seven years old.", pron: "쉬 이즈 세븐 이어즈 올드.", ko: "그 아이는 일곱 살이에요.", kind: "상태", parts: "S:She|L:is|C:seven years old" }
     ],
-    challenge: { en: "My oldest daughter is in fifth grade.", pron: "마이 올디스트 도터 이즈 인 피프쓰 그레이드.", ko: "큰딸은 5학년이에요." },
+    challenge: { en: "My oldest daughter is in fifth grade.", pron: "마이 올디스트 도터 이즈 인 피프쓰 그레이드.", ko: "큰딸은 5학년이에요.", kind: "상태", parts: "S:My oldest daughter|L:is|C:in fifth grade" },
     grammar: "<b>have</b> = 가지고 있다 (중국어 '有'). 둘 이상이면 끝에 <b>-s</b>를 붙여요 → daughter<b>s</b>. 나이는 <b>숫자 + years old</b>로 말해요.",
     dialogue: [
       { who: "A", en: "Do you have kids?", answer: "" },
@@ -112,11 +112,11 @@ window.LESSONS = [
       { en: "doing", pron: "두잉", ko: "지내고 있는", zh: "（过得）怎么样" }
     ],
     sentences: [
-      { en: "Hi, I'm Sora's mom.", pron: "하이, 아임 소라즈 맘.", ko: "안녕하세요, 소라 엄마예요." },
-      { en: "How is she doing in class?", pron: "하우 이즈 쉬 두잉 인 클래스?", ko: "아이가 수업에서 어떻게 지내요?" },
-      { en: "Thank you for your help.", pron: "땡큐 포 유어 헬프.", ko: "도와주셔서 감사해요." }
+      { en: "Hi, I'm Sora's mom.", pron: "하이, 아임 소라즈 맘.", ko: "안녕하세요, 소라 엄마예요.", kind: "상태", parts: "X:Hi|S:I|L:'m|C:Sora's mom" },
+      { en: "How is she doing in class?", pron: "하우 이즈 쉬 두잉 인 클래스?", ko: "아이가 수업에서 어떻게 지내요?", kind: "상태 (하는 중)", parts: "M:How|A:is|S:she|V:doing|M:in class" },
+      { en: "Thank you for your help.", pron: "땡큐 포 유어 헬프.", ko: "도와주셔서 감사해요.", kind: "표현", parts: "X:Thank you|M:for your help" }
     ],
-    challenge: { en: "Please let me know if there's a problem.", pron: "플리즈 렛 미 노우 이프 데어즈 어 프라블럼.", ko: "문제가 있으면 알려주세요." },
+    challenge: { en: "Please let me know if there's a problem.", pron: "플리즈 렛 미 노우 이프 데어즈 어 프라블럼.", ko: "문제가 있으면 알려주세요.", kind: "행동 (시키기) + 상태", parts: "X:Please|V:let|O:me|V:know|J:if|X:there|L:'s|S:a problem" },
     grammar: "<b>이름 + 's</b> = ~의. Sora's mom = 소라의 엄마 (실제로 말할 땐 우리 아이 이름으로 바꿔요). <b>How is she doing?</b>은 '요즘 어떻게 지내요?'라는 자주 쓰는 통문장이에요.",
     dialogue: [
       { who: "B", en: "Hi, I'm Sora's ___.", answer: "mom" },
@@ -145,11 +145,11 @@ window.LESSONS = [
       { en: "fever", pron: "피버", ko: "열", zh: "发烧" }
     ],
     sentences: [
-      { en: "She is sick today.", pron: "쉬 이즈 씩 투데이.", ko: "아이가 오늘 아파요." },
-      { en: "She will be late today.", pron: "쉬 윌 비 레이트 투데이.", ko: "아이가 오늘 늦을 거예요." },
-      { en: "I'll pick her up early.", pron: "아일 픽 허 럽 얼리.", ko: "제가 일찍 데리러 갈게요." }
+      { en: "She is sick today.", pron: "쉬 이즈 씩 투데이.", ko: "아이가 오늘 아파요.", kind: "상태", parts: "S:She|L:is|C:sick|M:today" },
+      { en: "She will be late today.", pron: "쉬 윌 비 레이트 투데이.", ko: "아이가 오늘 늦을 거예요.", kind: "상태", parts: "S:She|A:will|L:be|C:late|M:today" },
+      { en: "I'll pick her up early.", pron: "아일 픽 허 럽 얼리.", ko: "제가 일찍 데리러 갈게요.", kind: "행동", parts: "S:I|A:'ll|V:pick|O:her|V:up|M:early" }
     ],
-    challenge: { en: "She has a fever, so she'll stay home.", pron: "쉬 해즈 어 피버, 쏘 쉴 스테이 홈.", ko: "열이 있어서 집에 있을 거예요." },
+    challenge: { en: "She has a fever, so she'll stay home.", pron: "쉬 해즈 어 피버, 쏘 쉴 스테이 홈.", ko: "열이 있어서 집에 있을 거예요.", kind: "행동", parts: "S:She|V:has|O:a fever|J:so|S:she|A:'ll|V:stay|M:home" },
     grammar: "<b>will</b> = ~할 거예요(미래, 중국어 '会/要'). I will → <b>I'll</b>(아일), she will → <b>she'll</b>(쉴)로 줄여 말해요. pick up 사이에 사람을 넣어요 → pick <b>her</b> up.",
     dialogue: [
       { who: "B", en: "Good morning. Sora is ___ today.", answer: "sick" },
@@ -178,11 +178,11 @@ window.LESSONS = [
       { en: "please", pron: "플리즈", ko: "~주세요", zh: "请" }
     ],
     sentences: [
-      { en: "Can I get an iced latte?", pron: "캔 아이 겟 언 아이스트 라테이?", ko: "아이스 라테 한 잔 주시겠어요?" },
-      { en: "A small one, please.", pron: "어 스몰 원, 플리즈.", ko: "작은 걸로 주세요." },
-      { en: "I'll take it to go.", pron: "아일 테이킷 투 고.", ko: "포장해 갈게요." }
+      { en: "Can I get an iced latte?", pron: "캔 아이 겟 언 아이스트 라테이?", ko: "아이스 라테 한 잔 주시겠어요?", kind: "행동", parts: "A:Can|S:I|V:get|O:an iced latte" },
+      { en: "A small one, please.", pron: "어 스몰 원, 플리즈.", ko: "작은 걸로 주세요.", kind: "표현", parts: "O:A small one|X:please" },
+      { en: "I'll take it to go.", pron: "아일 테이킷 투 고.", ko: "포장해 갈게요.", kind: "행동", parts: "S:I|A:'ll|V:take|O:it|M:to go" }
     ],
-    challenge: { en: "Could I have it with oat milk?", pron: "쿠다이 해빗 위드 오트 밀크?", ko: "오트 우유로 해주실 수 있어요?" },
+    challenge: { en: "Could I have it with oat milk?", pron: "쿠다이 해빗 위드 오트 밀크?", ko: "오트 우유로 해주실 수 있어요?", kind: "행동", parts: "A:Could|S:I|V:have|O:it|M:with oat milk" },
     grammar: "<b>Can I get ~?</b> = ~ 주실래요? 주문할 때 제일 많이 쓰는 틀이에요. 더 공손하게 말하고 싶으면 <b>Could I have ~?</b>. 매장에서 먹을 땐 <b>For here</b>, 포장은 <b>To go</b>.",
     dialogue: [
       { who: "A", en: "Hi, what can I get for you?", answer: "" },
@@ -211,11 +211,11 @@ window.LESSONS = [
       { en: "check", pron: "첵", ko: "계산서", zh: "账单，买单" }
     ],
     sentences: [
-      { en: "A table for four, please.", pron: "어 테이블 포 포, 플리즈.", ko: "네 명 자리 부탁해요." },
-      { en: "Is this dish spicy?", pron: "이즈 디스 디쉬 스파이시?", ko: "이 요리 매워요?" },
-      { en: "Can we get the check?", pron: "캔 위 겟 더 첵?", ko: "계산서 주시겠어요?" }
+      { en: "A table for four, please.", pron: "어 테이블 포 포, 플리즈.", ko: "네 명 자리 부탁해요.", kind: "표현", parts: "O:A table for four|X:please" },
+      { en: "Is this dish spicy?", pron: "이즈 디스 디쉬 스파이시?", ko: "이 요리 매워요?", kind: "상태", parts: "L:Is|S:this dish|C:spicy" },
+      { en: "Can we get the check?", pron: "캔 위 겟 더 첵?", ko: "계산서 주시겠어요?", kind: "행동", parts: "A:Can|S:we|V:get|O:the check" }
     ],
-    challenge: { en: "Could you make it less spicy for my kids?", pron: "쿠쥬 메이킷 레스 스파이시 포 마이 키즈?", ko: "아이들 먹게 덜 맵게 해주실 수 있나요?" },
+    challenge: { en: "Could you make it less spicy for my kids?", pron: "쿠쥬 메이킷 레스 스파이시 포 마이 키즈?", ko: "아이들 먹게 덜 맵게 해주실 수 있나요?", kind: "행동", parts: "A:Could|S:you|V:make|O:it|C:less spicy|M:for my kids" },
     grammar: "질문 만들기: <b>be동사(is)를 맨 앞으로</b>. This dish is spicy.(맵다) → <b>Is</b> this dish spicy?(맵나요?) 중국어처럼 끝에 '吗'를 붙이는 대신 순서를 바꿔요.",
     dialogue: [
       { who: "B", en: "Hi, a ___ for four, please.", answer: "table" },
@@ -244,11 +244,11 @@ window.LESSONS = [
       { en: "restroom", pron: "레스트룸", ko: "화장실", zh: "洗手间" }
     ],
     sentences: [
-      { en: "Where is the subway station?", pron: "웨어 이즈 더 서브웨이 스테이션?", ko: "지하철역이 어디예요?" },
-      { en: "Is it far from here?", pron: "이즈 잇 파 프롬 히어?", ko: "여기서 멀어요?" },
-      { en: "How do I get there?", pron: "하우 두 아이 겟 데어?", ko: "거기 어떻게 가요?" }
+      { en: "Where is the subway station?", pron: "웨어 이즈 더 서브웨이 스테이션?", ko: "지하철역이 어디예요?", kind: "상태", parts: "C:Where|L:is|S:the subway station" },
+      { en: "Is it far from here?", pron: "이즈 잇 파 프롬 히어?", ko: "여기서 멀어요?", kind: "상태", parts: "L:Is|S:it|C:far|M:from here" },
+      { en: "How do I get there?", pron: "하우 두 아이 겟 데어?", ko: "거기 어떻게 가요?", kind: "행동", parts: "M:How|A:do|S:I|V:get|M:there" }
     ],
-    challenge: { en: "Excuse me, is there a restroom near here?", pron: "익스큐즈 미, 이즈 데어 러 레스트룸 니어 히어?", ko: "실례지만 이 근처에 화장실 있나요?" },
+    challenge: { en: "Excuse me, is there a restroom near here?", pron: "익스큐즈 미, 이즈 데어 러 레스트룸 니어 히어?", ko: "실례지만 이 근처에 화장실 있나요?", kind: "상태", parts: "X:Excuse me|L:is|X:there|S:a restroom|M:near here" },
     grammar: "<b>Is there ~?</b> = ~가 있나요? (중국어 '有……吗?'). 물건이나 장소가 '있는지' 물을 때 써요. <b>Excuse me</b>로 시작하면 모르는 사람에게도 공손해요.",
     dialogue: [
       { who: "B", en: "___ me. Where is the subway station?", answer: "Excuse" },
@@ -277,11 +277,11 @@ window.LESSONS = [
       { en: "minute", pron: "미닛", ko: "분", zh: "分钟" }
     ],
     sentences: [
-      { en: "Go straight for two blocks.", pron: "고 스트레이트 포 투 블락스.", ko: "두 블록 직진하세요." },
-      { en: "Turn left at the corner.", pron: "턴 레프트 앳 더 코너.", ko: "모퉁이에서 왼쪽으로 도세요." },
-      { en: "It takes five minutes on foot.", pron: "잇 테익스 파이브 미닛츠 온 풋.", ko: "걸어서 5분 걸려요." }
+      { en: "Go straight for two blocks.", pron: "고 스트레이트 포 투 블락스.", ko: "두 블록 직진하세요.", kind: "행동 (시키기)", parts: "V:Go|M:straight|M:for two blocks" },
+      { en: "Turn left at the corner.", pron: "턴 레프트 앳 더 코너.", ko: "모퉁이에서 왼쪽으로 도세요.", kind: "행동 (시키기)", parts: "V:Turn|M:left|M:at the corner" },
+      { en: "It takes five minutes on foot.", pron: "잇 테익스 파이브 미닛츠 온 풋.", ko: "걸어서 5분 걸려요.", kind: "행동", parts: "S:It|V:takes|O:five minutes|M:on foot" }
     ],
-    challenge: { en: "I'm going that way, I'll show you.", pron: "아임 고잉 댓 웨이, 아일 쇼 유.", ko: "저도 그쪽으로 가요, 안내해 드릴게요." },
+    challenge: { en: "I'm going that way, I'll show you.", pron: "아임 고잉 댓 웨이, 아일 쇼 유.", ko: "저도 그쪽으로 가요, 안내해 드릴게요.", kind: "상태 (하는 중) + 행동", parts: "S:I|V:'m going|M:that way|S:I|A:'ll|V:show|O:you" },
     grammar: "길 안내는 <b>동사로 바로 시작</b>해요(명령문). <b>Go</b> straight / <b>Turn</b> left. 주어(You)를 빼도 무례하지 않아요. 걸어서 = <b>on foot</b>.",
     dialogue: [
       { who: "A", en: "Excuse me, where is the palace?", answer: "" },
@@ -310,11 +310,11 @@ window.LESSONS = [
       { en: "park", pron: "파크", ko: "공원", zh: "公园" }
     ],
     sentences: [
-      { en: "I usually cook at home.", pron: "아이 유주얼리 쿡 앳 홈.", ko: "저는 보통 집에서 요리해요." },
-      { en: "We go out on weekends.", pron: "위 고 아웃 온 위켄즈.", ko: "주말에는 밖에 나가요." },
-      { en: "I like going to the park.", pron: "아이 라이크 고잉 투 더 파크.", ko: "공원 가는 걸 좋아해요." }
+      { en: "I usually cook at home.", pron: "아이 유주얼리 쿡 앳 홈.", ko: "저는 보통 집에서 요리해요.", kind: "행동", parts: "S:I|M:usually|V:cook|M:at home" },
+      { en: "We go out on weekends.", pron: "위 고 아웃 온 위켄즈.", ko: "주말에는 밖에 나가요.", kind: "행동", parts: "S:We|V:go out|M:on weekends" },
+      { en: "I like going to the park.", pron: "아이 라이크 고잉 투 더 파크.", ko: "공원 가는 걸 좋아해요.", kind: "행동", parts: "S:I|V:like|O:going to the park" }
     ],
-    challenge: { en: "Let me tell you about my weekend.", pron: "렛 미 텔 유 어바웃 마이 위켄드.", ko: "제 주말에 대해 말씀드릴게요." },
+    challenge: { en: "Let me tell you about my weekend.", pron: "렛 미 텔 유 어바웃 마이 위켄드.", ko: "제 주말에 대해 말씀드릴게요.", kind: "행동 (시키기)", parts: "V:Let|O:me|V:tell|O:you|M:about my weekend" },
     grammar: "<b>usually(보통)</b>는 동사 <b>앞</b>에 넣어요 → I <b>usually</b> cook. 말하기 시험은 '첫 문장 + 이유/예시 + 느낌' 3단계면 충분해요. 오늘 문장 3개를 이어 말하면 바로 답변 하나가 완성돼요!",
     dialogue: [
       { who: "A", en: "What do you do on ___?", answer: "weekends" },
@@ -345,11 +345,11 @@ window.LESSONS = [
       { en: "a little", pron: "어 리틀", ko: "조금", zh: "一点儿" }
     ],
     sentences: [
-      { en: "I'm a little tired today.", pron: "아임 어 리틀 타이어드 투데이.", ko: "오늘 조금 피곤해요." },
-      { en: "She is very hungry now.", pron: "쉬 이즈 베리 헝그리 나우.", ko: "아이가 지금 아주 배고파요." },
-      { en: "We are busy this week.", pron: "위 아 비지 디스 위크.", ko: "우리는 이번 주에 바빠요." }
+      { en: "I'm a little tired today.", pron: "아임 어 리틀 타이어드 투데이.", ko: "오늘 조금 피곤해요.", kind: "상태", parts: "S:I|L:'m|C:a little tired|M:today" },
+      { en: "She is very hungry now.", pron: "쉬 이즈 베리 헝그리 나우.", ko: "아이가 지금 아주 배고파요.", kind: "상태", parts: "S:She|L:is|C:very hungry|M:now" },
+      { en: "We are busy this week.", pron: "위 아 비지 디스 위크.", ko: "우리는 이번 주에 바빠요.", kind: "상태", parts: "S:We|L:are|C:busy|M:this week" }
     ],
-    challenge: { en: "I'm tired, but I'm happy.", pron: "아임 타이어드, 벗 아임 해피.", ko: "피곤하지만 행복해요." },
+    challenge: { en: "I'm tired, but I'm happy.", pron: "아임 타이어드, 벗 아임 해피.", ko: "피곤하지만 행복해요.", kind: "상태", parts: "S:I|L:'m|C:tired|J:but|S:I|L:'m|C:happy" },
     grammar: "영어로 말하기 전에 먼저 하나만 골라요: <b>상태</b>인가, <b>행동</b>인가? 상태는 <b>am / are / is</b>를 써요. <b>I am</b> · <b>You/We/They are</b> · <b>He/She is</b>. 그 뒤에 기분·상태 말을 붙이면 끝! 중국어 '我很累'에는 是가 없지만, 영어는 <b>am이 꼭 필요</b>해요 → I tired ❌ / I<b>'m</b> tired ⭕",
     dialogue: [
       { who: "A", en: "You look tired. Are you okay?", answer: "" },
@@ -378,11 +378,11 @@ window.LESSONS = [
       { en: "elementary", pron: "엘리멘터리", ko: "초등의", zh: "小学的" }
     ],
     sentences: [
-      { en: "I'm a mom of three.", pron: "아임 어 맘 오브 쓰리.", ko: "저는 세 아이의 엄마예요." },
-      { en: "She is an elementary school student.", pron: "쉬 이즈 언 엘리멘터리 스쿨 스튜던트.", ko: "아이는 초등학생이에요." },
-      { en: "We are good friends.", pron: "위 아 굿 프렌즈.", ko: "우리는 좋은 친구예요." }
+      { en: "I'm a mom of three.", pron: "아임 어 맘 오브 쓰리.", ko: "저는 세 아이의 엄마예요.", kind: "상태", parts: "S:I|L:'m|C:a mom of three" },
+      { en: "She is an elementary school student.", pron: "쉬 이즈 언 엘리멘터리 스쿨 스튜던트.", ko: "아이는 초등학생이에요.", kind: "상태", parts: "S:She|L:is|C:an elementary school student" },
+      { en: "We are good friends.", pron: "위 아 굿 프렌즈.", ko: "우리는 좋은 친구예요.", kind: "상태", parts: "S:We|L:are|C:good friends" }
     ],
-    challenge: { en: "He is my neighbor and my friend.", pron: "히 이즈 마이 네이버 앤 마이 프렌드.", ko: "그분은 제 이웃이자 친구예요." },
+    challenge: { en: "He is my neighbor and my friend.", pron: "히 이즈 마이 네이버 앤 마이 프렌드.", ko: "그분은 제 이웃이자 친구예요.", kind: "상태", parts: "S:He|L:is|C:my neighbor and my friend" },
     grammar: "상태 두 번째 모양: <b>am / are / is + 사람·사물 이름</b>. 중국어 '我<b>是</b>妈妈'의 是와 같은 자리예요. 한 명일 때는 앞에 <b>a</b>를 붙여요 → <b>a</b> mom, <b>a</b> student. 아/에/이/오/우 소리로 시작하면 <b>an</b> → <b>an</b> elementary school student. 여러 명은 a 없이 끝에 s → friend<b>s</b>.",
     dialogue: [
       { who: "A", en: "Is she your daughter?", answer: "" },
@@ -411,11 +411,11 @@ window.LESSONS = [
       { en: "front", pron: "프런트", ko: "앞", zh: "前面" }
     ],
     sentences: [
-      { en: "I'm at home right now.", pron: "아임 앳 홈 라잇 나우.", ko: "지금 집에 있어요." },
-      { en: "She is at school today.", pron: "쉬 이즈 앳 스쿨 투데이.", ko: "아이는 오늘 학교에 있어요." },
-      { en: "He is in the office.", pron: "히 이즈 인 디 오피스.", ko: "그는 사무실에 있어요." }
+      { en: "I'm at home right now.", pron: "아임 앳 홈 라잇 나우.", ko: "지금 집에 있어요.", kind: "상태", parts: "S:I|L:'m|C:at home|M:right now" },
+      { en: "She is at school today.", pron: "쉬 이즈 앳 스쿨 투데이.", ko: "아이는 오늘 학교에 있어요.", kind: "상태", parts: "S:She|L:is|C:at school|M:today" },
+      { en: "He is in the office.", pron: "히 이즈 인 디 오피스.", ko: "그는 사무실에 있어요.", kind: "상태", parts: "S:He|L:is|C:in the office" }
     ],
-    challenge: { en: "I'm in front of the school.", pron: "아임 인 프런트 오브 더 스쿨.", ko: "학교 앞에 있어요." },
+    challenge: { en: "I'm in front of the school.", pron: "아임 인 프런트 오브 더 스쿨.", ko: "학교 앞에 있어요.", kind: "상태", parts: "S:I|L:'m|C:in front of the school" },
     grammar: "상태 세 번째 모양: <b>am / are / is + 장소</b>. 중국어 '我<b>在</b>家'의 在 = 영어는 <b>am + at</b>. <b>at</b>은 지도 위의 점처럼 '그 곳에'(at home, at school), <b>in</b>은 상자처럼 '그 안에'(in the kitchen, in Seoul). <b>in front of</b> = ~ 앞에 (통째로 외우기!).",
     dialogue: [
       { who: "A", en: "Hi! Are you at ___?", answer: "home" },
@@ -444,11 +444,11 @@ window.LESSONS = [
       { en: "later", pron: "레이터", ko: "나중에", zh: "待会儿" }
     ],
     sentences: [
-      { en: "I'm making dinner right now.", pron: "아임 메이킹 디너 라잇 나우.", ko: "지금 저녁 만드는 중이에요." },
-      { en: "She is doing her homework.", pron: "쉬 이즈 두잉 허 홈워크.", ko: "아이는 숙제하는 중이에요." },
-      { en: "We are waiting for the bus.", pron: "위 아 웨이팅 포 더 버스.", ko: "우리는 버스를 기다리는 중이에요." }
+      { en: "I'm making dinner right now.", pron: "아임 메이킹 디너 라잇 나우.", ko: "지금 저녁 만드는 중이에요.", kind: "상태 (하는 중)", parts: "S:I|V:'m making|O:dinner|M:right now" },
+      { en: "She is doing her homework.", pron: "쉬 이즈 두잉 허 홈워크.", ko: "아이는 숙제하는 중이에요.", kind: "상태 (하는 중)", parts: "S:She|V:is doing|O:her homework" },
+      { en: "We are waiting for the bus.", pron: "위 아 웨이팅 포 더 버스.", ko: "우리는 버스를 기다리는 중이에요.", kind: "상태 (하는 중)", parts: "S:We|V:are waiting|M:for the bus" }
     ],
-    challenge: { en: "I'm cleaning now, I'll call you later.", pron: "아임 클리닝 나우, 아일 콜 유 레이터.", ko: "지금 청소 중이라 나중에 전화할게요." },
+    challenge: { en: "I'm cleaning now, I'll call you later.", pron: "아임 클리닝 나우, 아일 콜 유 레이터.", ko: "지금 청소 중이라 나중에 전화할게요.", kind: "상태 (하는 중) + 행동", parts: "S:I|V:'m cleaning|M:now|S:I|A:'ll|V:call|O:you|M:later" },
     grammar: "상태 네 번째 모양: <b>am / are / is + 동사ing</b> = 지금 ~하는 중 (중국어 '<b>正在</b>'). 동사는 원래 모양 그대로는 am 뒤에 설 수 없어요 → I am make ❌ / I am mak<b>ing</b> ⭕. ing라는 옷을 입어야 같이 설 수 있어요. e로 끝나면 e를 빼고 ing → make → mak<b>ing</b>.",
     dialogue: [
       { who: "A", en: "Hi, what are you doing?", answer: "" },
@@ -477,11 +477,11 @@ window.LESSONS = [
       { en: "every day", pron: "에브리 데이", ko: "매일", zh: "每天" }
     ],
     sentences: [
-      { en: "I study English every day.", pron: "아이 스터디 잉글리시 에브리 데이.", ko: "저는 매일 영어를 공부해요." },
-      { en: "She reads books at night.", pron: "쉬 리즈 북스 앳 나잇.", ko: "아이는 밤에 책을 읽어요." },
-      { en: "My husband works in Seoul.", pron: "마이 허즈번드 웍스 인 서울.", ko: "남편은 서울에서 일해요." }
+      { en: "I study English every day.", pron: "아이 스터디 잉글리시 에브리 데이.", ko: "저는 매일 영어를 공부해요.", kind: "행동", parts: "S:I|V:study|O:English|M:every day" },
+      { en: "She reads books at night.", pron: "쉬 리즈 북스 앳 나잇.", ko: "아이는 밤에 책을 읽어요.", kind: "행동", parts: "S:She|V:reads|O:books|M:at night" },
+      { en: "My husband works in Seoul.", pron: "마이 허즈번드 웍스 인 서울.", ko: "남편은 서울에서 일해요.", kind: "행동", parts: "S:My husband|V:works|M:in Seoul" }
     ],
-    challenge: { en: "I drink coffee and read every morning.", pron: "아이 드링크 커피 앤 리드 에브리 모닝.", ko: "저는 매일 아침 커피를 마시고 책을 읽어요." },
+    challenge: { en: "I drink coffee and read every morning.", pron: "아이 드링크 커피 앤 리드 에브리 모닝.", ko: "저는 매일 아침 커피를 마시고 책을 읽어요.", kind: "행동", parts: "S:I|V:drink|O:coffee|J:and|V:read|M:every morning" },
     grammar: "<b>행동</b>을 말할 때는 am/are/is를 <b>빼고</b> 동사를 바로 써요 → I study ⭕ / I am study ❌. He·She·남편·아이처럼 '다른 한 사람'이면 동사 끝에 <b>s</b> → She read<b>s</b>, He work<b>s</b>. 고르는 법: 피곤해(상태) = I<b>'m</b> tired / 공부해(행동) = I <b>study</b>.",
     dialogue: [
       { who: "A", en: "What do you do every day?", answer: "" },
@@ -510,11 +510,11 @@ window.LESSONS = [
       { en: "still", pron: "스틸", ko: "아직", zh: "还" }
     ],
     sentences: [
-      { en: "Are you ready for school?", pron: "아 유 레디 포 스쿨?", ko: "학교 갈 준비 됐니?" },
-      { en: "Is she still at school?", pron: "이즈 쉬 스틸 앳 스쿨?", ko: "아이가 아직 학교에 있나요?" },
-      { en: "Is the teacher here today?", pron: "이즈 더 티처 히어 투데이?", ko: "선생님 오늘 계신가요?" }
+      { en: "Are you ready for school?", pron: "아 유 레디 포 스쿨?", ko: "학교 갈 준비 됐니?", kind: "상태", parts: "L:Are|S:you|C:ready|M:for school" },
+      { en: "Is she still at school?", pron: "이즈 쉬 스틸 앳 스쿨?", ko: "아이가 아직 학교에 있나요?", kind: "상태", parts: "L:Is|S:she|M:still|C:at school" },
+      { en: "Is the teacher here today?", pron: "이즈 더 티처 히어 투데이?", ko: "선생님 오늘 계신가요?", kind: "상태", parts: "L:Is|S:the teacher|C:here|M:today" }
     ],
-    challenge: { en: "Is she doing well in class?", pron: "이즈 쉬 두잉 웰 인 클래스?", ko: "아이가 수업에서 잘하고 있나요?" },
+    challenge: { en: "Is she doing well in class?", pron: "이즈 쉬 두잉 웰 인 클래스?", ko: "아이가 수업에서 잘하고 있나요?", kind: "상태 (하는 중)", parts: "A:Is|S:she|V:doing|M:well|M:in class" },
     grammar: "상태를 물을 때는 <b>am/are/is를 맨 앞으로</b> 보내요. She <b>is</b> at school. → <b>Is</b> she at school? 중국어는 끝에 吗를 붙이지만 영어는 자리를 바꿔요. 네 가지 모양 모두 똑같아요: <b>Are you</b> tired? / <b>Is he</b> your teacher? / <b>Is she</b> at school? / <b>Is she</b> doing well? 대답은 Yes, she is. / No, she isn't.",
     dialogue: [
       { who: "A", en: "Hello, this is Luna. Is she ___ at school?", answer: "still" },
@@ -543,11 +543,11 @@ window.LESSONS = [
       { en: "anything", pron: "애니씽", ko: "무엇이든, 뭔가", zh: "什么东西" }
     ],
     sentences: [
-      { en: "Do you speak Korean?", pron: "두 유 스피크 코리안?", ko: "한국어 하세요?" },
-      { en: "Does she eat lunch well?", pron: "더즈 쉬 잇 런치 웰?", ko: "아이가 점심 잘 먹나요?" },
-      { en: "Do I need to bring anything?", pron: "두 아이 니드 투 브링 애니씽?", ko: "제가 뭐 가져가야 하나요?" }
+      { en: "Do you speak Korean?", pron: "두 유 스피크 코리안?", ko: "한국어 하세요?", kind: "행동", parts: "A:Do|S:you|V:speak|O:Korean" },
+      { en: "Does she eat lunch well?", pron: "더즈 쉬 잇 런치 웰?", ko: "아이가 점심 잘 먹나요?", kind: "행동", parts: "A:Does|S:she|V:eat|O:lunch|M:well" },
+      { en: "Do I need to bring anything?", pron: "두 아이 니드 투 브링 애니씽?", ko: "제가 뭐 가져가야 하나요?", kind: "행동", parts: "A:Do|S:I|V:need|O:to bring anything" }
     ],
-    challenge: { en: "Does she get along with her friends?", pron: "더즈 쉬 겟 얼롱 위드 허 프렌즈?", ko: "아이가 친구들과 잘 지내나요?" },
+    challenge: { en: "Does she get along with her friends?", pron: "더즈 쉬 겟 얼롱 위드 허 프렌즈?", ko: "아이가 친구들과 잘 지내나요?", kind: "행동", parts: "A:Does|S:she|V:get along|M:with her friends" },
     grammar: "행동을 물을 때는 맨 앞에 <b>Do</b>를 놓아요. You speak Korean. → <b>Do</b> you speak Korean? He/She일 때는 <b>Does</b>. 이때 동사의 s는 Does가 가져가서 동사는 원래 모양이에요 → <b>Does</b> she <b>eat</b> ⭕ / Does she eats ❌. 상태 질문(Are/Is)과 섞지 않기 → Are you speak ❌. 대답은 Yes, I do. / No, she doesn't.",
     dialogue: [
       { who: "A", en: "Excuse me, do you ___ Korean?", answer: "speak" },
@@ -576,11 +576,11 @@ window.LESSONS = [
       { en: "all day", pron: "올 데이", ko: "하루 종일", zh: "一整天" }
     ],
     sentences: [
-      { en: "She was sick yesterday.", pron: "쉬 워즈 식 예스터데이.", ko: "아이가 어제 아팠어요." },
-      { en: "We were at home last night.", pron: "위 워 앳 홈 래스트 나잇.", ko: "어젯밤에 우리는 집에 있었어요." },
-      { en: "Were you busy last week?", pron: "워 유 비지 래스트 위크?", ko: "지난주에 바쁘셨어요?" }
+      { en: "She was sick yesterday.", pron: "쉬 워즈 식 예스터데이.", ko: "아이가 어제 아팠어요.", kind: "상태", parts: "S:She|L:was|C:sick|M:yesterday" },
+      { en: "We were at home last night.", pron: "위 워 앳 홈 래스트 나잇.", ko: "어젯밤에 우리는 집에 있었어요.", kind: "상태", parts: "S:We|L:were|C:at home|M:last night" },
+      { en: "Were you busy last week?", pron: "워 유 비지 래스트 위크?", ko: "지난주에 바쁘셨어요?", kind: "상태", parts: "L:Were|S:you|C:busy|M:last week" }
     ],
-    challenge: { en: "She was absent, but she is better now.", pron: "쉬 워즈 앱슨트, 벗 쉬 이즈 베터 나우.", ko: "결석했지만 지금은 나아졌어요." },
+    challenge: { en: "She was absent, but she is better now.", pron: "쉬 워즈 앱슨트, 벗 쉬 이즈 베터 나우.", ko: "결석했지만 지금은 나아졌어요.", kind: "상태", parts: "S:She|L:was|C:absent|J:but|S:she|L:is|C:better|M:now" },
     grammar: "지난 상태는 am/is → <b>was</b>, are → <b>were</b>로만 바꾸면 돼요. 뒤에 오는 네 가지 모양은 그대로! I <b>was</b> tired. / She <b>was</b> at school. / We <b>were</b> friends. 질문은 똑같이 앞으로 → <b>Was</b> she okay? / <b>Were</b> you busy? 중국어는 '昨天'만 붙이면 되지만, 영어는 동사도 꼭 바꿔야 해요.",
     dialogue: [
       { who: "A", en: "She was ___ yesterday. Is she okay?", answer: "absent" },
@@ -609,11 +609,11 @@ window.LESSONS = [
       { en: "already", pron: "올레디", ko: "이미", zh: "已经" }
     ],
     sentences: [
-      { en: "She already finished her homework.", pron: "쉬 올레디 피니시트 허 홈워크.", ko: "아이는 이미 숙제를 끝냈어요." },
-      { en: "We went to the park yesterday.", pron: "위 웬트 투 더 파크 예스터데이.", ko: "우리는 어제 공원에 갔어요." },
-      { en: "Did you have lunch?", pron: "디 쥬 해브 런치?", ko: "점심 드셨어요?" }
+      { en: "She already finished her homework.", pron: "쉬 올레디 피니시트 허 홈워크.", ko: "아이는 이미 숙제를 끝냈어요.", kind: "행동", parts: "S:She|M:already|V:finished|O:her homework" },
+      { en: "We went to the park yesterday.", pron: "위 웬트 투 더 파크 예스터데이.", ko: "우리는 어제 공원에 갔어요.", kind: "행동", parts: "S:We|V:went|M:to the park|M:yesterday" },
+      { en: "Did you have lunch?", pron: "디 쥬 해브 런치?", ko: "점심 드셨어요?", kind: "행동", parts: "A:Did|S:you|V:have|O:lunch" }
     ],
-    challenge: { en: "We watched a movie last night.", pron: "위 와치트 어 무비 래스트 나잇.", ko: "우리는 어젯밤에 영화를 봤어요." },
+    challenge: { en: "We watched a movie last night.", pron: "위 와치트 어 무비 래스트 나잇.", ko: "우리는 어젯밤에 영화를 봤어요.", kind: "행동", parts: "S:We|V:watched|O:a movie|M:last night" },
     grammar: "지난 행동은 동사 끝에 <b>ed</b>를 붙여요 → finish<b>ed</b>, watch<b>ed</b>. 모양이 통째로 바뀌는 동사는 외워요 → go → <b>went</b>, have → <b>had</b>. 질문은 <b>Did</b> + 원래 모양 → <b>Did</b> you <b>have</b> lunch? ⭕ / Did you had ❌ (과거 표시는 Did가 이미 했어요). 대답은 Yes, I did. / No, I didn't.",
     dialogue: [
       { who: "A", en: "Did you ___ lunch?", answer: "have" },
@@ -642,11 +642,11 @@ window.LESSONS = [
       { en: "next week", pron: "넥스트 위크", ko: "다음 주", zh: "下周" }
     ],
     sentences: [
-      { en: "I will be there soon.", pron: "아이 윌 비 데어 순.", ko: "곧 도착할게요." },
-      { en: "I will pick her up tomorrow.", pron: "아이 윌 픽 허 업 투모로.", ko: "내일 제가 아이를 데리러 갈게요." },
-      { en: "Will you be at school tomorrow?", pron: "윌 유 비 앳 스쿨 투모로?", ko: "내일 학교에 계실 건가요?" }
+      { en: "I will be there soon.", pron: "아이 윌 비 데어 순.", ko: "곧 도착할게요.", kind: "상태", parts: "S:I|A:will|L:be|C:there|M:soon" },
+      { en: "I will pick her up tomorrow.", pron: "아이 윌 픽 허 업 투모로.", ko: "내일 제가 아이를 데리러 갈게요.", kind: "행동", parts: "S:I|A:will|V:pick|O:her|V:up|M:tomorrow" },
+      { en: "Will you be at school tomorrow?", pron: "윌 유 비 앳 스쿨 투모로?", ko: "내일 학교에 계실 건가요?", kind: "상태", parts: "A:Will|S:you|L:be|C:at school|M:tomorrow" }
     ],
-    challenge: { en: "We will visit my parents next week.", pron: "위 윌 비짓 마이 페어런츠 넥스트 위크.", ko: "다음 주에 부모님을 뵈러 갈 거예요." },
+    challenge: { en: "We will visit my parents next week.", pron: "위 윌 비짓 마이 페어런츠 넥스트 위크.", ko: "다음 주에 부모님을 뵈러 갈 거예요.", kind: "행동", parts: "S:We|A:will|V:visit|O:my parents|M:next week" },
     grammar: "앞으로의 일은 <b>will</b>. 상태면 <b>will be</b> + 네 가지 모양(I will be busy / I will be there), 행동이면 <b>will + 동사</b>(I will pick her up). will 뒤는 항상 원래 모양이고, She여도 s를 안 붙여요. 질문은 <b>Will you ~?</b><br><b>한눈에 정리</b> — 상태: am/are/is → was/were → will be · 행동: work → worked → will work · 질문: Are you? / Do you? → Were you? / Did you? → Will you?",
     dialogue: [
       { who: "A", en: "Will you be at school ___?", answer: "tomorrow" },
@@ -677,11 +677,11 @@ window.LESSONS = [
       { en: "just", pron: "저스트", ko: "그냥, 단지", zh: "只是" }
     ],
     sentences: [
-      { en: "I'm not sure about that.", pron: "아임 낫 슈어 어바웃 댓.", ko: "그건 잘 모르겠어요. (확실하지 않아요)" },
-      { en: "She isn't sick today.", pron: "쉬 이즌트 씩 투데이.", ko: "아이는 오늘 안 아파요." },
-      { en: "We aren't busy this weekend.", pron: "위 안트 비지 디스 위켄드.", ko: "우리는 이번 주말에 안 바빠요." }
+      { en: "I'm not sure about that.", pron: "아임 낫 슈어 어바웃 댓.", ko: "그건 잘 모르겠어요. (확실하지 않아요)", kind: "상태", parts: "S:I|L:'m not|C:sure|M:about that" },
+      { en: "She isn't sick today.", pron: "쉬 이즌트 씩 투데이.", ko: "아이는 오늘 안 아파요.", kind: "상태", parts: "S:She|L:isn't|C:sick|M:today" },
+      { en: "We aren't busy this weekend.", pron: "위 안트 비지 디스 위켄드.", ko: "우리는 이번 주말에 안 바빠요.", kind: "상태", parts: "S:We|L:aren't|C:busy|M:this weekend" }
     ],
-    challenge: { en: "I'm not angry, I'm just tired.", pron: "아임 낫 앵그리, 아임 저스트 타이어드.", ko: "화난 게 아니라 그냥 피곤해요." },
+    challenge: { en: "I'm not angry, I'm just tired.", pron: "아임 낫 앵그리, 아임 저스트 타이어드.", ko: "화난 게 아니라 그냥 피곤해요.", kind: "상태", parts: "S:I|L:'m not|C:angry|S:I|L:'m|C:just tired" },
     grammar: "'아니에요'도 먼저 골라요: <b>상태</b>인가, <b>행동</b>인가? 상태면 am / are / is <b>바로 뒤에 not</b>만 넣어요. is not = <b>isn't</b>(이즌트), are not = <b>aren't</b>(안트). am not은 줄인 모양이 없어서 <b>I'm not</b>이라고 해요. 중국어 '我不累'처럼 not 하나만 넣으면 끝! 단, 상태에는 don't를 쓰지 않아요 → I don't tired ❌ / I<b>'m not</b> tired ⭕",
     dialogue: [
       { who: "A", en: "Is she sick today?", answer: "" },
@@ -710,11 +710,11 @@ window.LESSONS = [
       { en: "word", pron: "워드", ko: "단어", zh: "单词" }
     ],
     sentences: [
-      { en: "I don't know her name.", pron: "아이 돈트 노 허 네임.", ko: "저는 그분 이름을 몰라요." },
-      { en: "She doesn't drink milk.", pron: "쉬 더즌트 드링크 밀크.", ko: "아이는 우유를 안 마셔요." },
-      { en: "We don't work on weekends.", pron: "위 돈트 워크 온 위켄즈.", ko: "우리는 주말에 일하지 않아요." }
+      { en: "I don't know her name.", pron: "아이 돈트 노 허 네임.", ko: "저는 그분 이름을 몰라요.", kind: "행동", parts: "S:I|A:don't|V:know|O:her name" },
+      { en: "She doesn't drink milk.", pron: "쉬 더즌트 드링크 밀크.", ko: "아이는 우유를 안 마셔요.", kind: "행동", parts: "S:She|A:doesn't|V:drink|O:milk" },
+      { en: "We don't work on weekends.", pron: "위 돈트 워크 온 위켄즈.", ko: "우리는 주말에 일하지 않아요.", kind: "행동", parts: "S:We|A:don't|V:work|M:on weekends" }
     ],
-    challenge: { en: "Sorry, I don't understand that word.", pron: "쏘리, 아이 돈트 언더스탠드 댓 워드.", ko: "죄송해요, 그 단어를 모르겠어요." },
+    challenge: { en: "Sorry, I don't understand that word.", pron: "쏘리, 아이 돈트 언더스탠드 댓 워드.", ko: "죄송해요, 그 단어를 모르겠어요.", kind: "행동", parts: "X:Sorry|S:I|A:don't|V:understand|O:that word" },
     grammar: "행동이 아니라고 할 때는 동사 <b>앞에 don't</b>(돈트)를 넣어요. He / She면 <b>doesn't</b>(더즌트). doesn't 뒤의 동사는 <b>원래 모양</b>이에요 → She doesn't <b>drink</b> ⭕ / She doesn't drinks ❌ (s는 does가 이미 가져갔어요. Day 17과 같은 규칙!) 중국어는 상태도 행동도 '不' 하나지만, 영어는 나눠요 → 상태: I<b>'m not</b> tired. / 행동: I <b>don't</b> know.",
     dialogue: [
       { who: "A", en: "Does she drink milk?", answer: "" },
@@ -743,11 +743,11 @@ window.LESSONS = [
       { en: "sorry", pron: "쏘리", ko: "미안한", zh: "对不起" }
     ],
     sentences: [
-      { en: "I wasn't at home yesterday.", pron: "아이 워즌트 앳 홈 예스터데이.", ko: "어제 집에 없었어요." },
-      { en: "She didn't sleep well last night.", pron: "쉬 디든트 슬립 웰 래스트 나잇.", ko: "아이가 어젯밤에 잘 못 잤어요." },
-      { en: "I didn't see your message.", pron: "아이 디든트 씨 유어 메시지.", ko: "메시지를 못 봤어요." }
+      { en: "I wasn't at home yesterday.", pron: "아이 워즌트 앳 홈 예스터데이.", ko: "어제 집에 없었어요.", kind: "상태", parts: "S:I|L:wasn't|C:at home|M:yesterday" },
+      { en: "She didn't sleep well last night.", pron: "쉬 디든트 슬립 웰 래스트 나잇.", ko: "아이가 어젯밤에 잘 못 잤어요.", kind: "행동", parts: "S:She|A:didn't|V:sleep|M:well|M:last night" },
+      { en: "I didn't see your message.", pron: "아이 디든트 씨 유어 메시지.", ko: "메시지를 못 봤어요.", kind: "행동", parts: "S:I|A:didn't|V:see|O:your message" }
     ],
-    challenge: { en: "Sorry, I didn't call you yesterday.", pron: "쏘리, 아이 디든트 콜 유 예스터데이.", ko: "미안해요, 어제 전화를 못 했어요." },
+    challenge: { en: "Sorry, I didn't call you yesterday.", pron: "쏘리, 아이 디든트 콜 유 예스터데이.", ko: "미안해요, 어제 전화를 못 했어요.", kind: "행동", parts: "X:Sorry|S:I|A:didn't|V:call|O:you|M:yesterday" },
     grammar: "지난 일도 똑같이 골라요. 지난 <b>상태</b>가 아니면 <b>wasn't</b>(워즌트) / <b>weren't</b>(원트). 지난 <b>행동</b>이 아니면 <b>didn't</b>(디든트) + 원래 모양 → I didn't <b>see</b> ⭕ / I didn't saw ❌ (과거 표시는 did가 이미 했어요. Day 19의 Did you ~? 와 같아요.) didn't는 I든 She든 <b>모두 똑같이</b> 써서 편해요.",
     dialogue: [
       { who: "A", en: "I ___ you yesterday.", answer: "called" },
@@ -776,11 +776,11 @@ window.LESSONS = [
       { en: "bike", pron: "바이크", ko: "자전거", zh: "自行车" }
     ],
     sentences: [
-      { en: "I can speak Chinese and Korean.", pron: "아이 캔 스픽 차이니즈 앤 코리언.", ko: "저는 중국어와 한국어를 할 수 있어요." },
-      { en: "She can ride a bike now.", pron: "쉬 캔 라이드 어 바이크 나우.", ko: "아이는 이제 자전거를 탈 수 있어요." },
-      { en: "We can't go out today.", pron: "위 캔트 고 아웃 투데이.", ko: "우리는 오늘 못 나가요." }
+      { en: "I can speak Chinese and Korean.", pron: "아이 캔 스픽 차이니즈 앤 코리언.", ko: "저는 중국어와 한국어를 할 수 있어요.", kind: "행동", parts: "S:I|A:can|V:speak|O:Chinese and Korean" },
+      { en: "She can ride a bike now.", pron: "쉬 캔 라이드 어 바이크 나우.", ko: "아이는 이제 자전거를 탈 수 있어요.", kind: "행동", parts: "S:She|A:can|V:ride|O:a bike|M:now" },
+      { en: "We can't go out today.", pron: "위 캔트 고 아웃 투데이.", ko: "우리는 오늘 못 나가요.", kind: "행동", parts: "S:We|A:can't|V:go out|M:today" }
     ],
-    challenge: { en: "I can drive, but I can't swim.", pron: "아이 캔 드라이브, 벗 아이 캔트 스윔.", ko: "운전은 할 수 있지만 수영은 못 해요." },
+    challenge: { en: "I can drive, but I can't swim.", pron: "아이 캔 드라이브, 벗 아이 캔트 스윔.", ko: "운전은 할 수 있지만 수영은 못 해요.", kind: "행동", parts: "S:I|A:can|V:drive|J:but|S:I|A:can't|V:swim" },
     grammar: "<b>can</b>은 행동 앞에 붙이는 '도우미'예요. Day 20의 will과 규칙이 똑같아요: 뒤에는 항상 <b>원래 모양</b>, She여도 s를 안 붙여요 → She can <b>ride</b> ⭕ / She can rides ❌. 못 하면 <b>can't</b>(캔트). 중국어 '会'(배워서 할 줄 안다)와 '能'(할 수 있다)을 영어는 <b>둘 다 can</b>으로 말해요. 듣기 팁: can은 짧고 약하게, can't는 길고 세게 들려요.",
     dialogue: [
       { who: "A", en: "Can you speak Korean?", answer: "" },
@@ -809,11 +809,11 @@ window.LESSONS = [
       { en: "slowly", pron: "슬로울리", ko: "천천히", zh: "慢慢地" }
     ],
     sentences: [
-      { en: "Can you say that again?", pron: "캔 유 쎄이 댓 어겐?", ko: "다시 말해 주실 수 있나요?" },
-      { en: "Can I ask a question?", pron: "캔 아이 애스크 어 퀘스천?", ko: "질문해도 될까요?" },
-      { en: "Can you speak slowly, please?", pron: "캔 유 스픽 슬로울리, 플리즈?", ko: "천천히 말해 주시겠어요?" }
+      { en: "Can you say that again?", pron: "캔 유 쎄이 댓 어겐?", ko: "다시 말해 주실 수 있나요?", kind: "행동", parts: "A:Can|S:you|V:say|O:that|M:again" },
+      { en: "Can I ask a question?", pron: "캔 아이 애스크 어 퀘스천?", ko: "질문해도 될까요?", kind: "행동", parts: "A:Can|S:I|V:ask|O:a question" },
+      { en: "Can you speak slowly, please?", pron: "캔 유 스픽 슬로울리, 플리즈?", ko: "천천히 말해 주시겠어요?", kind: "행동", parts: "A:Can|S:you|V:speak|M:slowly|X:please" }
     ],
-    challenge: { en: "Could you say that again, please?", pron: "쿠 쥬 쎄이 댓 어겐, 플리즈?", ko: "다시 한 번 말씀해 주시겠어요? (더 공손하게)" },
+    challenge: { en: "Could you say that again, please?", pron: "쿠 쥬 쎄이 댓 어겐, 플리즈?", ko: "다시 한 번 말씀해 주시겠어요? (더 공손하게)", kind: "행동", parts: "A:Could|S:you|V:say|O:that|M:again|X:please" },
     grammar: "질문은 can을 <b>맨 앞으로</b> 보내요 (Will you ~? 와 같은 방법). <b>Can you ~?</b> = 해 줄 수 있어요? (부탁) / <b>Can I ~?</b> = 제가 해도 돼요? (허락). 끝에 <b>please</b>를 붙이면 부드러워져요. 더 공손하게는 <b>Could you ~?</b>(쿠 쥬). 대답은 <b>Sure.</b>(그럼요) / <b>Sorry, I can't.</b>(미안해요, 안 돼요). 못 알아들었을 때 웃고 넘기지 말고 이 문장을 쓰는 것이 실력이 느는 지름길이에요.",
     dialogue: [
       { who: "A", en: "She was very good in class today.", answer: "" },
@@ -842,11 +842,11 @@ window.LESSONS = [
       { en: "pay", pron: "페이", ko: "돈을 내다", zh: "付钱" }
     ],
     sentences: [
-      { en: "I have to leave now.", pron: "아이 해프 투 리브 나우.", ko: "지금 가야 해요." },
-      { en: "She has to wake up early.", pron: "쉬 해스 투 웨이크 업 얼리.", ko: "아이는 일찍 일어나야 해요." },
-      { en: "You don't have to pay.", pron: "유 돈트 해프 투 페이.", ko: "돈 안 내셔도 돼요." }
+      { en: "I have to leave now.", pron: "아이 해프 투 리브 나우.", ko: "지금 가야 해요.", kind: "행동", parts: "S:I|A:have to|V:leave|M:now" },
+      { en: "She has to wake up early.", pron: "쉬 해스 투 웨이크 업 얼리.", ko: "아이는 일찍 일어나야 해요.", kind: "행동", parts: "S:She|A:has to|V:wake up|M:early" },
+      { en: "You don't have to pay.", pron: "유 돈트 해프 투 페이.", ko: "돈 안 내셔도 돼요.", kind: "행동", parts: "S:You|A:don't have to|V:pay" }
     ],
-    challenge: { en: "We have to hurry, we're late.", pron: "위 해프 투 허리, 위어 레이트.", ko: "서둘러야 해요, 우리 늦었어요." },
+    challenge: { en: "We have to hurry, we're late.", pron: "위 해프 투 허리, 위어 레이트.", ko: "서둘러야 해요, 우리 늦었어요.", kind: "행동 + 상태", parts: "S:We|A:have to|V:hurry|S:we|L:'re|C:late" },
     grammar: "꼭 해야 하는 일은 <b>have to + 원래 모양</b>. She / He면 <b>has to</b>(해스 투). 빨리 말하면 '해프터'처럼 들려요. <b>조심!</b> <b>don't have to</b>는 '하면 안 돼요(不可以)'가 아니라 <b>'안 해도 돼요(不用)'</b>예요 → You don't have to pay. = 不用付钱。 지난 일은 <b>had to</b> → I had to leave early. (일찍 가야 했어요.)",
     dialogue: [
       { who: "A", en: "Can you have coffee with me?", answer: "" },
@@ -875,11 +875,11 @@ window.LESSONS = [
       { en: "something", pron: "썸띵", ko: "무언가", zh: "什么东西" }
     ],
     sentences: [
-      { en: "I want to learn English.", pron: "아이 원 투 런 잉글리시.", ko: "영어를 배우고 싶어요." },
-      { en: "She wants to buy a book.", pron: "쉬 원츠 투 바이 어 북.", ko: "아이가 책을 사고 싶어 해요." },
-      { en: "I don't want to go out.", pron: "아이 돈트 원 투 고 아웃.", ko: "나가고 싶지 않아요." }
+      { en: "I want to learn English.", pron: "아이 원 투 런 잉글리시.", ko: "영어를 배우고 싶어요.", kind: "행동", parts: "S:I|V:want|O:to learn English" },
+      { en: "She wants to buy a book.", pron: "쉬 원츠 투 바이 어 북.", ko: "아이가 책을 사고 싶어 해요.", kind: "행동", parts: "S:She|V:wants|O:to buy a book" },
+      { en: "I don't want to go out.", pron: "아이 돈트 원 투 고 아웃.", ko: "나가고 싶지 않아요.", kind: "행동", parts: "S:I|A:don't|V:want|O:to go out" }
     ],
-    challenge: { en: "I want to eat something spicy.", pron: "아이 원 투 잇 썸띵 스파이시.", ko: "뭔가 매운 걸 먹고 싶어요." },
+    challenge: { en: "I want to eat something spicy.", pron: "아이 원 투 잇 썸띵 스파이시.", ko: "뭔가 매운 걸 먹고 싶어요.", kind: "행동", parts: "S:I|V:want|O:to eat something spicy" },
     grammar: "<b>want to + 원래 모양</b> = ~하고 싶다 (중국어 '想'). 빨리 말하면 '워너'처럼 들려요. want는 <b>행동</b> 동사라서 지금까지 배운 규칙이 그대로예요 → She면 <b>wants</b> to, 아니면 <b>don't</b> want to, 질문은 <b>Do you</b> want to ~? 물건을 원할 때는 to 없이 → I want water. / 행동을 원할 때는 to를 넣어요 → I want <b>to</b> drink water.",
     dialogue: [
       { who: "A", en: "What do you want to eat?", answer: "" },
@@ -908,11 +908,11 @@ window.LESSONS = [
       { en: "party", pron: "파티", ko: "파티", zh: "派对" }
     ],
     sentences: [
-      { en: "I'm going to stay home today.", pron: "아임 고잉 투 스테이 홈 투데이.", ko: "오늘은 집에 있을 거예요." },
-      { en: "We're going to travel next month.", pron: "위어 고잉 투 트래블 넥스트 먼스.", ko: "우리는 다음 달에 여행 갈 거예요." },
-      { en: "Are you going to come?", pron: "아 유 고잉 투 컴?", ko: "오실 거예요?" }
+      { en: "I'm going to stay home today.", pron: "아임 고잉 투 스테이 홈 투데이.", ko: "오늘은 집에 있을 거예요.", kind: "상태 (계획)", parts: "S:I|A:'m going to|V:stay|M:home|M:today" },
+      { en: "We're going to travel next month.", pron: "위어 고잉 투 트래블 넥스트 먼스.", ko: "우리는 다음 달에 여행 갈 거예요.", kind: "상태 (계획)", parts: "S:We|A:'re going to|V:travel|M:next month" },
+      { en: "Are you going to come?", pron: "아 유 고잉 투 컴?", ko: "오실 거예요?", kind: "상태 (계획)", parts: "A:Are|S:you|A:going to|V:come" }
     ],
-    challenge: { en: "We're going to have a birthday party.", pron: "위어 고잉 투 해브 어 버스데이 파티.", ko: "우리는 생일 파티를 할 거예요." },
+    challenge: { en: "We're going to have a birthday party.", pron: "위어 고잉 투 해브 어 버스데이 파티.", ko: "우리는 생일 파티를 할 거예요.", kind: "상태 (계획)", parts: "S:We|A:'re going to|V:have|O:a birthday party" },
     grammar: "미리 마음먹은 계획은 <b>am / are / is + going to + 원래 모양</b>. <b>상태</b> 틀(am/are/is) 안에 행동을 넣은 모양이라서 Day 14의 ing와 한 가족이에요. 그래서 아니면 <b>I'm not</b> going to, 질문은 <b>Are you</b> going to ~? (상태 규칙 그대로!) 빨리 말하면 '거너'처럼 들려요. <b>will</b>은 지금 막 정한 일·약속(I will be there soon), <b>going to</b>는 미리 정해 둔 계획. 지금 단계에서는 둘 중 아무거나 써도 다 통해요.",
     dialogue: [
       { who: "A", en: "Do you have any ___ this weekend?", answer: "plans" },
@@ -941,11 +941,11 @@ window.LESSONS = [
       { en: "start", pron: "스타트", ko: "시작하다", zh: "开始" }
     ],
     sentences: [
-      { en: "When does the class start?", pron: "웬 더즈 더 클래스 스타트?", ko: "수업은 언제 시작해요?" },
-      { en: "What did you do yesterday?", pron: "왓 디 쥬 두 예스터데이?", ko: "어제 뭐 하셨어요?" },
-      { en: "How was your weekend?", pron: "하우 워즈 유어 위켄드?", ko: "주말 어떠셨어요?" }
+      { en: "When does the class start?", pron: "웬 더즈 더 클래스 스타트?", ko: "수업은 언제 시작해요?", kind: "행동", parts: "M:When|A:does|S:the class|V:start" },
+      { en: "What did you do yesterday?", pron: "왓 디 쥬 두 예스터데이?", ko: "어제 뭐 하셨어요?", kind: "행동", parts: "O:What|A:did|S:you|V:do|M:yesterday" },
+      { en: "How was your weekend?", pron: "하우 워즈 유어 위켄드?", ko: "주말 어떠셨어요?", kind: "상태", parts: "C:How|L:was|S:your weekend" }
     ],
-    challenge: { en: "Why are you learning English?", pron: "와이 아 유 러닝 잉글리시?", ko: "왜 영어를 배우고 있어요?" },
+    challenge: { en: "Why are you learning English?", pron: "와이 아 유 러닝 잉글리시?", ko: "왜 영어를 배우고 있어요?", kind: "상태 (하는 중)", parts: "M:Why|A:are|S:you|V:learning|O:English" },
     grammar: "궁금한 말(<b>What / When / Where / Why / How</b>)을 <b>맨 앞</b>에 놓고, 그 뒤는 지금까지 배운 질문을 그대로 붙여요. 상태 질문 → <b>How</b> + was your weekend? / 행동 질문 → <b>When</b> + does the class start? 중국어는 '你昨天做了<b>什么</b>?'처럼 궁금한 말이 제자리에 있지만, 영어는 <b>무조건 맨 앞</b>으로 나와요 → <b>What</b> did you do yesterday?",
     dialogue: [
       { who: "A", en: "___ was your weekend?", answer: "How" },
@@ -974,11 +974,11 @@ window.LESSONS = [
       { en: "reason", pron: "리즌", ko: "이유", zh: "理由" }
     ],
     sentences: [
-      { en: "I'm happy because we're together.", pron: "아임 해피 비코즈 위어 투게더.", ko: "우리가 함께 있어서 행복해요." },
-      { en: "I can't go because I'm busy.", pron: "아이 캔트 고 비코즈 아임 비지.", ko: "바빠서 못 가요." },
-      { en: "She was sick, so she was absent.", pron: "쉬 워즈 씩, 쏘 쉬 워즈 앱선트.", ko: "아이가 아파서 결석했어요." }
+      { en: "I'm happy because we're together.", pron: "아임 해피 비코즈 위어 투게더.", ko: "우리가 함께 있어서 행복해요.", kind: "상태", parts: "S:I|L:'m|C:happy|J:because|S:we|L:'re|C:together" },
+      { en: "I can't go because I'm busy.", pron: "아이 캔트 고 비코즈 아임 비지.", ko: "바빠서 못 가요.", kind: "행동 + 상태", parts: "S:I|A:can't|V:go|J:because|S:I|L:'m|C:busy" },
+      { en: "She was sick, so she was absent.", pron: "쉬 워즈 씩, 쏘 쉬 워즈 앱선트.", ko: "아이가 아파서 결석했어요.", kind: "상태", parts: "S:She|L:was|C:sick|J:so|S:she|L:was|C:absent" }
     ],
-    challenge: { en: "I'm learning English because I want to travel.", pron: "아임 러닝 잉글리시 비코즈 아이 원 투 트래블.", ko: "여행하고 싶어서 영어를 배우고 있어요." },
+    challenge: { en: "I'm learning English because I want to travel.", pron: "아임 러닝 잉글리시 비코즈 아이 원 투 트래블.", ko: "여행하고 싶어서 영어를 배우고 있어요.", kind: "상태 (하는 중) + 행동", parts: "S:I|V:'m learning|O:English|J:because|S:I|V:want|O:to travel" },
     grammar: "이유는 <b>because + 문장</b>, 결과는 <b>so + 문장</b>. 뒤에 오는 문장은 상태든 행동이든 배운 그대로 붙여요. <b>조심!</b> 중국어는 '因为…所以…'를 짝으로 쓰지만, 영어는 <b>둘 중 하나만</b> 써요 → Because she was sick, so she was absent ❌ / She was sick, <b>so</b> she was absent ⭕<br><b>한눈에 정리 (Day 21~29)</b> — 아니에요: 상태 am not / isn't / aren't → wasn't / weren't · 행동 don't / doesn't → didn't · 도우미(뒤는 항상 원래 모양): can · have to · want to · be going to · 궁금한 말(What / When / Why / How)은 맨 앞",
     dialogue: [
       { who: "A", en: "Why are you learning English?", answer: "" },
@@ -1010,11 +1010,11 @@ window.LESSONS = [
       { en: "people", pron: "피플", ko: "사람들", zh: "人们" }
     ],
     sentences: [
-      { en: "There is a playground near here.", pron: "데어 리즈 어 플레이그라운드 니어 히어.", ko: "이 근처에 놀이터가 있어요." },
-      { en: "There are many people today.", pron: "데어 라 메니 피플 투데이.", ko: "오늘은 사람이 많아요." },
-      { en: "Is there a supermarket near here?", pron: "이즈 데어 러 수퍼마킷 니어 히어?", ko: "이 근처에 마트가 있나요?" }
+      { en: "There is a playground near here.", pron: "데어 리즈 어 플레이그라운드 니어 히어.", ko: "이 근처에 놀이터가 있어요.", kind: "상태", parts: "X:There|L:is|S:a playground|M:near here" },
+      { en: "There are many people today.", pron: "데어 라 메니 피플 투데이.", ko: "오늘은 사람이 많아요.", kind: "상태", parts: "X:There|L:are|S:many people|M:today" },
+      { en: "Is there a supermarket near here?", pron: "이즈 데어 러 수퍼마킷 니어 히어?", ko: "이 근처에 마트가 있나요?", kind: "상태", parts: "L:Is|X:there|S:a supermarket|M:near here" }
     ],
-    challenge: { en: "There aren't many people in the park.", pron: "데어 란트 메니 피플 인 더 파크.", ko: "공원에 사람이 많지 않아요." },
+    challenge: { en: "There aren't many people in the park.", pron: "데어 란트 메니 피플 인 더 파크.", ko: "공원에 사람이 많지 않아요.", kind: "상태", parts: "X:There|L:aren't|S:many people|M:in the park" },
     grammar: "어떤 곳에 무엇이 '있다'고 할 때는 <b>There is</b> + 하나 / <b>There are</b> + 여럿. 여기서 there는 '거기'라는 뜻이 아니라 자리만 채우는 말이에요. <b>상태</b> 틀(is / are)이라서 배운 규칙이 그대로예요 → 아니면 There <b>isn't</b> / <b>aren't</b>, 질문은 <b>Is there</b> ~? / <b>Are there</b> ~? 중국어는 '我有'도 '附近有'도 모두 '有'지만, 영어는 나눠요 → 사람이 가진 것: I <b>have</b> a bike. / 장소에 있는 것: <b>There is</b> a park near here.",
     dialogue: [
       { who: "A", en: "Excuse me. Is ___ a supermarket near here?", answer: "there" },
@@ -1043,11 +1043,11 @@ window.LESSONS = [
       { en: "children", pron: "칠드런", ko: "아이들 (child의 여럿 모양)", zh: "孩子们" }
     ],
     sentences: [
-      { en: "How much is this?", pron: "하우 머치 이즈 디스?", ko: "이거 얼마예요?" },
-      { en: "How many tickets do you need?", pron: "하우 메니 티킷츠 두 유 니드?", ko: "표 몇 장 필요하세요?" },
-      { en: "Two adults and three children, please.", pron: "투 어덜츠 앤 쓰리 칠드런, 플리즈.", ko: "어른 둘, 아이 셋이요." }
+      { en: "How much is this?", pron: "하우 머치 이즈 디스?", ko: "이거 얼마예요?", kind: "상태", parts: "C:How much|L:is|S:this" },
+      { en: "How many tickets do you need?", pron: "하우 메니 티킷츠 두 유 니드?", ko: "표 몇 장 필요하세요?", kind: "행동", parts: "O:How many tickets|A:do|S:you|V:need" },
+      { en: "Two adults and three children, please.", pron: "투 어덜츠 앤 쓰리 칠드런, 플리즈.", ko: "어른 둘, 아이 셋이요.", kind: "표현", parts: "O:Two adults and three children|X:please" }
     ],
-    challenge: { en: "How much is it for children?", pron: "하우 머치 이즈 잇 포 칠드런?", ko: "어린이는 얼마예요?" },
+    challenge: { en: "How much is it for children?", pron: "하우 머치 이즈 잇 포 칠드런?", ko: "어린이는 얼마예요?", kind: "상태", parts: "C:How much|L:is|S:it|M:for children" },
     grammar: "하나, 둘 <b>셀 수 있는 것</b>(표, 사람, 사과)은 <b>How many</b> + 여럿 모양(s) → How many ticket<b>s</b>? 가격이나 <b>셀 수 없는 것</b>(돈, 물, 시간)은 <b>How much</b>. 그 뒤는 배운 질문 그대로 붙여요 → How much + <b>is this</b>? (상태) / How many tickets + <b>do you need</b>? (행동). 중국어 '几个 / 多少'는 숫자가 작은지 큰지로 고르지만, 영어는 <b>셀 수 있는지</b>로 골라요. child의 여럿 모양은 <b>children</b>이에요 (childs ❌).",
     dialogue: [
       { who: "A", en: "Hello. How ___ is a ticket?", answer: "much" },
@@ -1076,11 +1076,11 @@ window.LESSONS = [
       { en: "laundry", pron: "론드리", ko: "빨래", zh: "洗衣服" }
     ],
     sentences: [
-      { en: "I was cooking dinner then.", pron: "아이 워즈 쿠킹 디너 덴.", ko: "그때 저녁을 만들고 있었어요." },
-      { en: "She was sleeping at nine.", pron: "쉬 워즈 슬리핑 앳 나인.", ko: "아이는 9시에 자고 있었어요." },
-      { en: "What were you doing last night?", pron: "왓 워 유 두잉 래스트 나잇?", ko: "어젯밤에 뭐 하고 있었어요?" }
+      { en: "I was cooking dinner then.", pron: "아이 워즈 쿠킹 디너 덴.", ko: "그때 저녁을 만들고 있었어요.", kind: "상태 (하는 중)", parts: "S:I|V:was cooking|O:dinner|M:then" },
+      { en: "She was sleeping at nine.", pron: "쉬 워즈 슬리핑 앳 나인.", ko: "아이는 9시에 자고 있었어요.", kind: "상태 (하는 중)", parts: "S:She|V:was sleeping|M:at nine" },
+      { en: "What were you doing last night?", pron: "왓 워 유 두잉 래스트 나잇?", ko: "어젯밤에 뭐 하고 있었어요?", kind: "상태 (하는 중)", parts: "O:What|A:were|S:you|V:doing|M:last night" }
     ],
-    challenge: { en: "Sorry, I was taking a shower.", pron: "쏘리, 아이 워즈 테이킹 어 샤워.", ko: "미안해요, 샤워하고 있었어요." },
+    challenge: { en: "Sorry, I was taking a shower.", pron: "쏘리, 아이 워즈 테이킹 어 샤워.", ko: "미안해요, 샤워하고 있었어요.", kind: "상태 (하는 중)", parts: "X:Sorry|S:I|V:was taking|O:a shower" },
     grammar: "지난 어느 순간에 '하고 있던 중'은 <b>was / were + 동사ing</b>. Day 14(am / are / is + ing)를 과거로 옮긴 모양이에요. 지난 <b>상태</b> 틀이라서 아니면 <b>wasn't</b> ~ing, 질문은 <b>Were you</b> ~ing? 두 문장을 비교해 보세요 → I <b>cooked</b> dinner. (저녁을 했어요 — 끝난 일) / I <b>was cooking</b> dinner. (그때 하는 중이었어요) 중국어 '那时候我<b>正在</b>做饭'의 '正在'와 같은 느낌이에요.",
     dialogue: [
       { who: "A", en: "I called you last night. You didn't ___.", answer: "answer" },
@@ -1109,11 +1109,11 @@ window.LESSONS = [
       { en: "easy", pron: "이지", ko: "쉬운", zh: "容易" }
     ],
     sentences: [
-      { en: "This is cheaper than that one.", pron: "디스 이즈 치퍼 댄 댓 원.", ko: "이게 저것보다 싸요." },
-      { en: "Korean is easier than English.", pron: "코리언 이즈 이지어 댄 잉글리시.", ko: "한국어가 영어보다 쉬워요." },
-      { en: "Is this more expensive?", pron: "이즈 디스 모어 익스펜시브?", ko: "이게 더 비싼가요?" }
+      { en: "This is cheaper than that one.", pron: "디스 이즈 치퍼 댄 댓 원.", ko: "이게 저것보다 싸요.", kind: "상태", parts: "S:This|L:is|C:cheaper|M:than that one" },
+      { en: "Korean is easier than English.", pron: "코리언 이즈 이지어 댄 잉글리시.", ko: "한국어가 영어보다 쉬워요.", kind: "상태", parts: "S:Korean|L:is|C:easier|M:than English" },
+      { en: "Is this more expensive?", pron: "이즈 디스 모어 익스펜시브?", ko: "이게 더 비싼가요?", kind: "상태", parts: "L:Is|S:this|C:more expensive" }
     ],
-    challenge: { en: "I feel much better than yesterday.", pron: "아이 필 머치 베터 댄 예스터데이.", ko: "어제보다 훨씬 나아졌어요." },
+    challenge: { en: "I feel much better than yesterday.", pron: "아이 필 머치 베터 댄 예스터데이.", ko: "어제보다 훨씬 나아졌어요.", kind: "행동", parts: "S:I|V:feel|C:much better|M:than yesterday" },
     grammar: "둘을 비교할 때, 짧은 말은 끝에 <b>er</b> → cheap<b>er</b>, bigg<b>er</b>, easi<b>er</b>. 긴 말은 앞에 <b>more</b> → <b>more</b> expensive. 둘을 같이 쓰지 않아요 (more cheaper ❌). 비교 대상 앞에는 <b>than</b>. 중국어는 'A <b>比</b> B 便宜'처럼 比가 가운데 오지만, 영어는 A is cheaper <b>than</b> B — '싸다'를 먼저 말하고 than을 붙여요. 모양이 통째로 바뀌는 말: good → <b>better</b>.",
     dialogue: [
       { who: "A", en: "How much is this bag?", answer: "" },
@@ -1142,11 +1142,11 @@ window.LESSONS = [
       { en: "beautiful", pron: "뷰티풀", ko: "아름다운", zh: "美丽" }
     ],
     sentences: [
-      { en: "This is the cheapest one here.", pron: "디스 이즈 더 치피스트 원 히어.", ko: "이게 여기서 제일 싼 거예요." },
-      { en: "What is your favorite Korean food?", pron: "왓 이즈 유어 페이버릿 코리언 푸드?", ko: "가장 좋아하는 한국 음식이 뭐예요?" },
-      { en: "Fall is the most beautiful season.", pron: "폴 이즈 더 모스트 뷰티풀 시즌.", ko: "가을이 가장 아름다운 계절이에요." }
+      { en: "This is the cheapest one here.", pron: "디스 이즈 더 치피스트 원 히어.", ko: "이게 여기서 제일 싼 거예요.", kind: "상태", parts: "S:This|L:is|C:the cheapest one|M:here" },
+      { en: "What is your favorite Korean food?", pron: "왓 이즈 유어 페이버릿 코리언 푸드?", ko: "가장 좋아하는 한국 음식이 뭐예요?", kind: "상태", parts: "C:What|L:is|S:your favorite Korean food" },
+      { en: "Fall is the most beautiful season.", pron: "폴 이즈 더 모스트 뷰티풀 시즌.", ko: "가을이 가장 아름다운 계절이에요.", kind: "상태", parts: "S:Fall|L:is|C:the most beautiful season" }
     ],
-    challenge: { en: "This is the best restaurant near here.", pron: "디스 이즈 더 베스트 레스토랑 니어 히어.", ko: "여기가 이 근처에서 제일 좋은 식당이에요." },
+    challenge: { en: "This is the best restaurant near here.", pron: "디스 이즈 더 베스트 레스토랑 니어 히어.", ko: "여기가 이 근처에서 제일 좋은 식당이에요.", kind: "상태", parts: "S:This|L:is|C:the best restaurant|M:near here" },
     grammar: "셋 이상 중에서 '가장'은 <b>the</b> + 짧은 말 <b>est</b> → the cheap<b>est</b>, the bigg<b>est</b>. 긴 말은 <b>the most</b> → the most beautiful. 앞에 <b>the</b>를 꼭 붙여요. 중국어 '<b>最</b>'와 같아요 (最便宜 = the cheapest). 한 줄로 외우기: good → better → <b>the best</b>. <b>favorite</b>에는 이미 '가장'이라는 뜻이 들어 있어서 most를 붙이지 않아요 (most favorite ❌).",
     dialogue: [
       { who: "A", en: "What is your ___ Korean food?", answer: "favorite" },
@@ -1175,11 +1175,11 @@ window.LESSONS = [
       { en: "wear", pron: "웨어", ko: "입다", zh: "穿" }
     ],
     sentences: [
-      { en: "You should rest at home.", pron: "유 슈드 레스트 앳 홈.", ko: "집에서 쉬는 게 좋겠어요." },
-      { en: "She should see a doctor.", pron: "쉬 슈드 씨 어 닥터.", ko: "아이는 병원에 가 보는 게 좋겠어요." },
-      { en: "You shouldn't go out today.", pron: "유 슈든트 고 아웃 투데이.", ko: "오늘은 나가지 않는 게 좋겠어요." }
+      { en: "You should rest at home.", pron: "유 슈드 레스트 앳 홈.", ko: "집에서 쉬는 게 좋겠어요.", kind: "행동", parts: "S:You|A:should|V:rest|M:at home" },
+      { en: "She should see a doctor.", pron: "쉬 슈드 씨 어 닥터.", ko: "아이는 병원에 가 보는 게 좋겠어요.", kind: "행동", parts: "S:She|A:should|V:see|O:a doctor" },
+      { en: "You shouldn't go out today.", pron: "유 슈든트 고 아웃 투데이.", ko: "오늘은 나가지 않는 게 좋겠어요.", kind: "행동", parts: "S:You|A:shouldn't|V:go out|M:today" }
     ],
-    challenge: { en: "Should I take this medicine after lunch?", pron: "슈드 아이 테이크 디스 메디슨 애프터 런치?", ko: "이 약은 점심 먹고 먹을까요?" },
+    challenge: { en: "Should I take this medicine after lunch?", pron: "슈드 아이 테이크 디스 메디슨 애프터 런치?", ko: "이 약은 점심 먹고 먹을까요?", kind: "행동", parts: "A:Should|S:I|V:take|O:this medicine|M:after lunch" },
     grammar: "<b>should</b>는 will, can과 같은 '도우미'예요 → 뒤에는 <b>원래 모양</b>, She여도 s를 안 붙여요 (She should <b>see</b> ⭕ / She should sees ❌). 뜻은 부드러운 조언 '~하는 게 좋겠어요'. 꼭 해야 하는 <b>have to</b>보다 약해요. 아니면 <b>shouldn't</b>(슈든트), 질문은 <b>Should I</b> ~? (제가 ~할까요?) '병원에 가다'는 영어로 <b>see a doctor</b>(의사를 만나다)라고 말해요.",
     dialogue: [
       { who: "A", en: "You look sick. You ___ see a doctor.", answer: "should" },
@@ -1208,11 +1208,11 @@ window.LESSONS = [
       { en: "instead", pron: "인스테드", ko: "대신에", zh: "代替，改为" }
     ],
     sentences: [
-      { en: "Let's take the bus today.", pron: "렛츠 테이크 더 버스 투데이.", ko: "오늘은 버스 타요." },
-      { en: "How about walking in the park?", pron: "하우 어바웃 워킹 인 더 파크?", ko: "공원에서 걷는 거 어때요?" },
-      { en: "That's a good idea.", pron: "댓츠 어 굿 아이디어.", ko: "좋은 생각이에요." }
+      { en: "Let's take the bus today.", pron: "렛츠 테이크 더 버스 투데이.", ko: "오늘은 버스 타요.", kind: "행동 (같이 하기)", parts: "X:Let's|V:take|O:the bus|M:today" },
+      { en: "How about walking in the park?", pron: "하우 어바웃 워킹 인 더 파크?", ko: "공원에서 걷는 거 어때요?", kind: "표현", parts: "X:How about|O:walking in the park" },
+      { en: "That's a good idea.", pron: "댓츠 어 굿 아이디어.", ko: "좋은 생각이에요.", kind: "상태", parts: "S:That|L:'s|C:a good idea" }
     ],
-    challenge: { en: "It's far. Let's take the bus instead.", pron: "잇츠 파. 렛츠 테이크 더 버스 인스테드.", ko: "멀어요. 대신 버스 타요." },
+    challenge: { en: "It's far. Let's take the bus instead.", pron: "잇츠 파. 렛츠 테이크 더 버스 인스테드.", ko: "멀어요. 대신 버스 타요.", kind: "상태 + 행동 (같이 하기)", parts: "S:It|L:'s|C:far|X:Let's|V:take|O:the bus|M:instead" },
     grammar: "같이 하자고 할 때는 <b>Let's + 원래 모양</b> (중국어 '我们…<b>吧</b>'). 하지 말자는 <b>Let's not</b> → Let's not walk. '어때요?' 하고 물을 때는 <b>How about</b> + 물건 / 동사<b>ing</b> → How about lunch? / How about walk<b>ing</b>? 대답은 <b>That's a good idea.</b> / <b>Sounds good.</b>(좋아요) / <b>Sorry, I can't.</b> Let's는 상태·행동을 고를 필요 없이 바로 동사를 붙이면 돼서 쉬워요.",
     dialogue: [
       { who: "A", en: "How ___ lunch together?", answer: "about" },
@@ -1241,11 +1241,11 @@ window.LESSONS = [
       { en: "text", pron: "텍스트", ko: "문자를 보내다", zh: "发短信" }
     ],
     sentences: [
-      { en: "Call me when you arrive.", pron: "콜 미 웬 유 어라이브.", ko: "도착하면 전화 주세요." },
-      { en: "If it rains, we will stay home.", pron: "이프 잇 레인즈, 위 윌 스테이 홈.", ko: "비가 오면 집에 있을 거예요." },
-      { en: "Text me if you are free.", pron: "텍스트 미 이프 유 아 프리.", ko: "시간 되면 문자 주세요." }
+      { en: "Call me when you arrive.", pron: "콜 미 웬 유 어라이브.", ko: "도착하면 전화 주세요.", kind: "행동 (시키기)", parts: "V:Call|O:me|J:when|S:you|V:arrive" },
+      { en: "If it rains, we will stay home.", pron: "이프 잇 레인즈, 위 윌 스테이 홈.", ko: "비가 오면 집에 있을 거예요.", kind: "행동", parts: "J:If|S:it|V:rains|S:we|A:will|V:stay|M:home" },
+      { en: "Text me if you are free.", pron: "텍스트 미 이프 유 아 프리.", ko: "시간 되면 문자 주세요.", kind: "행동 (시키기) + 상태", parts: "V:Text|O:me|J:if|S:you|L:are|C:free" }
     ],
-    challenge: { en: "When I was young, I lived in China.", pron: "웬 아이 워즈 영, 아이 리브드 인 차이나.", ko: "어렸을 때 저는 중국에 살았어요." },
+    challenge: { en: "When I was young, I lived in China.", pron: "웬 아이 워즈 영, 아이 리브드 인 차이나.", ko: "어렸을 때 저는 중국에 살았어요.", kind: "상태 + 행동", parts: "J:When|S:I|L:was|C:young|S:I|V:lived|M:in China" },
     grammar: "<b>when + 문장</b> = ~할 때 / <b>if + 문장</b> = ~하면. because처럼 뒤에 배운 문장을 그대로 붙여요. <b>조심!</b> when / if 안에서는 앞으로의 일이어도 <b>will을 쓰지 않아요</b> → If it <b>rains</b> ⭕ / If it will rain ❌. will은 다른 쪽 문장에만 써요 → If it rains, we <b>will</b> stay home. 중국어 '…<b>的时候</b>'는 문장 뒤에 붙지만, 영어 <b>when</b>은 문장 <b>앞</b>에 와요.",
     dialogue: [
       { who: "A", en: "Are you coming to the park tomorrow?", answer: "" },
@@ -1274,11 +1274,11 @@ window.LESSONS = [
       { en: "twice", pron: "트와이스", ko: "두 번", zh: "两次" }
     ],
     sentences: [
-      { en: "Have you ever been to Jeju?", pron: "해브 유 에버 빈 투 제주?", ko: "제주도에 가 본 적 있어요?" },
-      { en: "I have been there twice.", pron: "아이 해브 빈 데어 트와이스.", ko: "거기 두 번 가 봤어요." },
-      { en: "I have never tried it before.", pron: "아이 해브 네버 트라이드 잇 비포.", ko: "전에 한 번도 안 먹어 봤어요." }
+      { en: "Have you ever been to Jeju?", pron: "해브 유 에버 빈 투 제주?", ko: "제주도에 가 본 적 있어요?", kind: "have + 과거분사", parts: "A:Have|S:you|M:ever|V:been|M:to Jeju" },
+      { en: "I have been there twice.", pron: "아이 해브 빈 데어 트와이스.", ko: "거기 두 번 가 봤어요.", kind: "have + 과거분사", parts: "S:I|V:have been|M:there|M:twice" },
+      { en: "I have never tried it before.", pron: "아이 해브 네버 트라이드 잇 비포.", ko: "전에 한 번도 안 먹어 봤어요.", kind: "have + 과거분사", parts: "S:I|A:have|M:never|V:tried|O:it|M:before" }
     ],
-    challenge: { en: "Have you ever tried spicy Korean food?", pron: "해브 유 에버 트라이드 스파이시 코리언 푸드?", ko: "매운 한국 음식 먹어 본 적 있어요?" },
+    challenge: { en: "Have you ever tried spicy Korean food?", pron: "해브 유 에버 트라이드 스파이시 코리언 푸드?", ko: "매운 한국 음식 먹어 본 적 있어요?", kind: "have + 과거분사", parts: "A:Have|S:you|M:ever|V:tried|O:spicy Korean food" },
     grammar: "지금까지의 <b>경험</b>은 <b>have + 과거분사</b>. 과거분사(p.p.)는 동사의 세 가지 모양(원형 - 과거 - 과거분사) 중 마지막 모양이에요 → be - was - <b>been</b> / try - tried - <b>tried</b>. 중국어 '<b>过</b>'와 같아요 → 去<b>过</b> = have <b>been</b> to / 吃<b>过</b> = have <b>tried</b>. 질문은 <b>Have you ever</b> ~? 대답은 Yes, I have. / No, I haven't. 한 번도 없으면 <b>never</b>. She면 <b>has</b>. <b>조심!</b> '언제'였는지(yesterday, last year)를 말할 때는 Day 19의 과거로 말해요 → I <b>went</b> to Jeju last year ⭕ / I have been to Jeju last year ❌. 오늘은 맛보기라서 been과 tried 두 개만 입에 붙이면 충분해요.",
     dialogue: [
       { who: "A", en: "Have you ___ been to Jeju?", answer: "ever" },
@@ -1307,11 +1307,11 @@ window.LESSONS = [
       { en: "love", pron: "러브", ko: "아주 좋아하다", zh: "很喜欢，爱" }
     ],
     sentences: [
-      { en: "My neighborhood is quiet and convenient.", pron: "마이 네이버후드 이즈 콰이엇 앤 컨비니언트.", ko: "우리 동네는 조용하고 편리해요." },
-      { en: "There is also a big park.", pron: "데어 리즈 올소 어 빅 파크.", ko: "큰 공원도 있어요." },
-      { en: "It's small, but I love it.", pron: "잇츠 스몰, 벗 아이 러브 잇.", ko: "작지만 저는 아주 좋아해요." }
+      { en: "My neighborhood is quiet and convenient.", pron: "마이 네이버후드 이즈 콰이엇 앤 컨비니언트.", ko: "우리 동네는 조용하고 편리해요.", kind: "상태", parts: "S:My neighborhood|L:is|C:quiet and convenient" },
+      { en: "There is also a big park.", pron: "데어 리즈 올소 어 빅 파크.", ko: "큰 공원도 있어요.", kind: "상태", parts: "X:There|L:is|M:also|S:a big park" },
+      { en: "It's small, but I love it.", pron: "잇츠 스몰, 벗 아이 러브 잇.", ko: "작지만 저는 아주 좋아해요.", kind: "상태 + 행동", parts: "S:It|L:'s|C:small|J:but|S:I|V:love|O:it" }
     ],
-    challenge: { en: "If you visit Seoul, you should come here.", pron: "이프 유 비짓 서울, 유 슈드 컴 히어.", ko: "서울에 오시면 여기 꼭 와 보세요." },
+    challenge: { en: "If you visit Seoul, you should come here.", pron: "이프 유 비짓 서울, 유 슈드 컴 히어.", ko: "서울에 오시면 여기 꼭 와 보세요.", kind: "행동", parts: "J:If|S:you|V:visit|O:Seoul|S:you|A:should|V:come|M:here" },
     grammar: "말하기 시험은 한 문장으로 끝내지 않고 <b>서너 문장을 이어서</b> 말하면 점수가 올라가요. 순서를 정해 두면 쉬워요 → ① 한 줄 대답 (It's quiet <b>and</b> convenient.) ② 무엇이 있는지 (There is <b>also</b> ~) ③ 아쉬운 점과 좋은 점 (~, <b>but</b> I love it.) ④ 권하기 (You should ~). <b>also</b>는 be동사 뒤, 일반동사 앞에 넣어요 → There is <b>also</b> a park. / I <b>also</b> like it.<br><b>한눈에 정리 (Day 31~39)</b> — 있어요: There is / are · 얼마·몇 개: How much / How many · 그때 하는 중: was / were + ing · 비교: -er / more ~ than · 가장: the -est / the most · 권하기: should · 같이 하기: Let's / How about ~ing · 때·조건: when / if (안에 will ❌) · 경험: have been / Have you ever ~?",
     dialogue: [
       { who: "A", en: "Tell me about your ___.", answer: "neighborhood" },
@@ -1343,11 +1343,11 @@ window.LESSONS = [
       { en: "open", pron: "오픈", ko: "(문을) 열다", zh: "开门" }
     ],
     sentences: [
-      { en: "The class starts at nine o'clock.", pron: "더 클래스 스타츠 앳 나인 어클락.", ko: "수업은 9시에 시작해요." },
-      { en: "I'm free on Monday afternoon.", pron: "아임 프리 온 먼데이 애프터눈.", ko: "월요일 오후에 시간 돼요." },
-      { en: "It's very cold in December.", pron: "잇츠 베리 콜드 인 디셈버.", ko: "12월에는 아주 추워요." }
+      { en: "The class starts at nine o'clock.", pron: "더 클래스 스타츠 앳 나인 어클락.", ko: "수업은 9시에 시작해요.", kind: "행동", parts: "S:The class|V:starts|M:at nine o'clock" },
+      { en: "I'm free on Monday afternoon.", pron: "아임 프리 온 먼데이 애프터눈.", ko: "월요일 오후에 시간 돼요.", kind: "상태", parts: "S:I|L:'m|C:free|M:on Monday afternoon" },
+      { en: "It's very cold in December.", pron: "잇츠 베리 콜드 인 디셈버.", ko: "12월에는 아주 추워요.", kind: "상태", parts: "S:It|L:'s|C:very cold|M:in December" }
     ],
-    challenge: { en: "The shop opens at ten in the morning.", pron: "더 샵 오픈즈 앳 텐 인 더 모닝.", ko: "그 가게는 오전 10시에 열어요." },
+    challenge: { en: "The shop opens at ten in the morning.", pron: "더 샵 오픈즈 앳 텐 인 더 모닝.", ko: "그 가게는 오전 10시에 열어요.", kind: "행동", parts: "S:The shop|V:opens|M:at ten|M:in the morning" },
     grammar: "시간 앞에 붙이는 말은 <b>시간의 크기</b>로 골라요. 점처럼 딱 한 순간(시각) → <b>at</b> nine o'clock. 하루(요일·날짜) → <b>on</b> Monday. 긴 기간(달·계절·해, 오전·오후) → <b>in</b> December, <b>in</b> the morning. 예외 하나: 밤은 <b>at</b> night. 중국어는 '星期一我有空'처럼 아무것도 안 붙이지만, 영어는 꼭 붙여요. 단, <b>today / tomorrow / yesterday / this / next / last</b> 앞에는 안 붙여요 → See you <b>next week</b>. ⭕ / on next week ❌",
     dialogue: [
       { who: "A", en: "When does the shop ___?", answer: "open" },
@@ -1376,11 +1376,11 @@ window.LESSONS = [
       { en: "exit", pron: "엑싯", ko: "출구", zh: "出口" }
     ],
     sentences: [
-      { en: "The restroom is on the second floor.", pron: "더 레스트룸 이즈 온 더 세컨드 플로어.", ko: "화장실은 2층에 있어요." },
-      { en: "The cafe is next to the station.", pron: "더 카페 이즈 넥스 투 더 스테이션.", ko: "카페는 역 옆에 있어요." },
-      { en: "It's between the bank and the park.", pron: "잇츠 비트윈 더 뱅크 앤 더 파크.", ko: "은행과 공원 사이에 있어요." }
+      { en: "The restroom is on the second floor.", pron: "더 레스트룸 이즈 온 더 세컨드 플로어.", ko: "화장실은 2층에 있어요.", kind: "상태", parts: "S:The restroom|L:is|C:on the second floor" },
+      { en: "The cafe is next to the station.", pron: "더 카페 이즈 넥스 투 더 스테이션.", ko: "카페는 역 옆에 있어요.", kind: "상태", parts: "S:The cafe|L:is|C:next to the station" },
+      { en: "It's between the bank and the park.", pron: "잇츠 비트윈 더 뱅크 앤 더 파크.", ko: "은행과 공원 사이에 있어요.", kind: "상태", parts: "S:It|L:'s|C:between the bank and the park" }
     ],
-    challenge: { en: "Take exit three. It's behind the station.", pron: "테이크 엑싯 쓰리. 잇츠 비하인드 더 스테이션.", ko: "3번 출구로 나가세요. 역 뒤에 있어요." },
+    challenge: { en: "Take exit three. It's behind the station.", pron: "테이크 엑싯 쓰리. 잇츠 비하인드 더 스테이션.", ko: "3번 출구로 나가세요. 역 뒤에 있어요.", kind: "행동 (시키기) + 상태", parts: "V:Take|O:exit three|S:It|L:'s|C:behind the station" },
     grammar: "장소도 <b>크기와 모양</b>으로 골라요. 점처럼 콕 집은 곳 → <b>at</b> the station, <b>at</b> school. 닿아 있는 면·층 → <b>on</b> the table, <b>on</b> the second floor. 안쪽 → <b>in</b> the park, <b>in</b> Seoul. 그리고 위치 말: <b>next to</b>(옆), <b>behind</b>(뒤), <b>in front of</b>(앞), <b>between</b> A <b>and</b> B(사이). 중국어는 '在车站<b>旁边</b>'처럼 장소를 먼저 말하지만, 영어는 <b>위치 말이 먼저</b> 나와요 → <b>next to</b> the station.",
     dialogue: [
       { who: "A", en: "Excuse me. Where is the restroom?", answer: "" },
@@ -1409,11 +1409,11 @@ window.LESSONS = [
       { en: "money", pron: "머니", ko: "돈", zh: "钱" }
     ],
     sentences: [
-      { en: "I came to Korea to study.", pron: "아이 케임 투 코리아 투 스터디.", ko: "공부하러 한국에 왔어요." },
-      { en: "I use this app to practice English.", pron: "아이 유즈 디스 앱 투 프랙티스 잉글리시.", ko: "영어 연습하려고 이 앱을 써요." },
-      { en: "We are saving money to travel.", pron: "위 아 세이빙 머니 투 트래블.", ko: "여행하려고 돈을 모으고 있어요." }
+      { en: "I came to Korea to study.", pron: "아이 케임 투 코리아 투 스터디.", ko: "공부하러 한국에 왔어요.", kind: "행동", parts: "S:I|V:came|M:to Korea|M:to study" },
+      { en: "I use this app to practice English.", pron: "아이 유즈 디스 앱 투 프랙티스 잉글리시.", ko: "영어 연습하려고 이 앱을 써요.", kind: "행동", parts: "S:I|V:use|O:this app|M:to practice English" },
+      { en: "We are saving money to travel.", pron: "위 아 세이빙 머니 투 트래블.", ko: "여행하려고 돈을 모으고 있어요.", kind: "상태 (하는 중)", parts: "S:We|V:are saving|O:money|M:to travel" }
     ],
-    challenge: { en: "I wake up early to make breakfast.", pron: "아이 웨이크 업 얼리 투 메이크 브렉퍼스트.", ko: "아침밥을 하려고 일찍 일어나요." },
+    challenge: { en: "I wake up early to make breakfast.", pron: "아이 웨이크 업 얼리 투 메이크 브렉퍼스트.", ko: "아침밥을 하려고 일찍 일어나요.", kind: "행동", parts: "S:I|V:wake up|M:early|M:to make breakfast" },
     grammar: "왜 하는지(목적)는 문장 뒤에 <b>to + 원래 모양</b>을 붙이기만 하면 돼요 = '~하려고, ~하러'. want <b>to</b>의 to와 같은 모양이에요. because로 길게 말하던 것을 짧게 줄일 수 있어요 → I study English <b>because I want to</b> travel. = I study English <b>to</b> travel. 중국어는 '我来韩国学习'처럼 동사 두 개를 그냥 이어 말하지만, 영어는 두 번째 동사 앞에 <b>to가 꼭</b> 있어야 해요 → I came to Korea study ❌ / I came to Korea <b>to</b> study ⭕",
     dialogue: [
       { who: "A", en: "Why did you come to Korea?", answer: "" },
@@ -1442,11 +1442,11 @@ window.LESSONS = [
       { en: "free time", pron: "프리 타임", ko: "여가 시간", zh: "空闲时间" }
     ],
     sentences: [
-      { en: "I enjoy cooking for my family.", pron: "아이 인조이 쿠킹 포 마이 패밀리.", ko: "저는 가족을 위해 요리하는 걸 즐겨요." },
-      { en: "My daughter likes reading books.", pron: "마이 도터 라익스 리딩 북스.", ko: "딸은 책 읽는 걸 좋아해요." },
-      { en: "My hobby is taking photos.", pron: "마이 하비 이즈 테이킹 포토즈.", ko: "제 취미는 사진 찍기예요." }
+      { en: "I enjoy cooking for my family.", pron: "아이 인조이 쿠킹 포 마이 패밀리.", ko: "저는 가족을 위해 요리하는 걸 즐겨요.", kind: "행동", parts: "S:I|V:enjoy|O:cooking|M:for my family" },
+      { en: "My daughter likes reading books.", pron: "마이 도터 라익스 리딩 북스.", ko: "딸은 책 읽는 걸 좋아해요.", kind: "행동", parts: "S:My daughter|V:likes|O:reading books" },
+      { en: "My hobby is taking photos.", pron: "마이 하비 이즈 테이킹 포토즈.", ko: "제 취미는 사진 찍기예요.", kind: "상태", parts: "S:My hobby|L:is|C:taking photos" }
     ],
-    challenge: { en: "What do you do in your free time?", pron: "왓 두 유 두 인 유어 프리 타임?", ko: "여가 시간에 뭐 하세요?" },
+    challenge: { en: "What do you do in your free time?", pron: "왓 두 유 두 인 유어 프리 타임?", ko: "여가 시간에 뭐 하세요?", kind: "행동", parts: "O:What|A:do|S:you|V:do|M:in your free time" },
     grammar: "좋아하는 '일'을 말할 때는 동사에 <b>ing</b>를 붙여서 물건처럼 만들어요 → cook(요리하다) → cook<b>ing</b>(요리하는 것). <b>like</b>는 둘 다 돼요 (like cooking = like to cook). <b>enjoy</b>는 <b>ing만</b> 돼요 → enjoy cooking ⭕ / enjoy to cook ❌. '제 취미는 ~'도 My hobby is + <b>ing</b>. Day 14의 ing(하는 중)와 모양은 같지만, 앞에 am / are / is가 없으면 '~하는 것'이라는 뜻이에요. 중국어는 '我喜欢<b>做饭</b>'처럼 동사를 그대로 쓰지만, 영어는 모양을 바꿔야 해요.",
     dialogue: [
       { who: "A", en: "What do you do in your free ___?", answer: "time" },
@@ -1475,11 +1475,11 @@ window.LESSONS = [
       { en: "month", pron: "먼스", ko: "달, 개월", zh: "月" }
     ],
     sentences: [
-      { en: "I have lived here for ten years.", pron: "아이 해브 리브드 히어 포 텐 이어즈.", ko: "여기서 10년째 살고 있어요." },
-      { en: "How long have you lived here?", pron: "하우 롱 해브 유 리브드 히어?", ko: "여기 얼마나 사셨어요?" },
-      { en: "I have studied English since October.", pron: "아이 해브 스터디드 잉글리시 신스 악토버.", ko: "10월부터 영어를 공부하고 있어요." }
+      { en: "I have lived here for ten years.", pron: "아이 해브 리브드 히어 포 텐 이어즈.", ko: "여기서 10년째 살고 있어요.", kind: "have + 과거분사", parts: "S:I|V:have lived|M:here|M:for ten years" },
+      { en: "How long have you lived here?", pron: "하우 롱 해브 유 리브드 히어?", ko: "여기 얼마나 사셨어요?", kind: "have + 과거분사", parts: "M:How long|A:have|S:you|V:lived|M:here" },
+      { en: "I have studied English since October.", pron: "아이 해브 스터디드 잉글리시 신스 악토버.", ko: "10월부터 영어를 공부하고 있어요.", kind: "have + 과거분사", parts: "S:I|V:have studied|O:English|M:since October" }
     ],
-    challenge: { en: "We have been married for a long time.", pron: "위 해브 빈 매리드 포 어 롱 타임.", ko: "우리는 결혼한 지 오래됐어요." },
+    challenge: { en: "We have been married for a long time.", pron: "위 해브 빈 매리드 포 어 롱 타임.", ko: "우리는 결혼한 지 오래됐어요.", kind: "have + 과거분사", parts: "S:We|V:have been|C:married|M:for a long time" },
     grammar: "예전에 시작해서 <b>지금도 계속</b>되는 일은 <b>have + 과거분사</b>. Day 39(경험)와 같은 모양이에요. 뒤에 <b>for</b> + 기간(for ten years, for two months) 또는 <b>since</b> + 시작한 때(since October, since 2020)를 붙여요. 두 문장을 비교해 보세요 → I <b>lived</b> in China. (예전에 살았어요 — 지금은 아님) / I <b>have lived</b> in Korea for ten years. (지금도 살고 있어요) 중국어 '我在韩国住了十年<b>了</b>'의 마지막 '了'와 같은 느낌이에요. 숫자는 내 상황에 맞게 바꿔서 말해 보세요.",
     dialogue: [
       { who: "A", en: "How ___ have you lived here?", answer: "long" },
@@ -1508,11 +1508,11 @@ window.LESSONS = [
       { en: "wallet", pron: "월릿", ko: "지갑", zh: "钱包" }
     ],
     sentences: [
-      { en: "I have already eaten lunch.", pron: "아이 해브 올레디 이튼 런치.", ko: "이미 점심 먹었어요." },
-      { en: "She hasn't done her homework yet.", pron: "쉬 해즌트 던 허 홈워크 옛.", ko: "아이가 아직 숙제를 안 했어요." },
-      { en: "Have you finished yet?", pron: "해브 유 피니시트 옛?", ko: "다 끝났어요?" }
+      { en: "I have already eaten lunch.", pron: "아이 해브 올레디 이튼 런치.", ko: "이미 점심 먹었어요.", kind: "have + 과거분사", parts: "S:I|A:have|M:already|V:eaten|O:lunch" },
+      { en: "She hasn't done her homework yet.", pron: "쉬 해즌트 던 허 홈워크 옛.", ko: "아이가 아직 숙제를 안 했어요.", kind: "have + 과거분사", parts: "S:She|A:hasn't|V:done|O:her homework|M:yet" },
+      { en: "Have you finished yet?", pron: "해브 유 피니시트 옛?", ko: "다 끝났어요?", kind: "have + 과거분사", parts: "A:Have|S:you|V:finished|M:yet" }
     ],
-    challenge: { en: "Oh no, I have lost my wallet.", pron: "오 노, 아이 해브 로스트 마이 월릿.", ko: "어떡해, 지갑을 잃어버렸어요." },
+    challenge: { en: "Oh no, I have lost my wallet.", pron: "오 노, 아이 해브 로스트 마이 월릿.", ko: "어떡해, 지갑을 잃어버렸어요.", kind: "have + 과거분사", parts: "X:Oh no|S:I|V:have lost|O:my wallet" },
     grammar: "방금 끝났거나 아직 안 끝난 일도 <b>have + 과거분사</b>예요. <b>already</b>(이미)는 have 바로 뒤 → I have <b>already</b> eaten. <b>yet</b>(아직)은 부정문·질문의 <b>맨 끝</b> → She hasn't done it <b>yet</b>. 중국어 '<b>已经</b>…了 / <b>还没</b>…'와 같아요. 과거분사 세 개만 외워요 (원형 - 과거 - 과거분사): do - did - <b>done</b> / eat - ate - <b>eaten</b> / lose - lost - <b>lost</b>. 일상에서는 I already ate.처럼 그냥 과거로 말해도 다 통하니까 틀릴까 봐 겁내지 않아도 돼요.",
     dialogue: [
       { who: "A", en: "Have you eaten lunch ___?", answer: "yet" },
@@ -1541,11 +1541,11 @@ window.LESSONS = [
       { en: "ago", pron: "어고", ko: "~ 전에", zh: "…以前" }
     ],
     sentences: [
-      { en: "This palace was built in 1395.", pron: "디스 팰리스 워즈 빌트 인 써틴 나인티파이브.", ko: "이 궁은 1395년에 지어졌어요." },
-      { en: "Rice cake is made from rice.", pron: "라이스 케이크 이즈 메이드 프롬 라이스.", ko: "떡은 쌀로 만들어요." },
-      { en: "It was built about 600 years ago.", pron: "잇 워즈 빌트 어바웃 식스 헌드레드 이어즈 어고.", ko: "약 600년 전에 지어졌어요." }
+      { en: "This palace was built in 1395.", pron: "디스 팰리스 워즈 빌트 인 써틴 나인티파이브.", ko: "이 궁은 1395년에 지어졌어요.", kind: "상태 (~되다)", parts: "S:This palace|V:was built|M:in 1395" },
+      { en: "Rice cake is made from rice.", pron: "라이스 케이크 이즈 메이드 프롬 라이스.", ko: "떡은 쌀로 만들어요.", kind: "상태 (~되다)", parts: "S:Rice cake|V:is made|M:from rice" },
+      { en: "It was built about 600 years ago.", pron: "잇 워즈 빌트 어바웃 식스 헌드레드 이어즈 어고.", ko: "약 600년 전에 지어졌어요.", kind: "상태 (~되다)", parts: "S:It|V:was built|M:about 600 years ago" }
     ],
-    challenge: { en: "Hangul was made by King Sejong.", pron: "한글 워즈 메이드 바이 킹 세종.", ko: "한글은 세종대왕이 만들었어요." },
+    challenge: { en: "Hangul was made by King Sejong.", pron: "한글 워즈 메이드 바이 킹 세종.", ko: "한글은 세종대왕이 만들었어요.", kind: "상태 (~되다)", parts: "S:Hangul|V:was made|M:by King Sejong" },
     grammar: "'누가 했는지'보다 <b>'무엇이 어떻게 되었는지'</b>가 중요할 때는 <b>be + 과거분사</b>. <b>상태</b> 틀이라서 지금 일은 <b>is</b> made, 지난 일은 <b>was</b> built. 누가 했는지 붙이려면 <b>by</b>. 두 문장을 비교해 보세요 → King Sejong <b>made</b> Hangul. (행동) / Hangul <b>was made by</b> King Sejong. (한글이 주인공) 중국어 '这座宫殿<b>是</b>1395年建<b>的</b>'의 '是…的'와 같은 느낌이에요. 연도는 둘씩 끊어 읽어요 → 1395 = thirteen / ninety-five. (1395년은 경복궁이 지어진 해예요.)",
     dialogue: [
       { who: "A", en: "Wow. When was this palace ___?", answer: "built" },
@@ -1574,11 +1574,11 @@ window.LESSONS = [
       { en: "fun", pron: "펀", ko: "재미있는", zh: "有意思" }
     ],
     sentences: [
-      { en: "This soup looks really delicious.", pron: "디스 수프 룩스 리얼리 딜리셔스.", ko: "이 국 정말 맛있어 보여요." },
-      { en: "That sounds really fun.", pron: "댓 사운즈 리얼리 펀.", ko: "그거 정말 재미있겠네요." },
-      { en: "I think it's too spicy.", pron: "아이 띵크 잇츠 투 스파이시.", ko: "너무 매운 것 같아요." }
+      { en: "This soup looks really delicious.", pron: "디스 수프 룩스 리얼리 딜리셔스.", ko: "이 국 정말 맛있어 보여요.", kind: "행동", parts: "S:This soup|V:looks|C:really delicious" },
+      { en: "That sounds really fun.", pron: "댓 사운즈 리얼리 펀.", ko: "그거 정말 재미있겠네요.", kind: "행동", parts: "S:That|V:sounds|C:really fun" },
+      { en: "I think it's too spicy.", pron: "아이 띵크 잇츠 투 스파이시.", ko: "너무 매운 것 같아요.", kind: "행동 + 상태", parts: "S:I|V:think|S:it|L:'s|C:too spicy" }
     ],
-    challenge: { en: "I don't think it's far from here.", pron: "아이 돈트 띵크 잇츠 파 프롬 히어.", ko: "여기서 멀지 않은 것 같아요." },
+    challenge: { en: "I don't think it's far from here.", pron: "아이 돈트 띵크 잇츠 파 프롬 히어.", ko: "여기서 멀지 않은 것 같아요.", kind: "행동 + 상태", parts: "S:I|A:don't|V:think|S:it|L:'s|C:far|M:from here" },
     grammar: "눈으로 본 느낌은 <b>look</b> + 상태 말 (看起来), 귀로 들은 느낌은 <b>sound</b> + 상태 말 (听起来). look과 sound는 <b>행동</b> 동사처럼 움직여요 (It look<b>s</b> / <b>Does</b> it look ~?). 그런데 뒤에는 delicious, fun 같은 <b>상태 말</b>이 바로 와요. 내 생각은 <b>I think</b> + 문장 (我觉得). 아니라고 할 때는 앞쪽을 부정해요 → I <b>don't think</b> it's far. (중국어 '我觉得不远'과 not의 자리가 달라요.)",
     dialogue: [
       { who: "A", en: "Let's go hiking this weekend.", answer: "" },
@@ -1607,11 +1607,11 @@ window.LESSONS = [
       { en: "popular", pron: "파퓰러", ko: "인기 있는", zh: "受欢迎" }
     ],
     sentences: [
-      { en: "Jeonju is famous for bibimbap.", pron: "전주 이즈 페이머스 포 비빔밥.", ko: "전주는 비빔밥으로 유명해요." },
-      { en: "This is a traditional Korean village.", pron: "디스 이즈 어 트러디셔널 코리언 빌리지.", ko: "여기는 한국 전통 마을이에요." },
-      { en: "This market is very popular.", pron: "디스 마킷 이즈 베리 파퓰러.", ko: "이 시장은 아주 인기가 많아요." }
+      { en: "Jeonju is famous for bibimbap.", pron: "전주 이즈 페이머스 포 비빔밥.", ko: "전주는 비빔밥으로 유명해요.", kind: "상태", parts: "S:Jeonju|L:is|C:famous|M:for bibimbap" },
+      { en: "This is a traditional Korean village.", pron: "디스 이즈 어 트러디셔널 코리언 빌리지.", ko: "여기는 한국 전통 마을이에요.", kind: "상태", parts: "S:This|L:is|C:a traditional Korean village" },
+      { en: "This market is very popular.", pron: "디스 마킷 이즈 베리 파퓰러.", ko: "이 시장은 아주 인기가 많아요.", kind: "상태", parts: "S:This market|L:is|C:very popular" }
     ],
-    challenge: { en: "It's one of the most famous markets in Seoul.", pron: "잇츠 원 오브 더 모스트 페이머스 마킷츠 인 서울.", ko: "서울에서 가장 유명한 시장 중 하나예요." },
+    challenge: { en: "It's one of the most famous markets in Seoul.", pron: "잇츠 원 오브 더 모스트 페이머스 마킷츠 인 서울.", ko: "서울에서 가장 유명한 시장 중 하나예요.", kind: "상태", parts: "S:It|L:'s|C:one of the most famous markets|M:in Seoul" },
     grammar: "소개할 때 쓰는 세 가지 틀이에요. ① <b>be famous for</b> + 유명한 것 (以…闻名) → Jeonju is famous <b>for</b> bibimbap. ② <b>be popular with</b> + 사람 → It's popular <b>with</b> young people. ③ <b>one of the</b> + 가장 + <b>여럿 모양(s)</b> (最…之一) → one of the most famous market<b>s</b> ⭕ / market ❌. '여럿 중의 하나'라서 뒤에 꼭 s가 붙어요. 모두 <b>상태</b> 틀(is / are)이라서 Day 35의 '가장'과 이어서 쓰면 돼요.",
     dialogue: [
       { who: "A", en: "What is this city famous ___?", answer: "for" },
@@ -1640,11 +1640,11 @@ window.LESSONS = [
       { en: "night", pron: "나잇", ko: "밤", zh: "夜晚" }
     ],
     sentences: [
-      { en: "It's my favorite place in Seoul.", pron: "잇츠 마이 페이버릿 플레이스 인 서울.", ko: "서울에서 제가 가장 좋아하는 곳이에요." },
-      { en: "The view is especially beautiful.", pron: "더 뷰 이즈 이스페셜리 뷰티풀.", ko: "경치가 특히 아름다워요." },
-      { en: "I recommend visiting at night.", pron: "아이 레커멘드 비지팅 앳 나잇.", ko: "밤에 가 보시는 걸 추천해요." }
+      { en: "It's my favorite place in Seoul.", pron: "잇츠 마이 페이버릿 플레이스 인 서울.", ko: "서울에서 제가 가장 좋아하는 곳이에요.", kind: "상태", parts: "S:It|L:'s|C:my favorite place|M:in Seoul" },
+      { en: "The view is especially beautiful.", pron: "더 뷰 이즈 이스페셜리 뷰티풀.", ko: "경치가 특히 아름다워요.", kind: "상태", parts: "S:The view|L:is|C:especially beautiful" },
+      { en: "I recommend visiting at night.", pron: "아이 레커멘드 비지팅 앳 나잇.", ko: "밤에 가 보시는 걸 추천해요.", kind: "행동", parts: "S:I|V:recommend|O:visiting|M:at night" }
     ],
-    challenge: { en: "I have been there many times with my family.", pron: "아이 해브 빈 데어 메니 타임즈 위드 마이 패밀리.", ko: "가족과 여러 번 가 봤어요." },
+    challenge: { en: "I have been there many times with my family.", pron: "아이 해브 빈 데어 메니 타임즈 위드 마이 패밀리.", ko: "가족과 여러 번 가 봤어요.", kind: "have + 과거분사", parts: "S:I|V:have been|M:there|M:many times|M:with my family" },
     grammar: "장소 소개는 <b>다섯 문장 틀</b>에 넣으면 길게 말할 수 있어요 → ① 어디인지 (It's my favorite place <b>in</b> Seoul.) ② 위치 (It's <b>next to</b> ~ / <b>near</b> ~) ③ 유명한 점 (It's <b>famous for</b> ~ / It <b>was built</b> in ~) ④ 내 경험 (I <b>have been</b> there ~) ⑤ 추천 (I <b>recommend</b> ~ing / You <b>should</b> ~). recommend 뒤의 동사는 enjoy처럼 <b>ing</b> 모양이에요.<br><b>한눈에 정리 (Day 41~49)</b> — 시간: at 시각 / on 요일 / in 달 · 장소: at 점 / on 면·층 / in 안, next to / behind / between · 목적: to + 동사 · 좋아하는 일: like / enjoy + ing · 계속: have lived for / since · 벌써·아직: already / yet · 되었어요: was built / is made · 느낌·생각: look / sound / I think · 소개: famous for / one of the most ~s",
     dialogue: [
       { who: "A", en: "What is your favorite ___ in Seoul?", answer: "place" },
@@ -1676,11 +1676,11 @@ window.LESSONS = [
       { en: "fridge", pron: "프리지", ko: "냉장고", zh: "冰箱" }
     ],
     sentences: [
-      { en: "I need some eggs and milk.", pron: "아이 니드 썸 에그즈 앤 밀크.", ko: "달걀이랑 우유가 좀 필요해요." },
-      { en: "We don't have any fruit.", pron: "위 돈트 해브 애니 프루트.", ko: "과일이 하나도 없어요." },
-      { en: "Do you have any questions?", pron: "두 유 해브 애니 퀘스천즈?", ko: "질문 있으세요?" }
+      { en: "I need some eggs and milk.", pron: "아이 니드 썸 에그즈 앤 밀크.", ko: "달걀이랑 우유가 좀 필요해요.", kind: "행동", parts: "S:I|V:need|O:some eggs and milk" },
+      { en: "We don't have any fruit.", pron: "위 돈트 해브 애니 프루트.", ko: "과일이 하나도 없어요.", kind: "행동", parts: "S:We|A:don't|V:have|O:any fruit" },
+      { en: "Do you have any questions?", pron: "두 유 해브 애니 퀘스천즈?", ko: "질문 있으세요?", kind: "행동", parts: "A:Do|S:you|V:have|O:any questions" }
     ],
-    challenge: { en: "There is some water in the fridge.", pron: "데어 리즈 썸 워터 인 더 프리지.", ko: "냉장고에 물이 좀 있어요." },
+    challenge: { en: "There is some water in the fridge.", pron: "데어 리즈 썸 워터 인 더 프리지.", ko: "냉장고에 물이 좀 있어요.", kind: "상태", parts: "X:There|L:is|S:some water|M:in the fridge" },
     grammar: "정확한 수를 말하지 않고 '좀' 있다고 할 때는 <b>some</b>. 그런데 <b>아니에요</b>와 <b>질문</b>에서는 <b>any</b>로 바뀌어요 → I have <b>some</b> eggs. / I don't have <b>any</b> eggs. / Do you have <b>any</b> eggs? 중국어 '一些'는 문장 종류와 상관없이 쓰지만, 영어는 문장 종류를 보고 골라요. 단, 권하거나 부탁할 때는 질문이어도 some을 써요 → Can you buy <b>some</b> milk?",
     dialogue: [
       { who: "A", en: "Do we have ___ eggs?", answer: "any" },
@@ -1709,11 +1709,11 @@ window.LESSONS = [
       { en: "snack", pron: "스낵", ko: "간식", zh: "零食" }
     ],
     sentences: [
-      { en: "She has a lot of homework.", pron: "쉬 해즈 얼랏 오브 홈워크.", ko: "아이는 숙제가 많아요." },
-      { en: "I have a few questions.", pron: "아이 해브 어 퓨 퀘스천즈.", ko: "질문이 몇 개 있어요." },
-      { en: "We have a little time.", pron: "위 해브 어 리틀 타임.", ko: "시간이 조금 있어요." }
+      { en: "She has a lot of homework.", pron: "쉬 해즈 얼랏 오브 홈워크.", ko: "아이는 숙제가 많아요.", kind: "행동", parts: "S:She|V:has|O:a lot of homework" },
+      { en: "I have a few questions.", pron: "아이 해브 어 퓨 퀘스천즈.", ko: "질문이 몇 개 있어요.", kind: "행동", parts: "S:I|V:have|O:a few questions" },
+      { en: "We have a little time.", pron: "위 해브 어 리틀 타임.", ko: "시간이 조금 있어요.", kind: "행동", parts: "S:We|V:have|O:a little time" }
     ],
-    challenge: { en: "I don't have much time today.", pron: "아이 돈트 해브 머치 타임 투데이.", ko: "오늘은 시간이 별로 없어요." },
+    challenge: { en: "I don't have much time today.", pron: "아이 돈트 해브 머치 타임 투데이.", ko: "오늘은 시간이 별로 없어요.", kind: "행동", parts: "S:I|A:don't|V:have|O:much time|M:today" },
     grammar: "'많은'은 <b>a lot of</b> 하나면 돼요. 셀 수 있든 없든 다 써요 → a lot of friends / a lot of homework. '조금'은 나눠요 → 셀 수 있는 것은 <b>a few</b> + s (a few question<b>s</b>), 셀 수 없는 것은 <b>a little</b> (a little time). Day 32의 How many / How much와 같은 기준이에요. 아니에요·질문에서는 <b>many / much</b>를 많이 써요 → I don't have <b>much</b> time. homework는 셀 수 없어서 s를 안 붙여요 (homeworks ❌).",
     dialogue: [
       { who: "A", en: "Do you have ___ today?", answer: "time" },
@@ -1742,11 +1742,11 @@ window.LESSONS = [
       { en: "company", pron: "컴퍼니", ko: "회사", zh: "公司" }
     ],
     sentences: [
-      { en: "I used to live in China.", pron: "아이 유스 투 리브 인 차이나.", ko: "예전에는 중국에 살았어요." },
-      { en: "I used to work for a company.", pron: "아이 유스 투 워크 포 어 컴퍼니.", ko: "예전에는 회사에 다녔어요." },
-      { en: "She used to have short hair.", pron: "쉬 유스 투 해브 쇼트 헤어.", ko: "아이는 예전에 머리가 짧았어요." }
+      { en: "I used to live in China.", pron: "아이 유스 투 리브 인 차이나.", ko: "예전에는 중국에 살았어요.", kind: "행동", parts: "S:I|A:used to|V:live|M:in China" },
+      { en: "I used to work for a company.", pron: "아이 유스 투 워크 포 어 컴퍼니.", ko: "예전에는 회사에 다녔어요.", kind: "행동", parts: "S:I|A:used to|V:work|M:for a company" },
+      { en: "She used to have short hair.", pron: "쉬 유스 투 해브 쇼트 헤어.", ko: "아이는 예전에 머리가 짧았어요.", kind: "행동", parts: "S:She|A:used to|V:have|O:short hair" }
     ],
-    challenge: { en: "I didn't use to like spicy food.", pron: "아이 디든트 유스 투 라이크 스파이시 푸드.", ko: "예전에는 매운 음식을 안 좋아했어요." },
+    challenge: { en: "I didn't use to like spicy food.", pron: "아이 디든트 유스 투 라이크 스파이시 푸드.", ko: "예전에는 매운 음식을 안 좋아했어요.", kind: "행동", parts: "S:I|A:didn't use to|V:like|O:spicy food" },
     grammar: "<b>used to + 원래 모양</b> = 예전에는 그랬는데 <b>지금은 아니에요</b>. 중국어 '<b>以前</b>…'과 같아요. 그냥 과거(I lived in China)는 지금도 그런지 알 수 없지만, used to에는 '지금은 달라요'가 들어 있어요. 발음은 '유즈드 투'가 아니라 <b>유스 투</b>. 아니에요는 <b>didn't use to</b> (did가 과거 표시를 가져가서 d가 빠져요). She여도 모양이 안 바뀌어서 편해요.",
     dialogue: [
       { who: "A", en: "Did you always live in Korea?", answer: "" },
@@ -1775,11 +1775,11 @@ window.LESSONS = [
       { en: "excuse me", pron: "익스큐즈 미", ko: "실례합니다", zh: "不好意思，请问" }
     ],
     sentences: [
-      { en: "Do you know where the pharmacy is?", pron: "두 유 노 웨어 더 파머시 이즈?", ko: "약국이 어디 있는지 아세요?" },
-      { en: "Can you tell me where it is?", pron: "캔 유 텔 미 웨어 잇 이즈?", ko: "어디 있는지 알려 주실 수 있나요?" },
-      { en: "I don't know when it closes.", pron: "아이 돈트 노 웬 잇 클로지즈.", ko: "언제 닫는지 모르겠어요." }
+      { en: "Do you know where the pharmacy is?", pron: "두 유 노 웨어 더 파머시 이즈?", ko: "약국이 어디 있는지 아세요?", kind: "행동", parts: "A:Do|S:you|V:know|O:where the pharmacy is" },
+      { en: "Can you tell me where it is?", pron: "캔 유 텔 미 웨어 잇 이즈?", ko: "어디 있는지 알려 주실 수 있나요?", kind: "행동", parts: "A:Can|S:you|V:tell|O:me|O:where it is" },
+      { en: "I don't know when it closes.", pron: "아이 돈트 노 웬 잇 클로지즈.", ko: "언제 닫는지 모르겠어요.", kind: "행동", parts: "S:I|A:don't|V:know|O:when it closes" }
     ],
-    challenge: { en: "Do you know what time the bank closes?", pron: "두 유 노 왓 타임 더 뱅크 클로지즈?", ko: "은행이 몇 시에 닫는지 아세요?" },
+    challenge: { en: "Do you know what time the bank closes?", pron: "두 유 노 왓 타임 더 뱅크 클로지즈?", ko: "은행이 몇 시에 닫는지 아세요?", kind: "행동", parts: "A:Do|S:you|V:know|O:what time the bank closes" },
     grammar: "질문을 다른 문장 <b>안에 넣으면</b> 순서가 보통 문장으로 돌아가요. Where <b>is</b> the pharmacy? → Do you know where the pharmacy <b>is</b>? (is가 뒤로) / When <b>does</b> it close? → I don't know when it close<b>s</b>. (does가 사라지고 s가 돌아와요) 질문 표시는 앞의 Do you know가 이미 했기 때문이에요. 중국어 '你知道药店在哪儿吗?'는 순서가 안 바뀌어서 중국어 순서대로 말하면 맞아요. 바로 묻는 것보다 훨씬 공손하게 들려요.",
     dialogue: [
       { who: "A", en: "___ me. Do you know where the pharmacy is?", answer: "Excuse" },
@@ -1808,11 +1808,11 @@ window.LESSONS = [
       { en: "bag", pron: "백", ko: "가방", zh: "包" }
     ],
     sentences: [
-      { en: "He is the person who called me.", pron: "히 이즈 더 퍼슨 후 콜드 미.", ko: "그분이 저한테 전화한 사람이에요." },
-      { en: "This is the bag that I bought.", pron: "디스 이즈 더 백 댓 아이 보트.", ko: "이게 제가 산 가방이에요." },
-      { en: "I know a woman who speaks English.", pron: "아이 노 어 우먼 후 스픽스 잉글리시.", ko: "영어 하는 여자분을 알아요." }
+      { en: "He is the person who called me.", pron: "히 이즈 더 퍼슨 후 콜드 미.", ko: "그분이 저한테 전화한 사람이에요.", kind: "상태", parts: "S:He|L:is|C:the person who called me" },
+      { en: "This is the bag that I bought.", pron: "디스 이즈 더 백 댓 아이 보트.", ko: "이게 제가 산 가방이에요.", kind: "상태", parts: "S:This|L:is|C:the bag that I bought" },
+      { en: "I know a woman who speaks English.", pron: "아이 노 어 우먼 후 스픽스 잉글리시.", ko: "영어 하는 여자분을 알아요.", kind: "행동", parts: "S:I|V:know|O:a woman who speaks English" }
     ],
-    challenge: { en: "The woman who wears glasses is my neighbor.", pron: "더 우먼 후 웨어즈 글래시즈 이즈 마이 네이버.", ko: "안경 쓴 여자분이 제 이웃이에요." },
+    challenge: { en: "The woman who wears glasses is my neighbor.", pron: "더 우먼 후 웨어즈 글래시즈 이즈 마이 네이버.", ko: "안경 쓴 여자분이 제 이웃이에요.", kind: "상태", parts: "S:The woman who wears glasses|L:is|C:my neighbor" },
     grammar: "중국어와 한국어는 꾸미는 말이 <b>앞</b>에 와요 → '给我打电话<b>的</b>人'. 영어는 반대로 <b>뒤</b>에 붙여요 → the person <b>who</b> called me. 사람 뒤에는 <b>who</b>, 물건 뒤에는 <b>that</b>을 놓고 설명을 이어요. who와 that이 중국어 '的' 역할을 한다고 생각하면 쉬워요. 순서: 먼저 '사람 / 물건'을 말하고 → who / that → 설명. buy(사다)의 과거는 <b>bought</b>(보트)예요.",
     dialogue: [
       { who: "A", en: "Who is that ___?", answer: "woman" },
@@ -1841,11 +1841,11 @@ window.LESSONS = [
       { en: "remember", pron: "리멤버", ko: "기억하다", zh: "记得" }
     ],
     sentences: [
-      { en: "This is the restaurant where we met.", pron: "디스 이즈 더 레스토랑 웨어 위 멧.", ko: "여기가 우리가 만난 식당이에요." },
-      { en: "My hometown is a small city.", pron: "마이 홈타운 이즈 어 스몰 시티.", ko: "제 고향은 작은 도시예요." },
-      { en: "I was born in a small city.", pron: "아이 워즈 본 인 어 스몰 시티.", ko: "저는 작은 도시에서 태어났어요." }
+      { en: "This is the restaurant where we met.", pron: "디스 이즈 더 레스토랑 웨어 위 멧.", ko: "여기가 우리가 만난 식당이에요.", kind: "상태", parts: "S:This|L:is|C:the restaurant where we met" },
+      { en: "My hometown is a small city.", pron: "마이 홈타운 이즈 어 스몰 시티.", ko: "제 고향은 작은 도시예요.", kind: "상태", parts: "S:My hometown|L:is|C:a small city" },
+      { en: "I was born in a small city.", pron: "아이 워즈 본 인 어 스몰 시티.", ko: "저는 작은 도시에서 태어났어요.", kind: "상태 (~되다)", parts: "S:I|V:was born|M:in a small city" }
     ],
-    challenge: { en: "I remember the day when we first met.", pron: "아이 리멤버 더 데이 웬 위 퍼스트 멧.", ko: "우리가 처음 만난 날을 기억해요." },
+    challenge: { en: "I remember the day when we first met.", pron: "아이 리멤버 더 데이 웬 위 퍼스트 멧.", ko: "우리가 처음 만난 날을 기억해요.", kind: "행동", parts: "S:I|V:remember|O:the day when we first met" },
     grammar: "어제와 같은 방법이에요. 장소 뒤에는 <b>where</b> + 문장, 때 뒤에는 <b>when</b> + 문장 → the restaurant <b>where</b> we met (우리가 만난 식당) / the day <b>when</b> we met (우리가 만난 날). 중국어 '我们见面<b>的</b>餐厅'과 순서가 반대예요. '태어났다'는 <b>was born</b> (Day 47의 '~되었어요' 틀)이라서 I born ❌ / I <b>was</b> born ⭕. meet(만나다)의 과거는 <b>met</b>이에요.",
     dialogue: [
       { who: "A", en: "Where is your ___?", answer: "hometown" },
@@ -1874,11 +1874,11 @@ window.LESSONS = [
       { en: "carry", pron: "캐리", ko: "들다, 나르다", zh: "拿，搬" }
     ],
     sentences: [
-      { en: "This soup is too salty.", pron: "디스 수프 이즈 투 솔티.", ko: "이 국은 너무 짜요." },
-      { en: "This bag is too heavy to carry.", pron: "디스 백 이즈 투 헤비 투 캐리.", ko: "이 가방은 너무 무거워서 못 들어요." },
-      { en: "We have enough time.", pron: "위 해브 이너프 타임.", ko: "시간은 충분해요." }
+      { en: "This soup is too salty.", pron: "디스 수프 이즈 투 솔티.", ko: "이 국은 너무 짜요.", kind: "상태", parts: "S:This soup|L:is|C:too salty" },
+      { en: "This bag is too heavy to carry.", pron: "디스 백 이즈 투 헤비 투 캐리.", ko: "이 가방은 너무 무거워서 못 들어요.", kind: "상태", parts: "S:This bag|L:is|C:too heavy|M:to carry" },
+      { en: "We have enough time.", pron: "위 해브 이너프 타임.", ko: "시간은 충분해요.", kind: "행동", parts: "S:We|V:have|O:enough time" }
     ],
-    challenge: { en: "It's not sweet enough for the kids.", pron: "잇츠 낫 스윗 이너프 포 더 키즈.", ko: "아이들한테는 덜 달아요." },
+    challenge: { en: "It's not sweet enough for the kids.", pron: "잇츠 낫 스윗 이너프 포 더 키즈.", ko: "아이들한테는 덜 달아요.", kind: "상태", parts: "S:It|L:'s not|C:sweet enough|M:for the kids" },
     grammar: "<b>too</b> + 상태 말 = '너무' (지나쳐서 <b>안 좋다</b>는 뜻). very(아주)와 달라요 → It's very sweet. (아주 달아요 — 좋을 수도 있음) / It's <b>too</b> sweet. (너무 달아서 싫어요) 중국어 '<b>太</b>咸了'와 같아요. <b>too ~ to</b> + 동사 = 너무 ~해서 못 해요. <b>enough</b>는 자리를 조심해요 → 물건 <b>앞</b>: enough time / 상태 말 <b>뒤</b>: sweet enough ⭕ / enough sweet ❌",
     dialogue: [
       { who: "A", en: "How is the soup?", answer: "" },
@@ -1907,11 +1907,11 @@ window.LESSONS = [
       { en: "wash", pron: "워시", ko: "씻다", zh: "洗" }
     ],
     sentences: [
-      { en: "Don't forget to wash your hands.", pron: "돈트 포겟 투 워시 유어 핸즈.", ko: "손 씻는 거 잊지 마." },
-      { en: "Be careful, it's hot.", pron: "비 케어풀, 잇츠 핫.", ko: "조심해, 뜨거워." },
-      { en: "Please turn off the TV.", pron: "플리즈 턴 오프 더 티비.", ko: "TV 좀 꺼 줘." }
+      { en: "Don't forget to wash your hands.", pron: "돈트 포겟 투 워시 유어 핸즈.", ko: "손 씻는 거 잊지 마.", kind: "행동 (시키기)", parts: "A:Don't|V:forget|O:to wash your hands" },
+      { en: "Be careful, it's hot.", pron: "비 케어풀, 잇츠 핫.", ko: "조심해, 뜨거워.", kind: "상태 (시키기) + 상태", parts: "L:Be|C:careful|S:it|L:'s|C:hot" },
+      { en: "Please turn off the TV.", pron: "플리즈 턴 오프 더 티비.", ko: "TV 좀 꺼 줘.", kind: "행동 (시키기)", parts: "X:Please|V:turn off|O:the TV" }
     ],
-    challenge: { en: "Don't touch it, and be careful.", pron: "돈트 터치 잇, 앤 비 케어풀.", ko: "만지지 말고 조심해." },
+    challenge: { en: "Don't touch it, and be careful.", pron: "돈트 터치 잇, 앤 비 케어풀.", ko: "만지지 말고 조심해.", kind: "행동 (시키기) + 상태 (시키기)", parts: "A:Don't|V:touch|O:it|J:and|L:be|C:careful" },
     grammar: "시킬 때는 '누가'를 빼고 <b>동사 원래 모양</b>으로 바로 시작해요 → <b>Wash</b> your hands. 하지 말라고 할 때는 앞에 <b>Don't</b> → <b>Don't</b> touch it. 여기서도 상태 / 행동 틀이 그대로예요. 행동을 시키면 동사로(Wash ~), <b>상태</b>를 시키면 <b>Be</b> + 상태 말로 → <b>Be</b> careful. / <b>Be</b> quiet. (Careful! 만 말해도 통해요.) <b>Don't forget to</b> + 동사 = ~하는 거 잊지 마. please를 붙이면 부드러워져요.",
     dialogue: [
       { who: "A", en: "Mom, I'm hungry.", answer: "" },
@@ -1940,11 +1940,11 @@ window.LESSONS = [
       { en: "funny", pron: "퍼니", ko: "웃긴", zh: "好笑" }
     ],
     sentences: [
-      { en: "Let me help you.", pron: "렛 미 헬프 유.", ko: "제가 도와줄게요." },
-      { en: "She makes me laugh every day.", pron: "쉬 메익스 미 래프 에브리 데이.", ko: "아이가 매일 저를 웃게 해요." },
-      { en: "Can you help me find it?", pron: "캔 유 헬프 미 파인드 잇?", ko: "그거 찾는 것 좀 도와줄래요?" }
+      { en: "Let me help you.", pron: "렛 미 헬프 유.", ko: "제가 도와줄게요.", kind: "행동 (시키기)", parts: "V:Let|O:me|V:help|O:you" },
+      { en: "She makes me laugh every day.", pron: "쉬 메익스 미 래프 에브리 데이.", ko: "아이가 매일 저를 웃게 해요.", kind: "행동", parts: "S:She|V:makes|O:me|V:laugh|M:every day" },
+      { en: "Can you help me find it?", pron: "캔 유 헬프 미 파인드 잇?", ko: "그거 찾는 것 좀 도와줄래요?", kind: "행동", parts: "A:Can|S:you|V:help|O:me|V:find|O:it" }
     ],
-    challenge: { en: "Let me show you how to do it.", pron: "렛 미 쇼 유 하우 투 두 잇.", ko: "어떻게 하는지 보여 줄게요." },
+    challenge: { en: "Let me show you how to do it.", pron: "렛 미 쇼 유 하우 투 두 잇.", ko: "어떻게 하는지 보여 줄게요.", kind: "행동 (시키기)", parts: "V:Let|O:me|V:show|O:you|O:how to do it" },
     grammar: "세 동사 모두 <b>동사 + 사람 + 원래 모양</b> 순서예요. <b>let</b> = 하게 해 주다 (Let me ~ = 제가 ~할게요) / <b>make</b> = ~하게 만들다 / <b>help</b> = ~하는 것을 돕다. 중국어는 '<b>让</b>我帮你'도 '她<b>让</b>我笑'도 모두 让이지만, 영어는 허락이면 let, 그렇게 만드는 것이면 make로 나눠요. 사람 뒤에 <b>to를 넣지 않아요</b> → Let me <b>to</b> help ❌ / Let me help ⭕",
     dialogue: [
       { who: "A", en: "I can't find my phone.", answer: "" },
@@ -1973,11 +1973,11 @@ window.LESSONS = [
       { en: "healthy", pron: "헬시", ko: "건강한, 몸에 좋은", zh: "健康" }
     ],
     sentences: [
-      { en: "My life is different now.", pron: "마이 라이프 이즈 디퍼런트 나우.", ko: "제 생활은 이제 달라요." },
-      { en: "I used to be too busy.", pron: "아이 유스 투 비 투 비지.", ko: "예전에는 너무 바빴어요." },
-      { en: "These days, I have enough time.", pron: "디즈 데이즈, 아이 해브 이너프 타임.", ko: "요즘은 시간이 충분해요." }
+      { en: "My life is different now.", pron: "마이 라이프 이즈 디퍼런트 나우.", ko: "제 생활은 이제 달라요.", kind: "상태", parts: "S:My life|L:is|C:different|M:now" },
+      { en: "I used to be too busy.", pron: "아이 유스 투 비 투 비지.", ko: "예전에는 너무 바빴어요.", kind: "상태", parts: "S:I|A:used to|L:be|C:too busy" },
+      { en: "These days, I have enough time.", pron: "디즈 데이즈, 아이 해브 이너프 타임.", ko: "요즘은 시간이 충분해요.", kind: "행동", parts: "M:These days|S:I|V:have|O:enough time" }
     ],
-    challenge: { en: "I cook healthy food that my kids like.", pron: "아이 쿡 헬시 푸드 댓 마이 키즈 라이크.", ko: "아이들이 좋아하는 건강한 음식을 만들어요." },
+    challenge: { en: "I cook healthy food that my kids like.", pron: "아이 쿡 헬시 푸드 댓 마이 키즈 라이크.", ko: "아이들이 좋아하는 건강한 음식을 만들어요.", kind: "행동", parts: "S:I|V:cook|O:healthy food that my kids like" },
     grammar: "'달라진 점'을 묻는 질문은 <b>세 칸 틀</b>로 대답해요 → ① 예전: I <b>used to</b> ~ ② 지금: <b>These days</b>, I ~ ③ 느낌이나 이유: I'm happy <b>because</b> ~. 이것으로 새 문법은 거의 끝났어요. 내일부터는 배운 문법으로 상황별 문장을 늘려요.<br><b>한눈에 정리 (Day 51~59)</b> — 좀 / 하나도: some / any · 많이 / 조금: a lot of / a few / a little · 예전에는: used to · 공손하게 묻기: Do you know where ~ is? · 꾸미기: 사람 who / 물건 that / 장소 where / 때 when · 너무 / 충분히: too / enough · 시키기: Wash ~ / Don't ~ / Be ~ · 하게 하기: let / make / help + 사람 + 원래 모양",
     dialogue: [
       { who: "A", en: "Has your ___ changed a lot?", answer: "life" },
@@ -2009,11 +2009,11 @@ window.LESSONS = [
       { en: "math", pron: "매스", ko: "수학", zh: "数学" }
     ],
     sentences: [
-      { en: "How is she doing at school?", pron: "하우 이즈 쉬 두잉 앳 스쿨?", ko: "아이가 학교에서 어떻게 지내나요?" },
-      { en: "Does she get along with her classmates?", pron: "더즈 쉬 겟 얼롱 위드 허 클래스메이츠?", ko: "반 친구들과 잘 지내나요?" },
-      { en: "What subject does she like most?", pron: "왓 서브젝트 더즈 쉬 라이크 모스트?", ko: "어떤 과목을 가장 좋아하나요?" }
+      { en: "How is she doing at school?", pron: "하우 이즈 쉬 두잉 앳 스쿨?", ko: "아이가 학교에서 어떻게 지내나요?", kind: "상태 (하는 중)", parts: "M:How|A:is|S:she|V:doing|M:at school" },
+      { en: "Does she get along with her classmates?", pron: "더즈 쉬 겟 얼롱 위드 허 클래스메이츠?", ko: "반 친구들과 잘 지내나요?", kind: "행동", parts: "A:Does|S:she|V:get along|M:with her classmates" },
+      { en: "What subject does she like most?", pron: "왓 서브젝트 더즈 쉬 라이크 모스트?", ko: "어떤 과목을 가장 좋아하나요?", kind: "행동", parts: "O:What subject|A:does|S:she|V:like|M:most" }
     ],
-    challenge: { en: "She is a little shy at first.", pron: "쉬 이즈 어 리틀 샤이 앳 퍼스트.", ko: "아이가 처음에는 조금 수줍어해요." },
+    challenge: { en: "She is a little shy at first.", pron: "쉬 이즈 어 리틀 샤이 앳 퍼스트.", ko: "아이가 처음에는 조금 수줍어해요.", kind: "상태", parts: "S:She|L:is|C:a little shy|M:at first" },
     grammar: "오늘부터는 새 문법 대신 <b>상황별 통문장</b>이에요. 상담에서는 질문 세 개만 준비하면 돼요 → ① 전체: <b>How is she doing</b> at school? ② 친구: Does she <b>get along with</b> ~? ③ 공부: <b>What subject</b> ~? 모두 배운 틀이에요 (①은 Day 14의 '하는 중', ②③은 Day 17·29의 행동 질문). 선생님 대답에 자주 나오는 말: She is doing well.(잘하고 있어요) / She needs more practice.(연습이 더 필요해요)",
     dialogue: [
       { who: "A", en: "How is she ___ at school?", answer: "doing" },
@@ -2042,11 +2042,11 @@ window.LESSONS = [
       { en: "let me know", pron: "렛 미 노", ko: "알려 주세요", zh: "告诉我" }
     ],
     sentences: [
-      { en: "I'm worried about her English.", pron: "아임 워리드 어바웃 허 잉글리시.", ko: "아이 영어가 걱정돼요." },
-      { en: "How can I help her at home?", pron: "하우 캔 아이 헬프 허 앳 홈?", ko: "집에서 어떻게 도와줄 수 있을까요?" },
-      { en: "Please let me know anytime.", pron: "플리즈 렛 미 노 애니타임.", ko: "언제든지 알려 주세요." }
+      { en: "I'm worried about her English.", pron: "아임 워리드 어바웃 허 잉글리시.", ko: "아이 영어가 걱정돼요.", kind: "상태", parts: "S:I|L:'m|C:worried|M:about her English" },
+      { en: "How can I help her at home?", pron: "하우 캔 아이 헬프 허 앳 홈?", ko: "집에서 어떻게 도와줄 수 있을까요?", kind: "행동", parts: "M:How|A:can|S:I|V:help|O:her|M:at home" },
+      { en: "Please let me know anytime.", pron: "플리즈 렛 미 노 애니타임.", ko: "언제든지 알려 주세요.", kind: "행동 (시키기)", parts: "X:Please|V:let|O:me|V:know|M:anytime" }
     ],
-    challenge: { en: "Do you have any advice for me?", pron: "두 유 해브 애니 어드바이스 포 미?", ko: "저에게 해 주실 조언이 있을까요?" },
+    challenge: { en: "Do you have any advice for me?", pron: "두 유 해브 애니 어드바이스 포 미?", ko: "저에게 해 주실 조언이 있을까요?", kind: "행동", parts: "A:Do|S:you|V:have|O:any advice|M:for me" },
     grammar: "걱정을 말할 때는 <b>I'm worried about</b> + 걱정거리. 도움을 구할 때는 <b>How can I</b> + 동사? 마지막 인사로 <b>Please let me know.</b>(알려 주세요)를 붙이면 예의 바르게 들려요. let me know는 Day 59의 let + 사람 + 원래 모양이에요. <b>advice</b>는 셀 수 없는 말이라서 an advice ❌ / advices ❌, <b>some advice / any advice</b> ⭕. 고맙다는 말은 Thank you for + 물건 → Thank you for the advice.",
     dialogue: [
       { who: "A", en: "I'm ___ about her English.", answer: "worried" },
@@ -2075,11 +2075,11 @@ window.LESSONS = [
       { en: "appointment", pron: "어포인트먼트", ko: "(병원) 예약", zh: "预约" }
     ],
     sentences: [
-      { en: "My stomach hurts a lot.", pron: "마이 스터먹 허츠 얼랏.", ko: "배가 많이 아파요." },
-      { en: "I have a headache and a cough.", pron: "아이 해브 어 헤데이크 앤 어 코프.", ko: "두통이 있고 기침을 해요." },
-      { en: "I'd like to make an appointment.", pron: "아이드 라이크 투 메이크 언 어포인트먼트.", ko: "진료 예약을 하고 싶어요." }
+      { en: "My stomach hurts a lot.", pron: "마이 스터먹 허츠 얼랏.", ko: "배가 많이 아파요.", kind: "행동", parts: "S:My stomach|V:hurts|M:a lot" },
+      { en: "I have a headache and a cough.", pron: "아이 해브 어 헤데이크 앤 어 코프.", ko: "두통이 있고 기침을 해요.", kind: "행동", parts: "S:I|V:have|O:a headache and a cough" },
+      { en: "I'd like to make an appointment.", pron: "아이드 라이크 투 메이크 언 어포인트먼트.", ko: "진료 예약을 하고 싶어요.", kind: "행동", parts: "S:I|V:'d like|O:to make an appointment" }
     ],
-    challenge: { en: "She has had a fever since last night.", pron: "쉬 해즈 해드 어 피버 신스 래스트 나잇.", ko: "아이가 어젯밤부터 열이 있어요." },
+    challenge: { en: "She has had a fever since last night.", pron: "쉬 해즈 해드 어 피버 신스 래스트 나잇.", ko: "아이가 어젯밤부터 열이 있어요.", kind: "have + 과거분사", parts: "S:She|V:has had|O:a fever|M:since last night" },
     grammar: "아픈 곳을 말하는 틀은 두 가지예요. ① <b>아픈 곳 + hurts</b> → My stomach hurt<b>s</b>. (행동 틀이라 s가 붙어요) ② <b>I have a</b> + 증상 이름 → I have a headache / a cough / a fever. 중국어 '我头疼'처럼 말하려면 ①번, '我有…'처럼 말하려면 ②번이에요. 언제부터인지는 Day 45의 <b>have had ~ since</b> / <b>for</b>. <b>I'd like to</b> = I want to의 공손한 말이에요. stomach의 ch는 'ㅋ' 소리예요.",
     dialogue: [
       { who: "A", en: "What's the problem today?", answer: "" },
@@ -2108,11 +2108,11 @@ window.LESSONS = [
       { en: "runny nose", pron: "러니 노즈", ko: "콧물", zh: "流鼻涕" }
     ],
     sentences: [
-      { en: "I have a sore throat.", pron: "아이 해브 어 쏘어 쓰로트.", ko: "목이 아파요." },
-      { en: "Do you have something for a cold?", pron: "두 유 해브 썸띵 포 어 콜드?", ko: "감기에 먹는 약 있나요?" },
-      { en: "Take one pill after each meal.", pron: "테이크 원 필 애프터 이치 밀.", ko: "식사 후에 한 알씩 드세요." }
+      { en: "I have a sore throat.", pron: "아이 해브 어 쏘어 쓰로트.", ko: "목이 아파요.", kind: "행동", parts: "S:I|V:have|O:a sore throat" },
+      { en: "Do you have something for a cold?", pron: "두 유 해브 썸띵 포 어 콜드?", ko: "감기에 먹는 약 있나요?", kind: "행동", parts: "A:Do|S:you|V:have|O:something for a cold" },
+      { en: "Take one pill after each meal.", pron: "테이크 원 필 애프터 이치 밀.", ko: "식사 후에 한 알씩 드세요.", kind: "행동 (시키기)", parts: "V:Take|O:one pill|M:after each meal" }
     ],
-    challenge: { en: "How many times a day should I take it?", pron: "하우 메니 타임즈 어 데이 슈드 아이 테이크 잇?", ko: "하루에 몇 번 먹어야 하나요?" },
+    challenge: { en: "How many times a day should I take it?", pron: "하우 메니 타임즈 어 데이 슈드 아이 테이크 잇?", ko: "하루에 몇 번 먹어야 하나요?", kind: "행동", parts: "M:How many times a day|A:should|S:I|V:take|O:it" },
     grammar: "약을 '먹다'는 eat가 아니라 <b>take</b>예요 → <b>take</b> medicine ⭕ / eat medicine ❌ (중국어 '吃药'와 달라요). 약을 찾을 때는 <b>something for</b> + 증상 → something for a cold / a headache. 횟수는 <b>once / twice / three times</b> + <b>a day</b>(하루에). 시간은 <b>after</b> each meal(식후) / <b>before</b> each meal(식전). cold는 '추운'도 되고 '감기'도 돼요 → I have <b>a</b> cold. (감기 걸렸어요)",
     dialogue: [
       { who: "A", en: "Hello. I have a sore ___.", answer: "throat" },
@@ -2141,11 +2141,11 @@ window.LESSONS = [
       { en: "fitting room", pron: "피팅 룸", ko: "탈의실", zh: "试衣间" }
     ],
     sentences: [
-      { en: "Can I try this on?", pron: "캔 아이 트라이 디스 온?", ko: "이거 입어 봐도 돼요?" },
-      { en: "Do you have a bigger size?", pron: "두 유 해브 어 비거 사이즈?", ko: "더 큰 치수 있나요?" },
-      { en: "It doesn't fit me.", pron: "잇 더즌트 핏 미.", ko: "저한테 안 맞아요." }
+      { en: "Can I try this on?", pron: "캔 아이 트라이 디스 온?", ko: "이거 입어 봐도 돼요?", kind: "행동", parts: "A:Can|S:I|V:try|O:this|V:on" },
+      { en: "Do you have a bigger size?", pron: "두 유 해브 어 비거 사이즈?", ko: "더 큰 치수 있나요?", kind: "행동", parts: "A:Do|S:you|V:have|O:a bigger size" },
+      { en: "It doesn't fit me.", pron: "잇 더즌트 핏 미.", ko: "저한테 안 맞아요.", kind: "행동", parts: "S:It|A:doesn't|V:fit|O:me" }
     ],
-    challenge: { en: "Do you have this in another color?", pron: "두 유 해브 디스 인 어나더 컬러?", ko: "이거 다른 색도 있나요?" },
+    challenge: { en: "Do you have this in another color?", pron: "두 유 해브 디스 인 어나더 컬러?", ko: "이거 다른 색도 있나요?", kind: "행동", parts: "A:Do|S:you|V:have|O:this|M:in another color" },
     grammar: "<b>try on</b>은 두 단어가 한 덩어리예요. this / it처럼 짧은 말은 <b>가운데</b>에 넣어요 → try <b>this</b> on ⭕ / try on this (어색해요). pick her up(Day 5)과 같은 규칙이에요. 치수는 Day 34의 비교를 그대로 써요 → a <b>bigger</b> size / a <b>smaller</b> size. '다른 색으로'는 <b>in</b> another color (색 앞에는 in). 살 때는 <b>I'll take it.</b>(이걸로 할게요), 안 살 때는 I'll think about it.(생각해 볼게요)",
     dialogue: [
       { who: "A", en: "Excuse me. Can I ___ this on?", answer: "try" },
@@ -2174,11 +2174,11 @@ window.LESSONS = [
       { en: "return", pron: "리턴", ko: "반품하다, 돌려주다", zh: "退货" }
     ],
     sentences: [
-      { en: "I'd like to return this.", pron: "아이드 라이크 투 리턴 디스.", ko: "이거 반품하고 싶어요." },
-      { en: "Can I get a refund?", pron: "캔 아이 겟 어 리펀드?", ko: "환불받을 수 있나요?" },
-      { en: "Here is my receipt.", pron: "히어 리즈 마이 리시트.", ko: "여기 영수증이요." }
+      { en: "I'd like to return this.", pron: "아이드 라이크 투 리턴 디스.", ko: "이거 반품하고 싶어요.", kind: "행동", parts: "S:I|V:'d like|O:to return this" },
+      { en: "Can I get a refund?", pron: "캔 아이 겟 어 리펀드?", ko: "환불받을 수 있나요?", kind: "행동", parts: "A:Can|S:I|V:get|O:a refund" },
+      { en: "Here is my receipt.", pron: "히어 리즈 마이 리시트.", ko: "여기 영수증이요.", kind: "상태", parts: "C:Here|L:is|S:my receipt" }
     ],
-    challenge: { en: "It was broken when I opened it.", pron: "잇 워즈 브로큰 웬 아이 오픈드 잇.", ko: "열어 보니 고장 나 있었어요." },
+    challenge: { en: "It was broken when I opened it.", pron: "잇 워즈 브로큰 웬 아이 오픈드 잇.", ko: "열어 보니 고장 나 있었어요.", kind: "상태 + 행동", parts: "S:It|L:was|C:broken|J:when|S:I|V:opened|O:it" },
     grammar: "반품할 때는 세 마디 순서로 말해요 → ① 원하는 것: <b>I'd like to return</b> this. ② 이유: It was <b>broken</b>. / It doesn't <b>fit</b>. ③ 요청: Can I <b>get a refund</b>? / Can I <b>exchange</b> it? '~로 바꾸다'는 exchange it <b>for</b> a new one. <b>receipt</b>의 p는 소리가 나지 않아요 (리시<b>트</b>). broken은 break(깨다)의 과거분사예요.",
     dialogue: [
       { who: "A", en: "Hello. I'd like to ___ this.", answer: "return" },
@@ -2207,11 +2207,11 @@ window.LESSONS = [
       { en: "hold on", pron: "홀드 온", ko: "잠깐만요 (전화에서)", zh: "稍等" }
     ],
     sentences: [
-      { en: "I'd like to make a reservation.", pron: "아이드 라이크 투 메이크 어 레저베이션.", ko: "예약하고 싶어요." },
-      { en: "Do you have a table for five?", pron: "두 유 해브 어 테이블 포 파이브?", ko: "다섯 명 자리 있나요?" },
-      { en: "Can I change my reservation?", pron: "캔 아이 체인지 마이 레저베이션?", ko: "예약을 바꿀 수 있나요?" }
+      { en: "I'd like to make a reservation.", pron: "아이드 라이크 투 메이크 어 레저베이션.", ko: "예약하고 싶어요.", kind: "행동", parts: "S:I|V:'d like|O:to make a reservation" },
+      { en: "Do you have a table for five?", pron: "두 유 해브 어 테이블 포 파이브?", ko: "다섯 명 자리 있나요?", kind: "행동", parts: "A:Do|S:you|V:have|O:a table for five" },
+      { en: "Can I change my reservation?", pron: "캔 아이 체인지 마이 레저베이션?", ko: "예약을 바꿀 수 있나요?", kind: "행동", parts: "A:Can|S:I|V:change|O:my reservation" }
     ],
-    challenge: { en: "Sorry, I have to cancel my reservation.", pron: "쏘리, 아이 해브 투 캔슬 마이 레저베이션.", ko: "죄송하지만 예약을 취소해야 해요." },
+    challenge: { en: "Sorry, I have to cancel my reservation.", pron: "쏘리, 아이 해브 투 캔슬 마이 레저베이션.", ko: "죄송하지만 예약을 취소해야 해요.", kind: "행동", parts: "X:Sorry|S:I|A:have to|V:cancel|O:my reservation" },
     grammar: "예약은 말이 두 가지예요. 식당·숙소는 <b>reservation</b>, 병원·미용실처럼 사람을 만나는 약속은 <b>appointment</b>(Day 63). 둘 다 <b>make</b>와 같이 써요 → make a reservation. <b>book</b>은 '책'도 되지만 동사로는 '예약하다'예요 → book a table. 전화에서는 인원(for five), 날짜와 시간(on Saturday at six, Day 41)을 말하면 끝나요. <b>Hold on, please.</b>는 '잠깐만 기다려 주세요'예요.",
     dialogue: [
       { who: "A", en: "Hello. I'd like to make a ___.", answer: "reservation" },
@@ -2240,11 +2240,11 @@ window.LESSONS = [
       { en: "join", pron: "조인", ko: "함께하다", zh: "加入，一起" }
     ],
     sentences: [
-      { en: "Can you come over this Saturday?", pron: "캔 유 컴 오버 디스 새터데이?", ko: "이번 토요일에 우리 집에 올 수 있어요?" },
-      { en: "I'd like to invite you to dinner.", pron: "아이드 라이크 투 인바이트 유 투 디너.", ko: "저녁 식사에 초대하고 싶어요." },
-      { en: "You don't have to bring anything.", pron: "유 돈트 해브 투 브링 애니띵.", ko: "아무것도 안 가져오셔도 돼요." }
+      { en: "Can you come over this Saturday?", pron: "캔 유 컴 오버 디스 새터데이?", ko: "이번 토요일에 우리 집에 올 수 있어요?", kind: "행동", parts: "A:Can|S:you|V:come over|M:this Saturday" },
+      { en: "I'd like to invite you to dinner.", pron: "아이드 라이크 투 인바이트 유 투 디너.", ko: "저녁 식사에 초대하고 싶어요.", kind: "행동", parts: "S:I|V:'d like|O:to invite you to dinner" },
+      { en: "You don't have to bring anything.", pron: "유 돈트 해브 투 브링 애니띵.", ko: "아무것도 안 가져오셔도 돼요.", kind: "행동", parts: "S:You|A:don't have to|V:bring|O:anything" }
     ],
-    challenge: { en: "We'd love to. What time should we come?", pron: "위드 러브 투. 왓 타임 슈드 위 컴?", ko: "좋아요. 몇 시에 가면 될까요?" },
+    challenge: { en: "We'd love to. What time should we come?", pron: "위드 러브 투. 왓 타임 슈드 위 컴?", ko: "좋아요. 몇 시에 가면 될까요?", kind: "행동", parts: "S:We|V:'d love|O:to|M:What time|A:should|S:we|V:come" },
     grammar: "초대는 세 단계예요 → ① 시간 되는지: <b>Are you free</b> this Saturday? ② 초대: <b>I'd like to invite you to</b> dinner. / Can you <b>come over</b>? ③ 부담 덜어 주기: <b>You don't have to</b> bring anything. (Day 26의 '안 해도 돼요') 초대를 받았을 때 좋으면 <b>I'd love to.</b> (기꺼이요) this Saturday 앞에는 on을 안 붙여요 (Day 41 규칙).",
     dialogue: [
       { who: "A", en: "Can you come ___ this Saturday?", answer: "over" },
@@ -2273,11 +2273,11 @@ window.LESSONS = [
       { en: "kind", pron: "카인드", ko: "친절한", zh: "亲切，好心" }
     ],
     sentences: [
-      { en: "I'm afraid I can't make it.", pron: "아임 어프레이드 아이 캔트 메이크 잇.", ko: "죄송하지만 못 갈 것 같아요." },
-      { en: "Maybe we can meet next time.", pron: "메이비 위 캔 밋 넥스트 타임.", ko: "다음에 만나면 좋겠어요." },
-      { en: "Thank you for inviting me.", pron: "땡큐 포 인바이팅 미.", ko: "초대해 줘서 고마워요." }
+      { en: "I'm afraid I can't make it.", pron: "아임 어프레이드 아이 캔트 메이크 잇.", ko: "죄송하지만 못 갈 것 같아요.", kind: "상태 + 행동", parts: "S:I|L:'m|C:afraid|S:I|A:can't|V:make|O:it" },
+      { en: "Maybe we can meet next time.", pron: "메이비 위 캔 밋 넥스트 타임.", ko: "다음에 만나면 좋겠어요.", kind: "행동", parts: "M:Maybe|S:we|A:can|V:meet|M:next time" },
+      { en: "Thank you for inviting me.", pron: "땡큐 포 인바이팅 미.", ko: "초대해 줘서 고마워요.", kind: "표현", parts: "X:Thank you|M:for inviting me" }
     ],
-    challenge: { en: "How about another day? I'm free on Monday.", pron: "하우 어바웃 어나더 데이? 아임 프리 온 먼데이.", ko: "다른 날은 어때요? 월요일에 시간 돼요." },
+    challenge: { en: "How about another day? I'm free on Monday.", pron: "하우 어바웃 어나더 데이? 아임 프리 온 먼데이.", ko: "다른 날은 어때요? 월요일에 시간 돼요.", kind: "표현 + 상태", parts: "X:How about|O:another day|S:I|L:'m|C:free|M:on Monday" },
     grammar: "영어로 거절할 때 No만 말하면 차갑게 들려요. <b>세 마디</b>를 붙여요 → ① 고마움: <b>Thank you for inviting</b> me. ② 거절: <b>I'm afraid</b> I can't <b>make it</b>. ③ 다음 약속: <b>Maybe next time.</b> / <b>How about another day?</b> I'm afraid는 '무섭다'가 아니라 '유감이지만'이라는 쿠션 말이에요 (중국어 '<b>恐怕</b>'). <b>make it</b>은 '(약속에) 가다, 시간 맞추다'라는 뜻이에요. Thank you for 뒤의 동사는 <b>ing</b> 모양이에요.",
     dialogue: [
       { who: "A", en: "Can you come to my party on Friday?", answer: "" },
@@ -2306,11 +2306,11 @@ window.LESSONS = [
       { en: "by the way", pron: "바이 더 웨이", ko: "그런데, 그건 그렇고", zh: "对了" }
     ],
     sentences: [
-      { en: "The weather is so nice today.", pron: "더 웨더 이즈 쏘 나이스 투데이.", ko: "오늘 날씨가 정말 좋네요." },
-      { en: "It's sunny but a little windy.", pron: "잇츠 써니 벗 어 리틀 윈디.", ko: "맑은데 바람이 조금 불어요." },
-      { en: "By the way, how was your weekend?", pron: "바이 더 웨이, 하우 워즈 유어 위켄드?", ko: "그런데 주말은 어떠셨어요?" }
+      { en: "The weather is so nice today.", pron: "더 웨더 이즈 쏘 나이스 투데이.", ko: "오늘 날씨가 정말 좋네요.", kind: "상태", parts: "S:The weather|L:is|C:so nice|M:today" },
+      { en: "It's sunny but a little windy.", pron: "잇츠 써니 벗 어 리틀 윈디.", ko: "맑은데 바람이 조금 불어요.", kind: "상태", parts: "S:It|L:'s|C:sunny but a little windy" },
+      { en: "By the way, how was your weekend?", pron: "바이 더 웨이, 하우 워즈 유어 위켄드?", ko: "그런데 주말은 어떠셨어요?", kind: "상태", parts: "M:By the way|C:how|L:was|S:your weekend" }
     ],
-    challenge: { en: "You should take an umbrella just in case.", pron: "유 슈드 테이크 언 엄브렐러 저스트 인 케이스.", ko: "혹시 모르니까 우산 챙기세요." },
+    challenge: { en: "You should take an umbrella just in case.", pron: "유 슈드 테이크 언 엄브렐러 저스트 인 케이스.", ko: "혹시 모르니까 우산 챙기세요.", kind: "행동", parts: "S:You|A:should|V:take|O:an umbrella|M:just in case" },
     grammar: "가벼운 대화는 <b>세 박자</b>예요 → ① 날씨 한마디: The weather is so nice. ② 질문 하나: <b>By the way</b>, how was your weekend? ③ 맞장구: <b>Really?</b> / <b>That's great.</b> / <b>Me too.</b> / <b>That sounds fun.</b> 날씨는 항상 <b>It's</b>로 시작해요 → It's sunny / windy / cold / raining.<br><b>한눈에 정리 (Day 61~69)</b> — 상담: How is she doing? / I'm worried about ~ · 병원: My ~ hurts / I have a ~ · 약국: something for a cold / take medicine · 옷 가게: Can I try this on? / a bigger size · 반품: I'd like to return this / get a refund · 예약: make a reservation · 초대: I'd like to invite you / come over · 거절: I'm afraid I can't make it",
     dialogue: [
       { who: "A", en: "The ___ is so nice today.", answer: "weather" },
@@ -2342,11 +2342,11 @@ window.LESSONS = [
       { en: "backpack", pron: "백팩", ko: "책가방", zh: "书包" }
     ],
     sentences: [
-      { en: "Time to get up, sweetie.", pron: "타임 투 겟 업, 스위티.", ko: "일어날 시간이야, 우리 딸." },
-      { en: "Brush your teeth and get dressed.", pron: "브러시 유어 티스 앤 겟 드레스트.", ko: "이 닦고 옷 입어." },
-      { en: "Did you pack your backpack?", pron: "디 쥬 팩 유어 백팩?", ko: "책가방 챙겼어?" }
+      { en: "Time to get up, sweetie.", pron: "타임 투 겟 업, 스위티.", ko: "일어날 시간이야, 우리 딸.", kind: "표현", parts: "X:Time to get up, sweetie" },
+      { en: "Brush your teeth and get dressed.", pron: "브러시 유어 티스 앤 겟 드레스트.", ko: "이 닦고 옷 입어.", kind: "행동 (시키기)", parts: "V:Brush|O:your teeth|J:and|V:get dressed" },
+      { en: "Did you pack your backpack?", pron: "디 쥬 팩 유어 백팩?", ko: "책가방 챙겼어?", kind: "행동", parts: "A:Did|S:you|V:pack|O:your backpack" }
     ],
-    challenge: { en: "Hurry up, or you will be late.", pron: "허리 업, 오어 유 윌 비 레이트.", ko: "서둘러, 안 그러면 늦어." },
+    challenge: { en: "Hurry up, or you will be late.", pron: "허리 업, 오어 유 윌 비 레이트.", ko: "서둘러, 안 그러면 늦어.", kind: "행동 (시키기) + 상태", parts: "V:Hurry up|J:or|S:you|A:will|L:be|C:late" },
     grammar: "오늘부터 열흘은 <b>집에서 아이에게 쓰는 문장</b>이에요. 매일 한 문장만 실제로 써 보세요. 아침 문장은 거의 Day 58의 '시키기' 틀이에요 → <b>Brush</b> your teeth. / <b>Get</b> dressed. <b>Time to</b> + 동사 = ~할 시간이야 (It's time to의 줄임). <b>~, or</b> … = 안 그러면 … (Hurry up, <b>or</b> you will be late.) <b>sweetie</b>는 아이를 다정하게 부르는 말이에요 (honey도 같아요). teeth는 tooth(이 하나)의 여럿 모양이에요.",
     dialogue: [
       { who: "A", en: "Good morning. Time to get ___.", answer: "up" },
@@ -2375,11 +2375,11 @@ window.LESSONS = [
       { en: "interesting", pron: "인터레스팅", ko: "흥미로운, 재미있는", zh: "有趣" }
     ],
     sentences: [
-      { en: "How was school today?", pron: "하우 워즈 스쿨 투데이?", ko: "오늘 학교 어땠어?" },
-      { en: "What did you learn today?", pron: "왓 디 쥬 런 투데이?", ko: "오늘 뭐 배웠어?" },
-      { en: "Did anything special happen?", pron: "디드 애니띵 스페셜 해픈?", ko: "특별한 일 있었어?" }
+      { en: "How was school today?", pron: "하우 워즈 스쿨 투데이?", ko: "오늘 학교 어땠어?", kind: "상태", parts: "C:How|L:was|S:school|M:today" },
+      { en: "What did you learn today?", pron: "왓 디 쥬 런 투데이?", ko: "오늘 뭐 배웠어?", kind: "행동", parts: "O:What|A:did|S:you|V:learn|M:today" },
+      { en: "Did anything special happen?", pron: "디드 애니띵 스페셜 해픈?", ko: "특별한 일 있었어?", kind: "행동", parts: "A:Did|S:anything special|V:happen" }
     ],
-    challenge: { en: "Who did you play with at lunch?", pron: "후 디 쥬 플레이 위드 앳 런치?", ko: "점심때 누구랑 놀았어?" },
+    challenge: { en: "Who did you play with at lunch?", pron: "후 디 쥬 플레이 위드 앳 런치?", ko: "점심때 누구랑 놀았어?", kind: "행동", parts: "O:Who|A:did|S:you|V:play with|M:at lunch" },
     grammar: "\"How was school?\"만 물으면 아이는 \"Good.\" 한마디로 끝내요. <b>구체적으로</b> 물으면 대화가 길어져요 → <b>What</b> did you learn? / <b>Who</b> did you play with? / Did <b>anything special</b> happen? 모두 지난 일이라서 <b>was / did</b>를 써요 (Day 18·19·29). 꾸미는 말이 뒤에 오는 것도 눈여겨보세요 → anything <b>special</b> (special anything ❌). 아이 대답에는 맞장구를 쳐 주세요 → Really? / That's interesting!",
     dialogue: [
       { who: "A", en: "How ___ school today?", answer: "was" },
@@ -2408,11 +2408,11 @@ window.LESSONS = [
       { en: "almost", pron: "올모스트", ko: "거의", zh: "差不多，差一点" }
     ],
     sentences: [
-      { en: "Do you have any homework today?", pron: "두 유 해브 애니 홈워크 투데이?", ko: "오늘 숙제 있어?" },
-      { en: "Let's do it together.", pron: "렛츠 두 잇 투게더.", ko: "같이 해 보자." },
-      { en: "It's okay to make mistakes.", pron: "잇츠 오케이 투 메이크 미스테익스.", ko: "틀려도 괜찮아." }
+      { en: "Do you have any homework today?", pron: "두 유 해브 애니 홈워크 투데이?", ko: "오늘 숙제 있어?", kind: "행동", parts: "A:Do|S:you|V:have|O:any homework|M:today" },
+      { en: "Let's do it together.", pron: "렛츠 두 잇 투게더.", ko: "같이 해 보자.", kind: "행동 (같이 하기)", parts: "X:Let's|V:do|O:it|M:together" },
+      { en: "It's okay to make mistakes.", pron: "잇츠 오케이 투 메이크 미스테익스.", ko: "틀려도 괜찮아.", kind: "상태", parts: "S:It|L:'s|C:okay|M:to make mistakes" }
     ],
-    challenge: { en: "This problem is difficult, so let me help.", pron: "디스 프라블럼 이즈 디피컬트, 쏘 렛 미 헬프.", ko: "이 문제는 어려우니까 내가 도와줄게." },
+    challenge: { en: "This problem is difficult, so let me help.", pron: "디스 프라블럼 이즈 디피컬트, 쏘 렛 미 헬프.", ko: "이 문제는 어려우니까 내가 도와줄게.", kind: "상태 + 행동 (시키기)", parts: "S:This problem|L:is|C:difficult|J:so|V:let|O:me|V:help" },
     grammar: "아이가 틀렸을 때 Wrong!(틀렸어) 대신 <b>Almost!</b>(거의 맞았어) / <b>Try again.</b>(다시 해 봐)라고 말해 주세요. 영어권 부모와 선생님이 많이 쓰는 말이에요. <b>It's okay to</b> + 동사 = ~해도 괜찮아. '실수하다'는 do가 아니라 <b>make</b> a mistake예요 (중국어 '<b>犯</b>错'처럼 짝이 정해져 있어요). 엄마도 모르는 문제는 <b>Let's find out together.</b>(같이 알아보자)라고 하면 돼요.",
     dialogue: [
       { who: "A", en: "Do you have any ___ today?", answer: "homework" },
@@ -2441,11 +2441,11 @@ window.LESSONS = [
       { en: "believe", pron: "빌리브", ko: "믿다", zh: "相信" }
     ],
     sentences: [
-      { en: "I'm so proud of you.", pron: "아임 쏘 프라우드 오브 유.", ko: "네가 정말 자랑스러워." },
-      { en: "You did a great job.", pron: "유 디드 어 그레이트 잡.", ko: "정말 잘했어." },
-      { en: "You worked really hard.", pron: "유 워크트 리얼리 하드.", ko: "정말 열심히 했구나." }
+      { en: "I'm so proud of you.", pron: "아임 쏘 프라우드 오브 유.", ko: "네가 정말 자랑스러워.", kind: "상태", parts: "S:I|L:'m|C:so proud|M:of you" },
+      { en: "You did a great job.", pron: "유 디드 어 그레이트 잡.", ko: "정말 잘했어.", kind: "행동", parts: "S:You|V:did|O:a great job" },
+      { en: "You worked really hard.", pron: "유 워크트 리얼리 하드.", ko: "정말 열심히 했구나.", kind: "행동", parts: "S:You|V:worked|M:really hard" }
     ],
-    challenge: { en: "Don't give up. I believe in you.", pron: "돈트 기브 업. 아이 빌리브 인 유.", ko: "포기하지 마. 엄마는 널 믿어." },
+    challenge: { en: "Don't give up. I believe in you.", pron: "돈트 기브 업. 아이 빌리브 인 유.", ko: "포기하지 마. 엄마는 널 믿어.", kind: "행동 (시키기) + 행동", parts: "A:Don't|V:give up|S:I|V:believe|M:in you" },
     grammar: "칭찬은 결과보다 <b>노력</b>을 말해 주면 더 힘이 돼요 → You are smart.(똑똑하구나)보다 You <b>worked hard</b>.(열심히 했구나). <b>proud of</b> + 사람 = ~가 자랑스럽다. <b>believe in</b> + 사람 = 그 사람을 믿고 응원하다 (believe you는 '네 말을 믿는다'는 뜻이라 달라요). <b>hard</b>는 뜻이 두 가지예요 → It's hard.(어려워) / work hard(열심히 일하다). 짧은 칭찬: Good job! / Well done! / Nice try!(잘 시도했어)",
     dialogue: [
       { who: "A", en: "Mom, I finished my book report.", answer: "" },
@@ -2474,11 +2474,11 @@ window.LESSONS = [
       { en: "taste", pron: "테이스트", ko: "맛보다, 맛", zh: "尝，味道" }
     ],
     sentences: [
-      { en: "Can you help me cook?", pron: "캔 유 헬프 미 쿡?", ko: "요리하는 것 좀 도와줄래?" },
-      { en: "Mix the eggs and add salt.", pron: "믹스 디 에그즈 앤 애드 솔트.", ko: "달걀을 섞고 소금을 넣어." },
-      { en: "Let's taste it together.", pron: "렛츠 테이스트 잇 투게더.", ko: "같이 맛보자." }
+      { en: "Can you help me cook?", pron: "캔 유 헬프 미 쿡?", ko: "요리하는 것 좀 도와줄래?", kind: "행동", parts: "A:Can|S:you|V:help|O:me|V:cook" },
+      { en: "Mix the eggs and add salt.", pron: "믹스 디 에그즈 앤 애드 솔트.", ko: "달걀을 섞고 소금을 넣어.", kind: "행동 (시키기)", parts: "V:Mix|O:the eggs|J:and|V:add|O:salt" },
+      { en: "Let's taste it together.", pron: "렛츠 테이스트 잇 투게더.", ko: "같이 맛보자.", kind: "행동 (같이 하기)", parts: "X:Let's|V:taste|O:it|M:together" }
     ],
-    challenge: { en: "Be careful when you cut the vegetables.", pron: "비 케어풀 웬 유 컷 더 베지터블즈.", ko: "채소 자를 때 조심해." },
+    challenge: { en: "Be careful when you cut the vegetables.", pron: "비 케어풀 웬 유 컷 더 베지터블즈.", ko: "채소 자를 때 조심해.", kind: "상태 (시키기) + 행동", parts: "L:Be|C:careful|J:when|S:you|V:cut|O:the vegetables" },
     grammar: "요리 문장은 손으로 하는 행동이라 몸으로 외워져요. 순서 말을 붙이면 더 좋아요 → <b>First</b>, cut. <b>Then</b>, mix. <b>Finally</b>, taste. 요리 동사 네 개: <b>cut</b>(자르다) · <b>mix</b>(섞다) · <b>add</b>(넣다) · <b>taste</b>(맛보다). 맛을 물을 때는 <b>How does it taste?</b> → It tastes good / salty / sweet. (Day 48의 look처럼 taste 뒤에 상태 말이 바로 와요.) vegetable은 '베지터블'로 세 조각으로 읽어요.",
     dialogue: [
       { who: "A", en: "Can you ___ me cook dinner?", answer: "help" },
@@ -2507,11 +2507,11 @@ window.LESSONS = [
       { en: "boring", pron: "보링", ko: "지루한", zh: "无聊" }
     ],
     sentences: [
-      { en: "What is the story about?", pron: "왓 이즈 더 스토리 어바웃?", ko: "무슨 이야기야?" },
-      { en: "Who is your favorite character?", pron: "후 이즈 유어 페이버릿 캐릭터?", ko: "가장 좋아하는 인물이 누구야?" },
-      { en: "What was the best part?", pron: "왓 워즈 더 베스트 파트?", ko: "어느 부분이 제일 좋았어?" }
+      { en: "What is the story about?", pron: "왓 이즈 더 스토리 어바웃?", ko: "무슨 이야기야?", kind: "상태", parts: "C:What|L:is|S:the story|C:about" },
+      { en: "Who is your favorite character?", pron: "후 이즈 유어 페이버릿 캐릭터?", ko: "가장 좋아하는 인물이 누구야?", kind: "상태", parts: "C:Who|L:is|S:your favorite character" },
+      { en: "What was the best part?", pron: "왓 워즈 더 베스트 파트?", ko: "어느 부분이 제일 좋았어?", kind: "상태", parts: "C:What|L:was|S:the best part" }
     ],
-    challenge: { en: "I liked the ending, but it was sad.", pron: "아이 라익트 디 엔딩, 벗 잇 워즈 새드.", ko: "결말은 좋았는데 슬펐어." },
+    challenge: { en: "I liked the ending, but it was sad.", pron: "아이 라익트 디 엔딩, 벗 잇 워즈 새드.", ko: "결말은 좋았는데 슬펐어.", kind: "행동 + 상태", parts: "S:I|V:liked|O:the ending|J:but|S:it|L:was|C:sad" },
     grammar: "책 이야기는 질문 <b>세 개</b>면 돼요 → ① 내용: What is it <b>about</b>? ② 인물: Who is your <b>favorite character</b>? ③ 느낌: What was <b>the best part</b>? 아이가 영어로 대답하기 어려워하면 한국어로 대답해도 괜찮아요. 엄마가 영어로 묻는 것만으로도 충분해요. <b>boring</b>(지루한)과 <b>bored</b>(지루해하는)를 구분해요 → The book is boring. / I'm bored. character의 ch는 'ㅋ' 소리예요.",
     dialogue: [
       { who: "A", en: "What are you reading?", answer: "" },
@@ -2540,11 +2540,11 @@ window.LESSONS = [
       { en: "excited", pron: "익사이티드", ko: "신난, 기대되는", zh: "兴奋，期待" }
     ],
     sentences: [
-      { en: "Where do you want to go?", pron: "웨어 두 유 원 투 고?", ko: "어디 가고 싶어?" },
-      { en: "We can go to the zoo.", pron: "위 캔 고 투 더 주.", ko: "동물원에 갈 수 있어." },
-      { en: "You can choose this time.", pron: "유 캔 추즈 디스 타임.", ko: "이번에는 네가 골라." }
+      { en: "Where do you want to go?", pron: "웨어 두 유 원 투 고?", ko: "어디 가고 싶어?", kind: "행동", parts: "M:Where|A:do|S:you|V:want|O:to go" },
+      { en: "We can go to the zoo.", pron: "위 캔 고 투 더 주.", ko: "동물원에 갈 수 있어.", kind: "행동", parts: "S:We|A:can|V:go|M:to the zoo" },
+      { en: "You can choose this time.", pron: "유 캔 추즈 디스 타임.", ko: "이번에는 네가 골라.", kind: "행동", parts: "S:You|A:can|V:choose|M:this time" }
     ],
-    challenge: { en: "If it rains, let's watch a movie instead.", pron: "이프 잇 레인즈, 렛츠 와치 어 무비 인스테드.", ko: "비가 오면 대신 영화 보자." },
+    challenge: { en: "If it rains, let's watch a movie instead.", pron: "이프 잇 레인즈, 렛츠 와치 어 무비 인스테드.", ko: "비가 오면 대신 영화 보자.", kind: "행동 + 행동 (같이 하기)", parts: "J:If|S:it|V:rains|X:let's|V:watch|O:a movie|M:instead" },
     grammar: "계획 세우기는 배운 문법이 다 모여요 → 물어보기: Where do you <b>want to</b> go? (Day 27) / 제안: We <b>can</b> go to ~. / <b>How about</b> the zoo? (Day 37) / 조건: <b>If</b> it rains, ~ (Day 38). <b>excited</b>(신난)는 사람 기분에, <b>exciting</b>(신나는)은 물건이나 일에 써요 → I'm excit<b>ed</b>. / The zoo is excit<b>ing</b>. Day 76의 bored / boring과 같은 규칙이에요.",
     dialogue: [
       { who: "A", en: "Where do you ___ to go this weekend?", answer: "want" },
@@ -2573,11 +2573,11 @@ window.LESSONS = [
       { en: "first", pron: "퍼스트", ko: "먼저, 첫째", zh: "先，第一" }
     ],
     sentences: [
-      { en: "Please tidy up your room.", pron: "플리즈 타이디 업 유어 룸.", ko: "방 좀 정리해 줘." },
-      { en: "Homework first, then you can play.", pron: "홈워크 퍼스트, 덴 유 캔 플레이.", ko: "숙제 먼저 하고, 그다음에 놀아." },
-      { en: "It's almost bedtime, so stop now.", pron: "잇츠 올모스트 베드타임, 쏘 스탑 나우.", ko: "이제 곧 잘 시간이니까 그만해." }
+      { en: "Please tidy up your room.", pron: "플리즈 타이디 업 유어 룸.", ko: "방 좀 정리해 줘.", kind: "행동 (시키기)", parts: "X:Please|V:tidy up|O:your room" },
+      { en: "Homework first, then you can play.", pron: "홈워크 퍼스트, 덴 유 캔 플레이.", ko: "숙제 먼저 하고, 그다음에 놀아.", kind: "행동", parts: "X:Homework first|M:then|S:you|A:can|V:play" },
+      { en: "It's almost bedtime, so stop now.", pron: "잇츠 올모스트 베드타임, 쏘 스탑 나우.", ko: "이제 곧 잘 시간이니까 그만해.", kind: "상태 + 행동 (시키기)", parts: "S:It|L:'s|M:almost|C:bedtime|J:so|V:stop|M:now" }
     ],
-    challenge: { en: "That's the rule. Thirty minutes of TV only.", pron: "댓츠 더 룰. 써티 미니츠 오브 티비 온리.", ko: "그게 규칙이야. TV는 30분만." },
+    challenge: { en: "That's the rule. Thirty minutes of TV only.", pron: "댓츠 더 룰. 써티 미니츠 오브 티비 온리.", ko: "그게 규칙이야. TV는 30분만.", kind: "상태", parts: "S:That|L:'s|C:the rule|X:Thirty minutes of TV only" },
     grammar: "규칙은 짧고 분명하게 말해요. <b>~ first, then</b> … = ~ 먼저, 그다음에 … (Homework <b>first</b>, <b>then</b> you can play.) 허락은 <b>You can</b> ~, 금지는 <b>You can't</b> ~ / <b>No</b> + 물건 (No TV today.). 시간을 줄 때는 <b>Five more minutes.</b>(5분만 더) 화난 말투 대신 <b>That's the rule.</b>(그게 규칙이야)이라고 차분하게 말하면 돼요. tidy up도 pick up처럼 가운데에 넣을 수 있어요 → tidy <b>it</b> up.",
     dialogue: [
       { who: "A", en: "Mom, can I watch TV?", answer: "" },
@@ -2606,11 +2606,11 @@ window.LESSONS = [
       { en: "goodnight", pron: "굿나잇", ko: "잘 자", zh: "晚安" }
     ],
     sentences: [
-      { en: "Did you have a good day?", pron: "디 쥬 해브 어 굿 데이?", ko: "오늘 좋은 하루였어?" },
-      { en: "Give me a hug.", pron: "기브 미 어 허그.", ko: "안아 줘." },
-      { en: "Goodnight, and sweet dreams.", pron: "굿나잇, 앤 스윗 드림즈.", ko: "잘 자, 좋은 꿈 꿔." }
+      { en: "Did you have a good day?", pron: "디 쥬 해브 어 굿 데이?", ko: "오늘 좋은 하루였어?", kind: "행동", parts: "A:Did|S:you|V:have|O:a good day" },
+      { en: "Give me a hug.", pron: "기브 미 어 허그.", ko: "안아 줘.", kind: "행동 (시키기)", parts: "V:Give|O:me|O:a hug" },
+      { en: "Goodnight, and sweet dreams.", pron: "굿나잇, 앤 스윗 드림즈.", ko: "잘 자, 좋은 꿈 꿔.", kind: "표현", parts: "X:Goodnight, and sweet dreams" }
     ],
-    challenge: { en: "I love you. See you in the morning.", pron: "아이 러브 유. 씨 유 인 더 모닝.", ko: "사랑해. 아침에 보자." },
+    challenge: { en: "I love you. See you in the morning.", pron: "아이 러브 유. 씨 유 인 더 모닝.", ko: "사랑해. 아침에 보자.", kind: "행동", parts: "S:I|V:love|O:you|V:See|O:you|M:in the morning" },
     grammar: "잠자리 문장은 매일 똑같이 반복하기 때문에 영어 습관을 들이기 가장 좋아요. 오늘 밤부터 <b>Goodnight, sweet dreams.</b> 한 문장만 해 보세요. <b>Give me</b> + 물건 = ~을 줘 (Give me a hug. / Give me five. 하이파이브!) 불은 <b>turn off</b> the light(끄다, Day 58) / <b>turn on</b> the light(켜다). '꿈을 꾸다'는 <b>have</b> a dream이에요 (중국어 '<b>做</b>梦'처럼 make를 쓰지 않아요).",
     dialogue: [
       { who: "A", en: "Did you have a good ___?", answer: "day" },
@@ -2639,11 +2639,11 @@ window.LESSONS = [
       { en: "slow down", pron: "슬로 다운", ko: "천천히 하다", zh: "慢一点" }
     ],
     sentences: [
-      { en: "Let's speak English for five minutes.", pron: "렛츠 스픽 잉글리시 포 파이브 미니츠.", ko: "5분 동안 영어로 말하자." },
-      { en: "Can you teach me this word?", pron: "캔 유 티치 미 디스 워드?", ko: "이 단어 좀 가르쳐 줄래?" },
-      { en: "It's your turn now.", pron: "잇츠 유어 턴 나우.", ko: "이제 네 차례야." }
+      { en: "Let's speak English for five minutes.", pron: "렛츠 스픽 잉글리시 포 파이브 미니츠.", ko: "5분 동안 영어로 말하자.", kind: "행동 (같이 하기)", parts: "X:Let's|V:speak|O:English|M:for five minutes" },
+      { en: "Can you teach me this word?", pron: "캔 유 티치 미 디스 워드?", ko: "이 단어 좀 가르쳐 줄래?", kind: "행동", parts: "A:Can|S:you|V:teach|O:me|O:this word" },
+      { en: "It's your turn now.", pron: "잇츠 유어 턴 나우.", ko: "이제 네 차례야.", kind: "상태", parts: "S:It|L:'s|C:your turn|M:now" }
     ],
-    challenge: { en: "How do you pronounce this word?", pron: "하우 두 유 프러나운스 디스 워드?", ko: "이 단어는 어떻게 발음해?" },
+    challenge: { en: "How do you pronounce this word?", pron: "하우 두 유 프러나운스 디스 워드?", ko: "이 단어는 어떻게 발음해?", kind: "행동", parts: "M:How|A:do|S:you|V:pronounce|O:this word" },
     grammar: "아이와 영어 시간을 할 때는 엄마가 선생님이 되지 않아도 돼요. 오히려 <b>아이에게 물어보세요</b> → Can you <b>teach</b> me? / How do you <b>pronounce</b> this? 아이는 가르치면서 더 잘 배우고, 엄마가 틀려도 계속 말하는 모습을 보게 돼요. 못 알아들으면 <b>Slow down, please.</b> / Can you say that again? (Day 25)<br><b>한눈에 정리 (Day 71~79)</b> — 아침: Time to get up / Hurry up · 하교: How was school? / What did you learn? · 숙제: Let's do it together / Almost! · 칭찬: I'm proud of you / You worked hard · 요리: Mix, add, taste · 책: What is it about? · 주말: Where do you want to go? · 규칙: Homework first, then ~ · 잠자리: Goodnight, sweet dreams",
     dialogue: [
       { who: "A", en: "Let's speak English for five ___.", answer: "minutes" },
@@ -2675,11 +2675,11 @@ window.LESSONS = [
       { en: "goal", pron: "골", ko: "목표", zh: "目标" }
     ],
     sentences: [
-      { en: "Let me introduce myself.", pron: "렛 미 인트로듀스 마이셀프.", ko: "제 소개를 할게요." },
-      { en: "I'm originally from China.", pron: "아임 오리지널리 프롬 차이나.", ko: "저는 원래 중국 출신이에요." },
-      { en: "My goal is to speak English.", pron: "마이 골 이즈 투 스픽 잉글리시.", ko: "제 목표는 영어로 말하는 거예요." }
+      { en: "Let me introduce myself.", pron: "렛 미 인트로듀스 마이셀프.", ko: "제 소개를 할게요.", kind: "행동 (시키기)", parts: "V:Let|O:me|V:introduce|O:myself" },
+      { en: "I'm originally from China.", pron: "아임 오리지널리 프롬 차이나.", ko: "저는 원래 중국 출신이에요.", kind: "상태", parts: "S:I|L:'m|M:originally|C:from China" },
+      { en: "My goal is to speak English.", pron: "마이 골 이즈 투 스픽 잉글리시.", ko: "제 목표는 영어로 말하는 거예요.", kind: "상태", parts: "S:My goal|L:is|C:to speak English" }
     ],
-    challenge: { en: "I'm raising my kids and studying English.", pron: "아임 레이징 마이 키즈 앤 스터딩 잉글리시.", ko: "아이들을 키우면서 영어를 공부하고 있어요." },
+    challenge: { en: "I'm raising my kids and studying English.", pron: "아임 레이징 마이 키즈 앤 스터딩 잉글리시.", ko: "아이들을 키우면서 영어를 공부하고 있어요.", kind: "상태 (하는 중)", parts: "S:I|V:'m raising|O:my kids|J:and|V:studying|O:English" },
     grammar: "오늘부터는 <b>질문에 길게 대답하는 연습</b>이에요. 방법: 위의 질문을 보고 → 틀에 내 이야기를 넣어 → 소리 내어 3번 말해요. 폰으로 <b>녹음해서 들어 보면</b> 가장 빨리 늘어요. 자기소개는 <b>네 칸 틀</b> → ① 시작: Let me introduce myself. ② 출신과 사는 곳: I'm originally from ~, but I live in ~. ③ 하는 일: I'm ~ing. ④ 목표: My goal is to ~. 이름, 숫자, 하는 일은 내 것으로 바꿔 말하세요.",
     dialogue: [
       { who: "A", en: "Please ___ yourself.", answer: "introduce" },
@@ -2708,11 +2708,11 @@ window.LESSONS = [
       { en: "talkative", pron: "토커티브", ko: "말이 많은", zh: "话多" }
     ],
     sentences: [
-      { en: "There are five members in my family.", pron: "데어 라 파이브 멤버즈 인 마이 패밀리.", ko: "우리 가족은 다섯 명이에요." },
-      { en: "My oldest daughter likes reading.", pron: "마이 올디스트 도터 라익스 리딩.", ko: "첫째 딸은 책 읽기를 좋아해요." },
-      { en: "My youngest is very cute.", pron: "마이 영기스트 이즈 베리 큐트.", ko: "막내는 아주 귀여워요." }
+      { en: "There are five members in my family.", pron: "데어 라 파이브 멤버즈 인 마이 패밀리.", ko: "우리 가족은 다섯 명이에요.", kind: "상태", parts: "X:There|L:are|S:five members|M:in my family" },
+      { en: "My oldest daughter likes reading.", pron: "마이 올디스트 도터 라익스 리딩.", ko: "첫째 딸은 책 읽기를 좋아해요.", kind: "행동", parts: "S:My oldest daughter|V:likes|O:reading" },
+      { en: "My youngest is very cute.", pron: "마이 영기스트 이즈 베리 큐트.", ko: "막내는 아주 귀여워요.", kind: "상태", parts: "S:My youngest|L:is|C:very cute" }
     ],
-    challenge: { en: "We are very close, and we talk a lot.", pron: "위 아 베리 클로스, 앤 위 토크 얼랏.", ko: "우리는 아주 가깝고 이야기를 많이 해요." },
+    challenge: { en: "We are very close, and we talk a lot.", pron: "위 아 베리 클로스, 앤 위 토크 얼랏.", ko: "우리는 아주 가깝고 이야기를 많이 해요.", kind: "상태 + 행동", parts: "S:We|L:are|C:very close|J:and|S:we|V:talk|M:a lot" },
     grammar: "가족 소개 <b>네 칸 틀</b> → ① 몇 명: <b>There are</b> ~ members in my family. (Day 31) ② 한 사람씩: My <b>oldest</b> ~ / My <b>youngest</b> ~ (Day 35의 '가장') ③ 좋아하는 것: She <b>likes</b> ~ing. (Day 44) ④ 분위기: We are very close. 여기서 <b>close</b>(클로<b>스</b>)는 '가까운'이에요. '닫다'(클로<b>즈</b>, Day 54)와 글자는 같고 끝소리가 달라요. 숫자와 내용은 우리 집에 맞게 바꿔 말하세요.",
     dialogue: [
       { who: "A", en: "Tell me ___ your family.", answer: "about" },
@@ -2741,11 +2741,11 @@ window.LESSONS = [
       { en: "spend", pron: "스펜드", ko: "(시간을) 보내다", zh: "度过，花（时间）" }
     ],
     sentences: [
-      { en: "I live in an apartment.", pron: "아이 리브 인 언 아파트먼트.", ko: "저는 아파트에 살아요." },
-      { en: "There are three bedrooms.", pron: "데어 라 쓰리 베드룸즈.", ko: "방이 세 개 있어요." },
-      { en: "I spend a lot of time there.", pron: "아이 스펜드 얼랏 오브 타임 데어.", ko: "거기서 시간을 많이 보내요." }
+      { en: "I live in an apartment.", pron: "아이 리브 인 언 아파트먼트.", ko: "저는 아파트에 살아요.", kind: "행동", parts: "S:I|V:live|M:in an apartment" },
+      { en: "There are three bedrooms.", pron: "데어 라 쓰리 베드룸즈.", ko: "방이 세 개 있어요.", kind: "상태", parts: "X:There|L:are|S:three bedrooms" },
+      { en: "I spend a lot of time there.", pron: "아이 스펜드 얼랏 오브 타임 데어.", ko: "거기서 시간을 많이 보내요.", kind: "행동", parts: "S:I|V:spend|O:a lot of time|M:there" }
     ],
-    challenge: { en: "My favorite place is the living room because it's comfortable.", pron: "마이 페이버릿 플레이스 이즈 더 리빙 룸 비코즈 잇츠 컴프터블.", ko: "가장 좋아하는 곳은 거실이에요. 편안하거든요." },
+    challenge: { en: "My favorite place is the living room because it's comfortable.", pron: "마이 페이버릿 플레이스 이즈 더 리빙 룸 비코즈 잇츠 컴프터블.", ko: "가장 좋아하는 곳은 거실이에요. 편안하거든요.", kind: "상태", parts: "S:My favorite place|L:is|C:the living room|J:because|S:it|L:'s|C:comfortable" },
     grammar: "집 소개 <b>네 칸 틀</b> → ① 어떤 집: I live in <b>an</b> apartment. ② 무엇이 있는지: <b>There are</b> three bedrooms <b>and</b> a living room. ③ 가장 좋아하는 곳: My <b>favorite</b> place is ~. ④ 이유: <b>because</b> it's ~. Day 40의 동네 소개와 이어서 말하면 1분이 돼요. apartment는 모음 소리(아)로 시작해서 a가 아니라 <b>an</b>이에요. <b>comfortable</b>은 '컴프터블'로 세 조각으로 읽어요 (com·for·ta·ble을 다 읽지 않아요).",
     dialogue: [
       { who: "A", en: "Where do you live?", answer: "" },
@@ -2774,11 +2774,11 @@ window.LESSONS = [
       { en: "go to bed", pron: "고 투 베드", ko: "잠자리에 들다", zh: "上床睡觉" }
     ],
     sentences: [
-      { en: "I usually get up at six thirty.", pron: "아이 유주얼리 겟 업 앳 식스 써티.", ko: "보통 6시 반에 일어나요." },
-      { en: "I drop off my kids at school.", pron: "아이 드롭 오프 마이 키즈 앳 스쿨.", ko: "아이들을 학교에 데려다줘요." },
-      { en: "After that, I do the housework.", pron: "애프터 댓, 아이 두 더 하우스워크.", ko: "그다음에 집안일을 해요." }
+      { en: "I usually get up at six thirty.", pron: "아이 유주얼리 겟 업 앳 식스 써티.", ko: "보통 6시 반에 일어나요.", kind: "행동", parts: "S:I|M:usually|V:get up|M:at six thirty" },
+      { en: "I drop off my kids at school.", pron: "아이 드롭 오프 마이 키즈 앳 스쿨.", ko: "아이들을 학교에 데려다줘요.", kind: "행동", parts: "S:I|V:drop off|O:my kids|M:at school" },
+      { en: "After that, I do the housework.", pron: "애프터 댓, 아이 두 더 하우스워크.", ko: "그다음에 집안일을 해요.", kind: "행동", parts: "M:After that|S:I|V:do|O:the housework" }
     ],
-    challenge: { en: "I go to bed around eleven after studying English.", pron: "아이 고 투 베드 어라운드 일레븐 애프터 스터딩 잉글리시.", ko: "영어 공부를 한 뒤 11시쯤 자요." },
+    challenge: { en: "I go to bed around eleven after studying English.", pron: "아이 고 투 베드 어라운드 일레븐 애프터 스터딩 잉글리시.", ko: "영어 공부를 한 뒤 11시쯤 자요.", kind: "행동", parts: "S:I|V:go to bed|M:around eleven|M:after studying English" },
     grammar: "일과는 <b>순서 말</b>로 이으면 길게 말할 수 있어요 → <b>First</b>(먼저) → <b>Then</b>(그다음) → <b>After that</b>(그 뒤에) → <b>Finally</b>(마지막으로). 늘 하는 일이라서 모두 <b>현재</b> 행동 틀이에요 (I get up / I drop off, Day 15). 시각 앞에는 <b>at</b> (Day 41), '~쯤'은 <b>around</b>. <b>drop off</b>(데려다주다)는 pick up(데리러 가다, Day 5)의 반대말이에요. 시간은 내 생활에 맞게 바꿔 말하세요.",
     dialogue: [
       { who: "A", en: "Tell me about your daily ___.", answer: "routine" },
@@ -2807,11 +2807,11 @@ window.LESSONS = [
       { en: "once a week", pron: "원스 어 위크", ko: "일주일에 한 번", zh: "一周一次" }
     ],
     sentences: [
-      { en: "These days, I'm into yoga.", pron: "디즈 데이즈, 아임 인투 요가.", ko: "요즘 요가에 빠져 있어요." },
-      { en: "I do it once a week.", pron: "아이 두 잇 원스 어 위크.", ko: "일주일에 한 번 해요." },
-      { en: "It helps me relax.", pron: "잇 헬프스 미 릴랙스.", ko: "긴장을 푸는 데 도움이 돼요." }
+      { en: "These days, I'm into yoga.", pron: "디즈 데이즈, 아임 인투 요가.", ko: "요즘 요가에 빠져 있어요.", kind: "상태", parts: "M:These days|S:I|L:'m|C:into yoga" },
+      { en: "I do it once a week.", pron: "아이 두 잇 원스 어 위크.", ko: "일주일에 한 번 해요.", kind: "행동", parts: "S:I|V:do|O:it|M:once a week" },
+      { en: "It helps me relax.", pron: "잇 헬프스 미 릴랙스.", ko: "긴장을 푸는 데 도움이 돼요.", kind: "행동", parts: "S:It|V:helps|O:me|V:relax" }
     ],
-    challenge: { en: "I started it to feel less stress.", pron: "아이 스타티드 잇 투 필 레스 스트레스.", ko: "스트레스를 덜 받으려고 시작했어요." },
+    challenge: { en: "I started it to feel less stress.", pron: "아이 스타티드 잇 투 필 레스 스트레스.", ko: "스트레스를 덜 받으려고 시작했어요.", kind: "행동", parts: "S:I|V:started|O:it|M:to feel less stress" },
     grammar: "취미 질문 <b>네 칸 틀</b> → ① 무엇: These days, <b>I'm into</b> ~. ② 얼마나 자주: <b>once / twice / three times a week</b>. ③ 왜 좋은지: It <b>helps me</b> ~. (Day 59) ④ 시작한 이유: I started it <b>to</b> ~. (Day 43) I'm into는 I like보다 '요즘 푹 빠졌다'는 느낌이 있어서 자연스럽게 들려요. yoga 자리에 내 취미를 넣으세요 → cooking, walking, reading. 자주 하는 횟수를 물을 때는 <b>How often</b> do you ~?",
     dialogue: [
       { who: "A", en: "What do you do in your free time?", answer: "" },
@@ -2840,11 +2840,11 @@ window.LESSONS = [
       { en: "last year", pron: "래스트 이어", ko: "작년", zh: "去年" }
     ],
     sentences: [
-      { en: "I went on a trip last year.", pron: "아이 웬트 온 어 트립 래스트 이어.", ko: "작년에 여행을 갔어요." },
-      { en: "We stayed there for three days.", pron: "위 스테이드 데어 포 쓰리 데이즈.", ko: "거기서 사흘 동안 지냈어요." },
-      { en: "The beach was really beautiful.", pron: "더 비치 워즈 리얼리 뷰티풀.", ko: "해변이 정말 아름다웠어요." }
+      { en: "I went on a trip last year.", pron: "아이 웬트 온 어 트립 래스트 이어.", ko: "작년에 여행을 갔어요.", kind: "행동", parts: "S:I|V:went|M:on a trip|M:last year" },
+      { en: "We stayed there for three days.", pron: "위 스테이드 데어 포 쓰리 데이즈.", ko: "거기서 사흘 동안 지냈어요.", kind: "행동", parts: "S:We|V:stayed|M:there|M:for three days" },
+      { en: "The beach was really beautiful.", pron: "더 비치 워즈 리얼리 뷰티풀.", ko: "해변이 정말 아름다웠어요.", kind: "상태", parts: "S:The beach|L:was|C:really beautiful" }
     ],
-    challenge: { en: "It was the most memorable trip of my life.", pron: "잇 워즈 더 모스트 메머러블 트립 오브 마이 라이프.", ko: "제 인생에서 가장 기억에 남는 여행이었어요." },
+    challenge: { en: "It was the most memorable trip of my life.", pron: "잇 워즈 더 모스트 메머러블 트립 오브 마이 라이프.", ko: "제 인생에서 가장 기억에 남는 여행이었어요.", kind: "상태", parts: "S:It|L:was|C:the most memorable trip|M:of my life" },
     grammar: "지난 경험 <b>네 칸 틀</b> → ① 언제·어디: I <b>went</b> to ~ last year. ② 얼마나: We <b>stayed</b> for ~ days. ③ 무엇을: We <b>went</b> to ~ and <b>ate</b> ~. ④ 느낌: It <b>was</b> ~. 가장 조심할 점은 <b>끝까지 과거로</b> 말하는 거예요. 중국어는 '去年'만 있으면 동사가 안 바뀌지만, 영어는 문장마다 동사를 바꿔야 해요 → Last year I go ❌ / Last year I <b>went</b> ⭕. <b>island</b>의 s는 소리가 나지 않아요 (아일랜드).",
     dialogue: [
       { who: "A", en: "Tell me about a memorable ___.", answer: "trip" },
@@ -2873,11 +2873,11 @@ window.LESSONS = [
       { en: "air", pron: "에어", ko: "공기", zh: "空气" }
     ],
     sentences: [
-      { en: "I prefer the city to the countryside.", pron: "아이 프리퍼 더 시티 투 더 컨트리사이드.", ko: "저는 시골보다 도시가 더 좋아요." },
-      { en: "The city is more convenient.", pron: "더 시티 이즈 모어 컨비니언트.", ko: "도시가 더 편리해요." },
-      { en: "But the air is fresher there.", pron: "벗 디 에어 이즈 프레셔 데어.", ko: "하지만 공기는 거기가 더 맑아요." }
+      { en: "I prefer the city to the countryside.", pron: "아이 프리퍼 더 시티 투 더 컨트리사이드.", ko: "저는 시골보다 도시가 더 좋아요.", kind: "행동", parts: "S:I|V:prefer|O:the city|M:to the countryside" },
+      { en: "The city is more convenient.", pron: "더 시티 이즈 모어 컨비니언트.", ko: "도시가 더 편리해요.", kind: "상태", parts: "S:The city|L:is|C:more convenient" },
+      { en: "But the air is fresher there.", pron: "벗 디 에어 이즈 프레셔 데어.", ko: "하지만 공기는 거기가 더 맑아요.", kind: "상태", parts: "J:But|S:the air|L:is|C:fresher|M:there" }
     ],
-    challenge: { en: "The city is crowded, but I like living here.", pron: "더 시티 이즈 크라우디드, 벗 아이 라이크 리빙 히어.", ko: "도시는 붐비지만 저는 여기 사는 게 좋아요." },
+    challenge: { en: "The city is crowded, but I like living here.", pron: "더 시티 이즈 크라우디드, 벗 아이 라이크 리빙 히어.", ko: "도시는 붐비지만 저는 여기 사는 게 좋아요.", kind: "상태 + 행동", parts: "S:The city|L:is|C:crowded|J:but|S:I|V:like|O:living here" },
     grammar: "둘 중 고르는 질문 <b>세 칸 틀</b> → ① 선택: <b>I prefer A to B.</b> ② 이유: A is <b>more</b> ~ / ~<b>er</b>. (Day 34의 비교) ③ 반대쪽 장점도 한마디: <b>But</b> B is ~. 반대쪽도 한 문장 말하면 답이 길어지고 균형 있게 들려요. prefer 뒤의 '~보다'는 than이 아니라 <b>to</b>예요 → prefer A <b>to</b> B ⭕ / prefer A than B ❌. I like A better than B.도 같은 뜻이에요.",
     dialogue: [
       { who: "A", en: "Do you ___ the city or the countryside?", answer: "prefer" },
@@ -2906,11 +2906,11 @@ window.LESSONS = [
       { en: "example", pron: "이그잼플", ko: "예, 보기", zh: "例子" }
     ],
     sentences: [
-      { en: "In my opinion, they are useful.", pron: "인 마이 어피니언, 데이 아 유스풀.", ko: "제 생각에는 유용해요." },
-      { en: "For example, kids can study English.", pron: "포 이그잼플, 키즈 캔 스터디 잉글리시.", ko: "예를 들어 아이들이 영어를 공부할 수 있어요." },
-      { en: "But I agree they need rules.", pron: "벗 아이 어그리 데이 니드 룰즈.", ko: "하지만 규칙이 필요하다는 데는 동의해요." }
+      { en: "In my opinion, they are useful.", pron: "인 마이 어피니언, 데이 아 유스풀.", ko: "제 생각에는 유용해요.", kind: "상태", parts: "M:In my opinion|S:they|L:are|C:useful" },
+      { en: "For example, kids can study English.", pron: "포 이그잼플, 키즈 캔 스터디 잉글리시.", ko: "예를 들어 아이들이 영어를 공부할 수 있어요.", kind: "행동", parts: "M:For example|S:kids|A:can|V:study|O:English" },
+      { en: "But I agree they need rules.", pron: "벗 아이 어그리 데이 니드 룰즈.", ko: "하지만 규칙이 필요하다는 데는 동의해요.", kind: "행동", parts: "J:But|S:I|V:agree|S:they|V:need|O:rules" }
     ],
-    challenge: { en: "I think kids should use them for only one hour.", pron: "아이 띵크 키즈 슈드 유즈 뎀 포 온리 원 아워.", ko: "아이들은 한 시간만 써야 한다고 생각해요." },
+    challenge: { en: "I think kids should use them for only one hour.", pron: "아이 띵크 키즈 슈드 유즈 뎀 포 온리 원 아워.", ko: "아이들은 한 시간만 써야 한다고 생각해요.", kind: "행동", parts: "S:I|V:think|S:kids|A:should|V:use|O:them|M:for only one hour" },
     grammar: "의견 질문은 <b>O-R-E 틀</b>로 대답해요 → <b>O</b>pinion(의견): <b>In my opinion</b>, ~ / <b>I think</b> ~. → <b>R</b>eason(이유): <b>because</b> ~. → <b>E</b>xample(예): <b>For example</b>, ~. 정답이 있는 질문이 아니라서 어느 쪽을 골라도 괜찮아요. 시험에서는 의견보다 <b>이유와 예를 말하는지</b>를 봐요. 상대 말에 찬성하면 <b>I agree with you.</b>, 반대하면 <b>I don't think so.</b> useful의 -ful은 Day 35의 beauti<b>ful</b>과 같은 꼬리예요.",
     dialogue: [
       { who: "A", en: "Should kids use smartphones? What's your ___?", answer: "opinion" },
@@ -2939,11 +2939,11 @@ window.LESSONS = [
       { en: "beginner", pron: "비기너", ko: "초보자", zh: "初学者" }
     ],
     sentences: [
-      { en: "I'd like some information about your class.", pron: "아이드 라이크 썸 인포메이션 어바웃 유어 클래스.", ko: "수업에 대해 좀 알고 싶어요." },
-      { en: "How much does it cost?", pron: "하우 머치 더즈 잇 코스트?", ko: "비용이 얼마예요?" },
-      { en: "Is there a class for beginners?", pron: "이즈 데어 러 클래스 포 비기너즈?", ko: "초보자 수업이 있나요?" }
+      { en: "I'd like some information about your class.", pron: "아이드 라이크 썸 인포메이션 어바웃 유어 클래스.", ko: "수업에 대해 좀 알고 싶어요.", kind: "행동", parts: "S:I|V:'d like|O:some information|M:about your class" },
+      { en: "How much does it cost?", pron: "하우 머치 더즈 잇 코스트?", ko: "비용이 얼마예요?", kind: "행동", parts: "O:How much|A:does|S:it|V:cost" },
+      { en: "Is there a class for beginners?", pron: "이즈 데어 러 클래스 포 비기너즈?", ko: "초보자 수업이 있나요?", kind: "상태", parts: "L:Is|X:there|S:a class|M:for beginners" }
     ],
-    challenge: { en: "How can I sign up for the class?", pron: "하우 캔 아이 사인 업 포 더 클래스?", ko: "수업은 어떻게 등록하나요?" },
+    challenge: { en: "How can I sign up for the class?", pron: "하우 캔 아이 사인 업 포 더 클래스?", ko: "수업은 어떻게 등록하나요?", kind: "행동", parts: "M:How|A:can|S:I|V:sign up|M:for the class" },
     grammar: "역할극 문제는 내가 <b>질문하는</b> 쪽이에요. 어떤 상황이든 <b>질문 세 개</b>를 준비해 두면 돼요 → ① 가격: <b>How much</b> does it cost? ② 시간: <b>When</b> is the class? / <b>What time</b> does it start? ③ 방법: <b>How can I</b> sign up? 시작은 <b>Hi. I'd like some information about</b> ~, 끝은 <b>Thank you for your help.</b> <b>information</b>은 셀 수 없어서 an information ❌ / informations ❌, some information ⭕ (advice와 같은 규칙).",
     dialogue: [
       { who: "A", en: "Hello. English Center.", answer: "" },
@@ -2972,11 +2972,11 @@ window.LESSONS = [
       { en: "well", pron: "웰", ko: "음… (말을 시작할 때)", zh: "嗯…" }
     ],
     sentences: [
-      { en: "Well, let me think.", pron: "웰, 렛 미 띵크.", ko: "음, 생각 좀 해 볼게요." },
-      { en: "Actually, I'm a little nervous.", pron: "액추얼리, 아임 어 리틀 너버스.", ko: "사실 조금 긴장돼요." },
-      { en: "Sorry, what does that mean?", pron: "쏘리, 왓 더즈 댓 민?", ko: "죄송한데 그게 무슨 뜻이에요?" }
+      { en: "Well, let me think.", pron: "웰, 렛 미 띵크.", ko: "음, 생각 좀 해 볼게요.", kind: "행동 (시키기)", parts: "X:Well|V:let|O:me|V:think" },
+      { en: "Actually, I'm a little nervous.", pron: "액추얼리, 아임 어 리틀 너버스.", ko: "사실 조금 긴장돼요.", kind: "상태", parts: "M:Actually|S:I|L:'m|C:a little nervous" },
+      { en: "Sorry, what does that mean?", pron: "쏘리, 왓 더즈 댓 민?", ko: "죄송한데 그게 무슨 뜻이에요?", kind: "행동", parts: "X:Sorry|O:what|A:does|S:that|V:mean" }
     ],
-    challenge: { en: "I'm not confident, but I will try.", pron: "아임 낫 칸피던트, 벗 아이 윌 트라이.", ko: "자신은 없지만 해 볼게요." },
+    challenge: { en: "I'm not confident, but I will try.", pron: "아임 낫 칸피던트, 벗 아이 윌 트라이.", ko: "자신은 없지만 해 볼게요.", kind: "상태 + 행동", parts: "S:I|L:'m not|C:confident|J:but|S:I|A:will|V:try" },
     grammar: "말하기에서 가장 나쁜 것은 틀리는 게 아니라 <b>침묵</b>이에요. 시간을 버는 말: <b>Well,</b> ~ / <b>Let me think.</b> / <b>That's a good question.</b> 못 알아들었을 때: <b>Sorry, what does ~ mean?</b> / Can you say that again? (Day 25)<br><b>한눈에 정리 (Day 81~89 대답 틀)</b> — 자기소개: 출신 → 하는 일 → 목표 · 가족: There are ~ → oldest / youngest · 집: There are ~ → favorite place → because · 일과: First → Then → After that → Finally · 취미: I'm into ~ → once a week → It helps me ~ · 여행: went → stayed → was (끝까지 과거) · 고르기: I prefer A to B → 이유 → But · 의견: Opinion → Reason → Example · 역할극: 가격 / 시간 / 방법 질문 세 개",
     dialogue: [
       { who: "A", en: "Are you ___ for the test?", answer: "ready" },
@@ -3008,11 +3008,11 @@ window.LESSONS = [
       { en: "hold", pron: "홀드", ko: "들고 있다, 잡다", zh: "拿着" }
     ],
     sentences: [
-      { en: "This is a picture of a family.", pron: "디스 이즈 어 픽처 오브 어 패밀리.", ko: "이것은 한 가족의 사진이에요." },
-      { en: "A woman is sitting in the middle.", pron: "어 우먼 이즈 시팅 인 더 미들.", ko: "여자 한 명이 가운데 앉아 있어요." },
-      { en: "There are trees in the background.", pron: "데어 라 트리즈 인 더 백그라운드.", ko: "배경에 나무들이 있어요." }
+      { en: "This is a picture of a family.", pron: "디스 이즈 어 픽처 오브 어 패밀리.", ko: "이것은 한 가족의 사진이에요.", kind: "상태", parts: "S:This|L:is|C:a picture of a family" },
+      { en: "A woman is sitting in the middle.", pron: "어 우먼 이즈 시팅 인 더 미들.", ko: "여자 한 명이 가운데 앉아 있어요.", kind: "상태 (하는 중)", parts: "S:A woman|V:is sitting|M:in the middle" },
+      { en: "There are trees in the background.", pron: "데어 라 트리즈 인 더 백그라운드.", ko: "배경에 나무들이 있어요.", kind: "상태", parts: "X:There|L:are|S:trees|M:in the background" }
     ],
-    challenge: { en: "The man on the left is holding a cup.", pron: "더 맨 온 더 레프트 이즈 홀딩 어 컵.", ko: "왼쪽 남자는 컵을 들고 있어요." },
+    challenge: { en: "The man on the left is holding a cup.", pron: "더 맨 온 더 레프트 이즈 홀딩 어 컵.", ko: "왼쪽 남자는 컵을 들고 있어요.", kind: "상태 (하는 중)", parts: "S:The man on the left|V:is holding|O:a cup" },
     grammar: "사진 묘사는 <b>큰 것에서 작은 것으로</b> 말해요 → ① 전체: <b>This is a picture of</b> ~. ② 사람과 행동: A woman <b>is sitting</b> ~. (Day 14의 '하는 중') ③ 주변: <b>There are</b> ~ in the background. (Day 31) 위치 말: <b>in the middle</b>(가운데) / <b>on the left</b>(왼쪽에) / <b>on the right</b>(오른쪽에) / <b>in the background</b>(배경에). 사진 속 행동은 항상 <b>is / are + ing</b>로 말해요. 연습: 폰에 있는 사진 한 장을 골라 세 문장으로 말해 보세요.",
     dialogue: [
       { who: "A", en: "Please describe this ___.", answer: "picture" },
@@ -3041,11 +3041,11 @@ window.LESSONS = [
       { en: "guess", pron: "게스", ko: "추측하다", zh: "猜" }
     ],
     sentences: [
-      { en: "They seem to be having fun.", pron: "데이 심 투 비 해빙 펀.", ko: "즐거운 시간을 보내는 것 같아요." },
-      { en: "It's probably a weekend afternoon.", pron: "잇츠 프라버블리 어 위켄드 애프터눈.", ko: "아마 주말 오후일 거예요." },
-      { en: "Everyone in the picture is smiling.", pron: "에브리원 인 더 픽처 이즈 스마일링.", ko: "사진 속 모두가 웃고 있어요." }
+      { en: "They seem to be having fun.", pron: "데이 심 투 비 해빙 펀.", ko: "즐거운 시간을 보내는 것 같아요.", kind: "행동", parts: "S:They|V:seem|C:to be having fun" },
+      { en: "It's probably a weekend afternoon.", pron: "잇츠 프라버블리 어 위켄드 애프터눈.", ko: "아마 주말 오후일 거예요.", kind: "상태", parts: "S:It|L:'s|M:probably|C:a weekend afternoon" },
+      { en: "Everyone in the picture is smiling.", pron: "에브리원 인 더 픽처 이즈 스마일링.", ko: "사진 속 모두가 웃고 있어요.", kind: "상태 (하는 중)", parts: "S:Everyone in the picture|V:is smiling" }
     ],
-    challenge: { en: "I guess they are having a picnic.", pron: "아이 게스 데이 아 해빙 어 피크닉.", ko: "소풍을 하고 있는 것 같아요." },
+    challenge: { en: "I guess they are having a picnic.", pron: "아이 게스 데이 아 해빙 어 피크닉.", ko: "소풍을 하고 있는 것 같아요.", kind: "행동 + 상태 (하는 중)", parts: "S:I|V:guess|S:they|V:are having|O:a picnic" },
     grammar: "보이는 것을 다 말했으면 <b>추측</b>을 한두 문장 덧붙여요. 답이 훨씬 풍성해져요 → <b>They seem</b> + 상태 말 (They seem happy.) / <b>I guess</b> + 문장 / <b>It's probably</b> ~. / They <b>look</b> ~. (Day 48) 확실하지 않아도 돼요. 추측하는 말을 붙였기 때문에 틀려도 괜찮아요. <b>everyone</b>은 여러 명이지만 하나로 봐서 <b>is</b>를 써요 → Everyone <b>is</b> smiling ⭕ / Everyone are ❌",
     dialogue: [
       { who: "A", en: "How do the people look?", answer: "" },
@@ -3074,11 +3074,11 @@ window.LESSONS = [
       { en: "anyway", pron: "애니웨이", ko: "어쨌든", zh: "反正，总之" }
     ],
     sentences: [
-      { en: "That's a good question.", pron: "댓츠 어 굿 퀘스천.", ko: "좋은 질문이네요." },
-      { en: "To be honest, I'm not sure.", pron: "투 비 아니스트, 아임 낫 슈어.", ko: "솔직히 잘 모르겠어요." },
-      { en: "In my case, I usually walk.", pron: "인 마이 케이스, 아이 유주얼리 워크.", ko: "제 경우에는 보통 걸어 다녀요." }
+      { en: "That's a good question.", pron: "댓츠 어 굿 퀘스천.", ko: "좋은 질문이네요.", kind: "상태", parts: "S:That|L:'s|C:a good question" },
+      { en: "To be honest, I'm not sure.", pron: "투 비 아니스트, 아임 낫 슈어.", ko: "솔직히 잘 모르겠어요.", kind: "상태", parts: "M:To be honest|S:I|L:'m not|C:sure" },
+      { en: "In my case, I usually walk.", pron: "인 마이 케이스, 아이 유주얼리 워크.", ko: "제 경우에는 보통 걸어 다녀요.", kind: "행동", parts: "M:In my case|S:I|M:usually|V:walk" }
     ],
-    challenge: { en: "I've never thought about it, but I'll try.", pron: "아이브 네버 쏘트 어바웃 잇, 벗 아일 트라이.", ko: "생각해 본 적은 없지만 말해 볼게요." },
+    challenge: { en: "I've never thought about it, but I'll try.", pron: "아이브 네버 쏘트 어바웃 잇, 벗 아일 트라이.", ko: "생각해 본 적은 없지만 말해 볼게요.", kind: "have + 과거분사 + 행동", parts: "S:I|A:'ve|M:never|V:thought|M:about it|J:but|S:I|A:'ll|V:try" },
     grammar: "모르는 주제가 나와도 <b>세 걸음</b>으로 대답할 수 있어요 → ① 시간 벌기: <b>That's a good question.</b> / <b>Let me see.</b> ② 솔직하게: <b>To be honest</b>, I'm not sure. / It's <b>hard to say</b>. ③ <b>내 이야기로 끌고 오기</b>: <b>In my case</b>, I ~. 큰 주제(전기차, 환경)를 물어도 내 생활 이야기(저는 보통 걸어 다녀요)로 대답하면 돼요. 마무리는 <b>Anyway</b>, I think ~. honest의 h는 소리가 나지 않아요 (아니스트).",
     dialogue: [
       { who: "A", en: "What do you think about electric cars?", answer: "" },
@@ -3107,11 +3107,11 @@ window.LESSONS = [
       { en: "future", pron: "퓨처", ko: "미래", zh: "未来，将来" }
     ],
     sentences: [
-      { en: "I was busy yesterday.", pron: "아이 워즈 비지 예스터데이.", ko: "어제 바빴어요." },
-      { en: "I'm busy today.", pron: "아임 비지 투데이.", ko: "오늘 바빠요." },
-      { en: "I will be busy tomorrow.", pron: "아이 윌 비 비지 투모로.", ko: "내일 바쁠 거예요." }
+      { en: "I was busy yesterday.", pron: "아이 워즈 비지 예스터데이.", ko: "어제 바빴어요.", kind: "상태", parts: "S:I|L:was|C:busy|M:yesterday" },
+      { en: "I'm busy today.", pron: "아임 비지 투데이.", ko: "오늘 바빠요.", kind: "상태", parts: "S:I|L:'m|C:busy|M:today" },
+      { en: "I will be busy tomorrow.", pron: "아이 윌 비 비지 투모로.", ko: "내일 바쁠 거예요.", kind: "상태", parts: "S:I|A:will|L:be|C:busy|M:tomorrow" }
     ],
-    challenge: { en: "I worked yesterday, I work today, and I will work tomorrow.", pron: "아이 워크트 예스터데이, 아이 워크 투데이, 앤 아이 윌 워크 투모로.", ko: "어제 일했고, 오늘 일하고, 내일도 일할 거예요." },
+    challenge: { en: "I worked yesterday, I work today, and I will work tomorrow.", pron: "아이 워크트 예스터데이, 아이 워크 투데이, 앤 아이 윌 워크 투모로.", ko: "어제 일했고, 오늘 일하고, 내일도 일할 거예요.", kind: "행동", parts: "S:I|V:worked|M:yesterday|S:I|V:work|M:today|J:and|S:I|A:will|V:work|M:tomorrow" },
     grammar: "영어 문장은 항상 두 가지를 골라요: <b>상태인가 행동인가</b>, 그리고 <b>언제인가</b>.<br><b>상태</b> — 과거: was / were · 현재: am / are / is · 미래: will be · 아니에요: wasn't / am not / won't be · 질문: Were you? / Are you? / Will you be?<br><b>행동</b> — 과거: worked · 현재: work(s) · 미래: will work · 아니에요: didn't work / don't work / won't work · 질문: Did you work? / Do you work? / Will you work?<br>오늘 연습: 아무 문장이나 하나 골라서 어제 · 오늘 · 내일로 바꿔 말해 보세요. 이 표가 입에서 바로 나오면 100일의 뼈대는 완성이에요.",
     dialogue: [
       { who: "A", en: "Were you busy yesterday?", answer: "" },
@@ -3140,11 +3140,11 @@ window.LESSONS = [
       { en: "last week", pron: "래스트 위크", ko: "지난주", zh: "上周" }
     ],
     sentences: [
-      { en: "He is my husband.", pron: "히 이즈 마이 허즈번드.", ko: "그는 제 남편이에요." },
-      { en: "She loves her school.", pron: "쉬 러브즈 허 스쿨.", ko: "아이는 자기 학교를 아주 좋아해요." },
-      { en: "He went there last week.", pron: "히 웬트 데어 래스트 위크.", ko: "그는 지난주에 거기 갔어요." }
+      { en: "He is my husband.", pron: "히 이즈 마이 허즈번드.", ko: "그는 제 남편이에요.", kind: "상태", parts: "S:He|L:is|C:my husband" },
+      { en: "She loves her school.", pron: "쉬 러브즈 허 스쿨.", ko: "아이는 자기 학교를 아주 좋아해요.", kind: "행동", parts: "S:She|V:loves|O:her school" },
+      { en: "He went there last week.", pron: "히 웬트 데어 래스트 위크.", ko: "그는 지난주에 거기 갔어요.", kind: "행동", parts: "S:He|V:went|M:there|M:last week" }
     ],
-    challenge: { en: "My daughter has two friends, and she likes them.", pron: "마이 도터 해즈 투 프렌즈, 앤 쉬 라익스 뎀.", ko: "딸은 친구가 둘 있고, 그 친구들을 좋아해요." },
+    challenge: { en: "My daughter has two friends, and she likes them.", pron: "마이 도터 해즈 투 프렌즈, 앤 쉬 라익스 뎀.", ko: "딸은 친구가 둘 있고, 그 친구들을 좋아해요.", kind: "행동", parts: "S:My daughter|V:has|O:two friends|J:and|S:she|V:likes|O:them" },
     grammar: "중국어에는 없어서 말할 때 자주 빠지는 네 가지예요. ① <b>he / she</b>: 중국어는 둘 다 'tā'라서 섞여요. 남자는 he, 여자는 she → My husband … <b>he</b> / My daughter … <b>she</b>. ② <b>She의 s</b>: She like ❌ / She like<b>s</b> ⭕. ③ <b>과거 모양</b>: '上周'가 있어도 동사를 바꿔요 → He go last week ❌ / He <b>went</b> ⭕. ④ <b>여럿의 s</b>: two friend ❌ / two friend<b>s</b> ⭕. 한꺼번에 다 고치려 하지 말고, 녹음을 들으면서 <b>한 번에 하나씩</b>만 확인하세요. 틀려도 뜻은 통하니까 말을 멈추지 않는 것이 먼저예요.",
     dialogue: [
       { who: "A", en: "Who is that man?", answer: "" },
@@ -3173,11 +3173,11 @@ window.LESSONS = [
       { en: "that's all", pron: "댓츠 올", ko: "이상입니다", zh: "就这些" }
     ],
     sentences: [
-      { en: "First, let me talk about my family.", pron: "퍼스트, 렛 미 토크 어바웃 마이 패밀리.", ko: "먼저 가족 이야기를 할게요." },
-      { en: "Finally, I enjoy cooking with my kids.", pron: "파이널리, 아이 인조이 쿠킹 위드 마이 키즈.", ko: "마지막으로, 저는 아이들과 요리하는 걸 즐겨요." },
-      { en: "That's all. Thank you.", pron: "댓츠 올. 땡큐.", ko: "이상입니다. 감사합니다." }
+      { en: "First, let me talk about my family.", pron: "퍼스트, 렛 미 토크 어바웃 마이 패밀리.", ko: "먼저 가족 이야기를 할게요.", kind: "행동 (시키기)", parts: "M:First|V:let|O:me|V:talk|M:about my family" },
+      { en: "Finally, I enjoy cooking with my kids.", pron: "파이널리, 아이 인조이 쿠킹 위드 마이 키즈.", ko: "마지막으로, 저는 아이들과 요리하는 걸 즐겨요.", kind: "행동", parts: "M:Finally|S:I|V:enjoy|O:cooking|M:with my kids" },
+      { en: "That's all. Thank you.", pron: "댓츠 올. 땡큐.", ko: "이상입니다. 감사합니다.", kind: "상태", parts: "S:That|L:'s|C:all|X:Thank you" }
     ],
-    challenge: { en: "Could you say the question one more time, please?", pron: "쿠 쥬 쎄이 더 퀘스천 원 모어 타임, 플리즈?", ko: "질문을 한 번만 더 말씀해 주시겠어요?" },
+    challenge: { en: "Could you say the question one more time, please?", pron: "쿠 쥬 쎄이 더 퀘스천 원 모어 타임, 플리즈?", ko: "질문을 한 번만 더 말씀해 주시겠어요?", kind: "행동", parts: "A:Could|S:you|V:say|O:the question|M:one more time|X:please" },
     grammar: "<b>모의 테스트 하는 법</b> → ① 위의 질문 세 개를 🔊로 듣거나 소리 내어 읽어요. ② 질문마다 <b>30초</b>씩 대답하면서 폰으로 <b>녹음</b>해요. ③ 들으면서 세 가지만 확인해요: 침묵이 길지 않았는지 / 세 문장 이상 말했는지 / 끝을 맺었는지. 쓸 틀은 Day 81(자기소개), Day 82(가족), Day 85(취미)예요. 대답의 시작과 끝을 정해 두면 안정돼요 → 시작: <b>First</b>, let me talk about ~. / 끝: <b>That's all. Thank you.</b> 점수보다 <b>끝까지 말한 것</b>이 오늘의 성공이에요.",
     dialogue: [
       { who: "A", en: "Let's ___ the test. Please introduce yourself.", answer: "begin" },
@@ -3206,11 +3206,11 @@ window.LESSONS = [
       { en: "get better", pron: "겟 베터", ko: "나아지다", zh: "变好" }
     ],
     sentences: [
-      { en: "At first, it was very difficult.", pron: "앳 퍼스트, 잇 워즈 베리 디피컬트.", ko: "처음에는 아주 어려웠어요." },
-      { en: "But I practiced little by little.", pron: "벗 아이 프랙티스트 리틀 바이 리틀.", ko: "하지만 조금씩 연습했어요." },
-      { en: "Now my English is getting better.", pron: "나우 마이 잉글리시 이즈 게팅 베터.", ko: "지금은 영어가 나아지고 있어요." }
+      { en: "At first, it was very difficult.", pron: "앳 퍼스트, 잇 워즈 베리 디피컬트.", ko: "처음에는 아주 어려웠어요.", kind: "상태", parts: "M:At first|S:it|L:was|C:very difficult" },
+      { en: "But I practiced little by little.", pron: "벗 아이 프랙티스트 리틀 바이 리틀.", ko: "하지만 조금씩 연습했어요.", kind: "행동", parts: "J:But|S:I|V:practiced|M:little by little" },
+      { en: "Now my English is getting better.", pron: "나우 마이 잉글리시 이즈 게팅 베터.", ko: "지금은 영어가 나아지고 있어요.", kind: "상태 (하는 중)", parts: "M:Now|S:my English|V:is getting|C:better" }
     ],
-    challenge: { en: "It was a big challenge, but a good experience.", pron: "잇 워즈 어 빅 챌린지, 벗 어 굿 익스피리언스.", ko: "큰 도전이었지만 좋은 경험이었어요." },
+    challenge: { en: "It was a big challenge, but a good experience.", pron: "잇 워즈 어 빅 챌린지, 벗 어 굿 익스피리언스.", ko: "큰 도전이었지만 좋은 경험이었어요.", kind: "상태", parts: "S:It|L:was|C:a big challenge|J:but|C:a good experience" },
     grammar: "'어려웠던 경험'을 묻는 질문은 <b>세 칸 틀</b>로 대답해요 → ① 처음: <b>At first</b>, it was ~. (과거) ② 내가 한 일: <b>But</b> I ~ed. (과거) ③ 지금: <b>Now</b> ~ is getting better. (현재) 영어 공부한 이야기를 그대로 쓰면 돼요. ②번 질문은 Day 86 틀, ③번 질문은 Day 87 틀을 쓰세요. 오늘은 질문마다 <b>40초</b>로 늘려요. <b>get better</b>는 '나아지다'예요 → My English is getting better. / Get well soon!(빨리 나으세요)",
     dialogue: [
       { who: "A", en: "Tell me about a ___ you had.", answer: "challenge" },
@@ -3239,11 +3239,11 @@ window.LESSONS = [
       { en: "decide", pron: "디사이드", ko: "결심하다, 정하다", zh: "决定" }
     ],
     sentences: [
-      { en: "Today, I want to share my story.", pron: "투데이, 아이 원 투 셰어 마이 스토리.", ko: "오늘 제 이야기를 들려드리고 싶어요." },
-      { en: "I decided to learn English this year.", pron: "아이 디사이디드 투 런 잉글리시 디스 이어.", ko: "올해 영어를 배우기로 결심했어요." },
-      { en: "It was a long journey.", pron: "잇 워즈 어 롱 저니.", ko: "긴 여정이었어요." }
+      { en: "Today, I want to share my story.", pron: "투데이, 아이 원 투 셰어 마이 스토리.", ko: "오늘 제 이야기를 들려드리고 싶어요.", kind: "행동", parts: "M:Today|S:I|V:want|O:to share my story" },
+      { en: "I decided to learn English this year.", pron: "아이 디사이디드 투 런 잉글리시 디스 이어.", ko: "올해 영어를 배우기로 결심했어요.", kind: "행동", parts: "S:I|V:decided|O:to learn English|M:this year" },
+      { en: "It was a long journey.", pron: "잇 워즈 어 롱 저니.", ko: "긴 여정이었어요.", kind: "상태", parts: "S:It|L:was|C:a long journey" }
     ],
-    challenge: { en: "The topic of my speech is my 100 days of English.", pron: "더 토픽 오브 마이 스피치 이즈 마이 원 헌드레드 데이즈 오브 잉글리시.", ko: "제 발표 주제는 저의 영어 100일이에요." },
+    challenge: { en: "The topic of my speech is my 100 days of English.", pron: "더 토픽 오브 마이 스피치 이즈 마이 원 헌드레드 데이즈 오브 잉글리시.", ko: "제 발표 주제는 저의 영어 100일이에요.", kind: "상태", parts: "S:The topic of my speech|L:is|C:my 100 days of English" },
     grammar: "2분 스피치는 <b>세 덩어리</b>예요 → <b>시작</b>(인사 + 주제) / <b>가운데</b>(왜 시작했나, 어려웠던 점, 달라진 점) / <b>끝</b>(고마운 사람 + 앞으로의 다짐). 오늘은 <b>시작</b> 세 문장을 만들어요 → ① Hello, everyone. ② <b>Today, I want to share</b> my story. ③ <b>I decided to</b> learn English <b>because</b> ~. ③번의 because 뒤에는 나의 진짜 이유를 넣으세요 (예: because I wanted to show my daughter). 종이에 써서 냉장고에 붙여 두고 하루 세 번 소리 내어 읽어요. decide <b>to</b> + 동사는 want to와 같은 모양이에요.",
     dialogue: [
       { who: "A", en: "What is the ___ of your speech?", answer: "topic" },
@@ -3272,11 +3272,11 @@ window.LESSONS = [
       { en: "listen", pron: "리슨", ko: "듣다", zh: "听" }
     ],
     sentences: [
-      { en: "Thanks to you, I didn't give up.", pron: "땡스 투 유, 아이 디든트 기브 업.", ko: "여러분 덕분에 포기하지 않았어요." },
-      { en: "I will keep studying every day.", pron: "아이 윌 킵 스터딩 에브리 데이.", ko: "매일 계속 공부할 거예요." },
-      { en: "Thank you for listening.", pron: "땡큐 포 리스닝.", ko: "들어 주셔서 감사합니다." }
+      { en: "Thanks to you, I didn't give up.", pron: "땡스 투 유, 아이 디든트 기브 업.", ko: "여러분 덕분에 포기하지 않았어요.", kind: "행동", parts: "M:Thanks to you|S:I|A:didn't|V:give up" },
+      { en: "I will keep studying every day.", pron: "아이 윌 킵 스터딩 에브리 데이.", ko: "매일 계속 공부할 거예요.", kind: "행동", parts: "S:I|A:will|V:keep|O:studying|M:every day" },
+      { en: "Thank you for listening.", pron: "땡큐 포 리스닝.", ko: "들어 주셔서 감사합니다.", kind: "표현", parts: "X:Thank you|M:for listening" }
     ],
-    challenge: { en: "I want to grow together with my daughter.", pron: "아이 원 투 그로 투게더 위드 마이 도터.", ko: "딸과 함께 성장하고 싶어요." },
+    challenge: { en: "I want to grow together with my daughter.", pron: "아이 원 투 그로 투게더 위드 마이 도터.", ko: "딸과 함께 성장하고 싶어요.", kind: "행동", parts: "S:I|V:want|O:to grow together with my daughter" },
     grammar: "<b>가운데</b>는 Day 97의 틀을 그대로 써요 → <b>At first</b>, it was difficult. <b>But</b> I studied ten minutes every day. <b>Now</b> I can ~. (Now I can 뒤에 지금 할 수 있게 된 것을 넣으세요.) <b>끝</b>은 세 문장 → ① 고마움: <b>Thanks to</b> my family, I didn't give up. / Thank you for your <b>support</b>. ② 다짐: I will <b>keep</b> study<b>ing</b>. ③ 인사: <b>Thank you for listening.</b> keep 뒤의 동사는 <b>ing</b> 모양이에요 (enjoy와 같아요). listen의 t는 소리가 나지 않아요 (리슨).",
     dialogue: [
       { who: "A", en: "How will you finish your speech?", answer: "" },
@@ -3305,11 +3305,11 @@ window.LESSONS = [
       { en: "achieve", pron: "어치브", ko: "이루다", zh: "实现，达成" }
     ],
     sentences: [
-      { en: "I studied English for 100 days.", pron: "아이 스터디드 잉글리시 포 원 헌드레드 데이즈.", ko: "100일 동안 영어를 공부했어요." },
-      { en: "It became my daily habit.", pron: "잇 비케임 마이 데일리 해빗.", ko: "매일 하는 습관이 되었어요." },
-      { en: "This is just the first step.", pron: "디스 이즈 저스트 더 퍼스트 스텝.", ko: "이것은 첫걸음일 뿐이에요." }
+      { en: "I studied English for 100 days.", pron: "아이 스터디드 잉글리시 포 원 헌드레드 데이즈.", ko: "100일 동안 영어를 공부했어요.", kind: "행동", parts: "S:I|V:studied|O:English|M:for 100 days" },
+      { en: "It became my daily habit.", pron: "잇 비케임 마이 데일리 해빗.", ko: "매일 하는 습관이 되었어요.", kind: "행동", parts: "S:It|V:became|C:my daily habit" },
+      { en: "This is just the first step.", pron: "디스 이즈 저스트 더 퍼스트 스텝.", ko: "이것은 첫걸음일 뿐이에요.", kind: "상태", parts: "S:This|L:is|M:just|C:the first step" }
     ],
-    challenge: { en: "I did it, and I will continue.", pron: "아이 디드 잇, 앤 아이 윌 컨티뉴.", ko: "해냈어요. 그리고 계속할 거예요." },
+    challenge: { en: "I did it, and I will continue.", pron: "아이 디드 잇, 앤 아이 윌 컨티뉴.", ko: "해냈어요. 그리고 계속할 거예요.", kind: "행동", parts: "S:I|V:did|O:it|J:and|S:I|A:will|V:continue" },
     grammar: "<b>스피치 전체 틀</b>이에요. 굵은 곳 뒤를 내 이야기로 바꾸세요.<br>Hello, everyone. Today, I want to share my story. <b>I decided to learn English because</b> ~. At first, it was very difficult. But I studied ten minutes every day. I studied English for 100 days, and it became my daily habit. <b>Now I can</b> ~. Thanks to my family, I didn't give up. This is just the first step. I will keep studying, and I want to grow together with my daughter. Thank you for listening.<br><b>한눈에 정리 (Day 91~99)</b> — 사진: This is a picture of ~ / is ~ing / in the background · 추측: They seem ~ / I guess ~ · 모르는 질문: That's a good question → In my case · 뼈대: 상태 / 행동 × 과거 / 현재 / 미래 · 조심: he / she, She의 s, 과거 모양, 여럿의 s · 경험: At first → But → Now<br>100일 동안 단어 500개와 문장 400개를 소리 내어 읽었어요. 여기까지 온 것은 매일 10분을 지킨 결과예요. <b>Congratulations!</b>",
     dialogue: [
       { who: "A", en: "___! You finished 100 days.", answer: "Congratulations" },
